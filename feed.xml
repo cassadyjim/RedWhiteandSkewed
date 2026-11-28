@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 20:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:11:09 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Affordable Power or Climate Surrender? EPA's Power Plant Rollback Takes Effect</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-11-28-epa-power-plant-emissions-rollback-takes-effect.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-11-28-epa-power-plant-emissions-rollback-takes-effect.html</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>EPA Administrator Lee Zeldin finalized the repeal of Biden-era greenhouse gas emission standards for coal and natural gas power plants, effective November 16, 2026 | Right: Zeldin Delivers Largest Power Sector Deregulation Ever to Keep Lights Affordable | Left: EPA Frees Coal Plants to Emit Billions of Tons of Carbon Pollution</description>
+    <enclosure url="https://images.pexels.com/photos/2800832/pexels-photo-2800832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Peace Through Strength or Endless Quagmire? The $48 Billion Iran War Hits Congress's Wallet</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-11-25-iran-war-funding-fight-december-deadline.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Mon, 16 Mar 2026 12:00:00 +0000</pubDate>
     <description>Senate passes bipartisan housing bill 89-10 to ban Wall Street investors while Trump signs executive orders eliminating environmental regulations for home construction | Right: Trump Cuts Red Tape to Build More Homes While Senate Passes Bloated Housing Bill Full of Washington Spending | Left: Senate Passes Landmark Housing Bill to Ban Wall Street Investors, But Trump Dismisses It and Pushes Environmental Rollbacks</description>
     <enclosure url="https://images.pexels.com/photos/17410515/pexels-photo-17410515.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>National Security or Big Brother? DHS Seeks Access to Massive Child Support Database</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-15-dhs-child-support-database-immigration-enforcement-privacy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-15-dhs-child-support-database-immigration-enforcement-privacy.html</guid>
-    <pubDate>Sun, 15 Mar 2026 12:00:00 +0000</pubDate>
-    <description>Department of Homeland Security requested access to a massive federal database containing employment and child support information on millions of Americans, raising concerns about privacy and immigrat | Right: DHS Requests Critical Database Access to Track Down Illegal Immigrants, Secure Borders | Left: Trump's DHS Demands Invasive Access to Private Child Support Data of Millions of Americans</description>
-    <enclosure url="https://images.pexels.com/photos/8369648/pexels-photo-8369648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
