@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-03",
+  "email_sent_at": "2026-12-03T00:09:24.671157",
+  "stories": [
+    {
+      "title": "Transparency Triumph or Trump Trap? Epstein Files Act II Lands on the President's Desk",
+      "slug": "epstein-files-transparency-act-ii-trump-desk",
+      "topic_keywords": [
+        "Epstein Files Transparency Act II",
+        "Thomas Massie",
+        "DOJ records",
+        "Jeff Merkley",
+        "Epstein survivors lawsuit"
+      ],
+      "conservative_headline": "Trump Has Released More Epstein Records Than Any President \u2014 Now Democrats Want Credit for His Work",
+      "liberal_headline": "Congress Unanimously Forces DOJ's Hand on Epstein Files \u2014 Will Trump Finally Sign, or Stall?",
+      "poll_question": "Should Trump sign the Epstein Files Transparency Act II?",
+      "poll_option1_label": "Already Delivered",
+      "poll_option1_desc": "Trump released millions of pages; this bill is Democratic political theater.",
+      "poll_option2_label": "Sign It Now",
+      "poll_option2_desc": "Survivors deserve the right to sue a stonewalling Justice Department.",
+      "pexels_search_terms": "justice department courthouse documents gavel"
+    },
+    {
+      "title": "Soft Landing or Stagflation? Fed Barrels Toward a December Rate Hike With Inflation at 3.8%",
+      "slug": "fed-december-rate-hike-inflation-jobs-report",
+      "topic_keywords": [
+        "Federal Reserve rate hike",
+        "November jobs report",
+        "PCE inflation 3.8%",
+        "ADP private payrolls",
+        "December 9 FOMC"
+      ],
+      "conservative_headline": "Job Openings Hit Two-Year High as Economy Shrugs Off Doom Predictions",
+      "liberal_headline": "Prices Still Burning Hot: Americans Face Another Rate Hike as Tariffs and War Drive Up Costs",
+      "poll_question": "Who's to blame for inflation running near 4%?",
+      "poll_option1_label": "Still Resilient",
+      "poll_option1_desc": "Hiring is strong, layoffs are down, and growth keeps defying the critics.",
+      "poll_option2_label": "Tariff Squeeze",
+      "poll_option2_desc": "Trade wars and the Iran war are pushing prices beyond families' reach.",
+      "pexels_search_terms": "federal reserve building money inflation"
+    },
+    {
+      "title": "Rushed Hiring or Hit Job? Watchdog Says ICE Gutted Training to Hit 12,000-Officer Target",
+      "slug": "dhs-watchdog-ice-training-hiring-surge",
+      "topic_keywords": [
+        "DHS inspector general",
+        "ICE hiring 12000 officers",
+        "officer training cuts",
+        "Joseph Cuffari",
+        "deportation enforcement"
+      ],
+      "conservative_headline": "Bureaucrat Watchdog Nitpicks ICE Over Paperwork After Record 483,000 Deportations",
+      "liberal_headline": "Internal Report: ICE Threw Out Training Safeguards, and Americans Are Paying the Price",
+      "poll_question": "Did ICE cut corners in its hiring surge?",
+      "poll_option1_label": "Mission First",
+      "poll_option1_desc": "Record removals prove the surge worked; critics just oppose enforcement.",
+      "poll_option2_label": "Reckless Rush",
+      "poll_option2_desc": "Undertrained agents mean deaths, lawsuits and abuse in American cities.",
+      "pexels_search_terms": "federal agents training badge uniform"
+    },
+    {
+      "title": "Peace Through Strength or Endless Quagmire? Iran Mines Hormuz as Democratic Veterans Demand Hegseth's Exit",
+      "slug": "iran-war-hormuz-mines-hegseth-veterans",
+      "topic_keywords": [
+        "Iran war",
+        "Strait of Hormuz mines",
+        "Pete Hegseth",
+        "Democratic veteran lawmakers",
+        "maritime blockade"
+      ],
+      "conservative_headline": "Iran Threatens U.S. Economy as Democrats Demand America's War Secretary Be Fired Mid-Conflict",
+      "liberal_headline": "Combat Veterans Turned Lawmakers: End the Iran War and Remove Hegseth From the Pentagon",
+      "poll_question": "Should the U.S. keep up the pressure campaign on Iran?",
+      "poll_option1_label": "Finish It",
+      "poll_option1_desc": "Backing down now hands Tehran a win and emboldens every adversary.",
+      "poll_option2_label": "End the War",
+      "poll_option2_desc": "Voters rejected this war; it's costing lives and spiking prices.",
+      "pexels_search_terms": "oil tanker strait naval warship"
+    },
+    {
+      "title": "Fair Play or Federal Overreach? Trump's Trans Athlete Crackdown Hits a Courtroom Wall",
+      "slug": "trans-athletes-school-sports-court-setback",
+      "topic_keywords": [
+        "transgender athletes",
+        "Title IX investigations",
+        "Education Department",
+        "school sports ban",
+        "Maine California Minnesota lawsuits"
+      ],
+      "conservative_headline": "Activist Judge Blocks Effort to Keep Boys Out of Girls' Sports Despite Supreme Court Ruling",
+      "liberal_headline": "Court Rebukes Trump's Campaign to Punish Schools That Protect Transgender Students",
+      "poll_question": "Should Washington force states to bar transgender girls from girls' sports?",
+      "poll_option1_label": "Protect Girls",
+      "poll_option1_desc": "Title IX exists to guarantee fair competition in female sports.",
+      "poll_option2_label": "States Decide",
+      "poll_option2_desc": "Federal funding threats bully schools and target vulnerable kids.",
+      "pexels_search_terms": "high school track running students"
+    },
+    {
+      "title": "Bipartisan Breakthrough or Green Sellout? Permitting Reform Bill Splits Democrats and Heads to Trump",
+      "slug": "permitting-reform-bill-baaja-trump-desk",
+      "topic_keywords": [
+        "permitting reform",
+        "BAAJA energy bill",
+        "pipeline approvals",
+        "clean energy buildout",
+        "tribal environmental groups"
+      ],
+      "conservative_headline": "Most Significant Bipartisan Victory in Decades: Congress Finally Frees American Energy From Red Tape",
+      "liberal_headline": "Democrats Fracture as Permitting Bill Fast-Tracks Fossil Fuel Projects Over Tribal Objections",
+      "poll_question": "Is the permitting reform bill good for America?",
+      "poll_option1_label": "Build Already",
+      "poll_option1_desc": "Endless reviews block pipelines, power lines and jobs for years.",
+      "poll_option2_label": "Sold Out",
+      "poll_option2_desc": "It steamrolls communities and locks in decades of fossil fuel pollution.",
+      "pexels_search_terms": "power lines construction energy infrastructure"
+    },
+    {
+      "title": "Counting Cases or Cooking Books? CDC and States Clash Over the Real Measles Death Toll",
+      "slug": "cdc-states-measles-death-toll-dispute",
+      "topic_keywords": [
+        "measles outbreak",
+        "CDC death toll",
+        "vaccination rates",
+        "RFK Jr HHS",
+        "state health departments"
+      ],
+      "conservative_headline": "Health Officials Admit Measles Scare Was Overblown as States Inflate Numbers",
+      "liberal_headline": "CDC Undercounts Measles Deaths as Kennedy's HHS Downplays a Preventable Outbreak",
+      "poll_question": "Do you trust the federal measles numbers?",
+      "poll_option1_label": "Trust CDC",
+      "poll_option1_desc": "Federal data is rigorous; states and media are inflating the panic.",
+      "poll_option2_label": "Trust States",
+      "poll_option2_desc": "Kennedy's HHS has every incentive to minimize vaccine-preventable deaths.",
+      "pexels_search_terms": "vaccine clinic child doctor"
+    },
+    {
+      "title": "Honest Error or Election Theft? Ohio County Finds Hundreds of Missing Ballots That Flip a Race",
+      "slug": "ohio-county-missing-ballots-flip-election",
+      "topic_keywords": [
+        "Ohio missing ballots",
+        "election certification",
+        "county board of elections",
+        "recount dispute",
+        "2026 midterms"
+      ],
+      "conservative_headline": "Hundreds of 'Missing' Ballots Suddenly Appear and Flip an Ohio Race \u2014 Where Was the Chain of Custody?",
+      "liberal_headline": "Every Vote Counted: Ohio Officials Find Uncounted Ballots and Correct the Record",
+      "poll_question": "What does the Ohio ballot discovery really show?",
+      "poll_option1_label": "Red Flag",
+      "poll_option1_desc": "Ballots that appear after Election Day destroy public trust in results.",
+      "poll_option2_label": "System Worked",
+      "poll_option2_desc": "Safeguards caught the error \u2014 that's accuracy, not fraud.",
+      "pexels_search_terms": "ballot box voting election workers"
+    },
+    {
+      "title": "Second Amendment Showdown or Common Sense? Supreme Court Weighs Whether States Can Ban AR-15s",
+      "slug": "supreme-court-ar15-ban-second-amendment",
+      "topic_keywords": [
+        "Supreme Court AR-15",
+        "assault weapons ban",
+        "Second Amendment",
+        "Cook County Connecticut",
+        "oral arguments"
+      ],
+      "conservative_headline": "Justices Signal Skepticism of Blue-State Bans on America's Most Popular Rifle",
+      "liberal_headline": "Supreme Court Could Strike Down Assault Weapons Bans as Mass Shootings Continue",
+      "poll_question": "Should states be allowed to ban AR-15-style rifles?",
+      "poll_option1_label": "Shall Not Infringe",
+      "poll_option1_desc": "Banning the nation's most common rifle is flatly unconstitutional.",
+      "poll_option2_label": "States Can Act",
+      "poll_option2_desc": "Communities have every right to restrict weapons used in massacres.",
+      "pexels_search_terms": "supreme court building protest rifle"
+    },
+    {
+      "title": "Classroom Revolution or Corporate Experiment? Google Workers Break Ranks Over AI in Schools",
+      "slug": "google-employees-ai-in-schools-backlash",
+      "topic_keywords": [
+        "AI in classrooms",
+        "Google education",
+        "student data privacy",
+        "teacher unions",
+        "edtech regulation"
+      ],
+      "conservative_headline": "AI Tutors Could Rescue Failing Schools \u2014 If Unions and Bureaucrats Get Out of the Way",
+      "liberal_headline": "Even Google's Own Employees Warn: Big Tech Is Using Kids as AI Guinea Pigs",
+      "poll_question": "Should AI tools be rolled out broadly in K-12 classrooms?",
+      "poll_option1_label": "Embrace It",
+      "poll_option1_desc": "Personalized AI tutoring can lift scores where traditional schooling failed.",
+      "poll_option2_label": "Slow Down",
+      "poll_option2_desc": "Unproven tools and student data harvesting need guardrails before deployment.",
+      "pexels_search_terms": "students laptops classroom technology"
+    }
+  ]
+}
