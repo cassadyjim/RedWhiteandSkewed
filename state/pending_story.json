@@ -1,196 +1,196 @@
 {
-  "date": "2026-12-03",
-  "email_sent_at": "2026-12-03T00:09:24.671157",
+  "date": "2026-12-04",
+  "email_sent_at": "2026-12-04T02:59:51.132176",
   "stories": [
     {
-      "title": "Transparency Triumph or Trump Trap? Epstein Files Act II Lands on the President's Desk",
-      "slug": "epstein-files-transparency-act-ii-trump-desk",
+      "title": "Second Amendment Victory or Public Safety Disaster? Supreme Court Signals It Will Strike Down AR-15 Bans",
+      "slug": "supreme-court-ar15-ban-arguments-second-amendment",
       "topic_keywords": [
-        "Epstein Files Transparency Act II",
-        "Thomas Massie",
-        "DOJ records",
-        "Jeff Merkley",
-        "Epstein survivors lawsuit"
-      ],
-      "conservative_headline": "Trump Has Released More Epstein Records Than Any President \u2014 Now Democrats Want Credit for His Work",
-      "liberal_headline": "Congress Unanimously Forces DOJ's Hand on Epstein Files \u2014 Will Trump Finally Sign, or Stall?",
-      "poll_question": "Should Trump sign the Epstein Files Transparency Act II?",
-      "poll_option1_label": "Already Delivered",
-      "poll_option1_desc": "Trump released millions of pages; this bill is Democratic political theater.",
-      "poll_option2_label": "Sign It Now",
-      "poll_option2_desc": "Survivors deserve the right to sue a stonewalling Justice Department.",
-      "pexels_search_terms": "justice department courthouse documents gavel"
-    },
-    {
-      "title": "Soft Landing or Stagflation? Fed Barrels Toward a December Rate Hike With Inflation at 3.8%",
-      "slug": "fed-december-rate-hike-inflation-jobs-report",
-      "topic_keywords": [
-        "Federal Reserve rate hike",
-        "November jobs report",
-        "PCE inflation 3.8%",
-        "ADP private payrolls",
-        "December 9 FOMC"
-      ],
-      "conservative_headline": "Job Openings Hit Two-Year High as Economy Shrugs Off Doom Predictions",
-      "liberal_headline": "Prices Still Burning Hot: Americans Face Another Rate Hike as Tariffs and War Drive Up Costs",
-      "poll_question": "Who's to blame for inflation running near 4%?",
-      "poll_option1_label": "Still Resilient",
-      "poll_option1_desc": "Hiring is strong, layoffs are down, and growth keeps defying the critics.",
-      "poll_option2_label": "Tariff Squeeze",
-      "poll_option2_desc": "Trade wars and the Iran war are pushing prices beyond families' reach.",
-      "pexels_search_terms": "federal reserve building money inflation"
-    },
-    {
-      "title": "Rushed Hiring or Hit Job? Watchdog Says ICE Gutted Training to Hit 12,000-Officer Target",
-      "slug": "dhs-watchdog-ice-training-hiring-surge",
-      "topic_keywords": [
-        "DHS inspector general",
-        "ICE hiring 12000 officers",
-        "officer training cuts",
-        "Joseph Cuffari",
-        "deportation enforcement"
-      ],
-      "conservative_headline": "Bureaucrat Watchdog Nitpicks ICE Over Paperwork After Record 483,000 Deportations",
-      "liberal_headline": "Internal Report: ICE Threw Out Training Safeguards, and Americans Are Paying the Price",
-      "poll_question": "Did ICE cut corners in its hiring surge?",
-      "poll_option1_label": "Mission First",
-      "poll_option1_desc": "Record removals prove the surge worked; critics just oppose enforcement.",
-      "poll_option2_label": "Reckless Rush",
-      "poll_option2_desc": "Undertrained agents mean deaths, lawsuits and abuse in American cities.",
-      "pexels_search_terms": "federal agents training badge uniform"
-    },
-    {
-      "title": "Peace Through Strength or Endless Quagmire? Iran Mines Hormuz as Democratic Veterans Demand Hegseth's Exit",
-      "slug": "iran-war-hormuz-mines-hegseth-veterans",
-      "topic_keywords": [
-        "Iran war",
-        "Strait of Hormuz mines",
-        "Pete Hegseth",
-        "Democratic veteran lawmakers",
-        "maritime blockade"
-      ],
-      "conservative_headline": "Iran Threatens U.S. Economy as Democrats Demand America's War Secretary Be Fired Mid-Conflict",
-      "liberal_headline": "Combat Veterans Turned Lawmakers: End the Iran War and Remove Hegseth From the Pentagon",
-      "poll_question": "Should the U.S. keep up the pressure campaign on Iran?",
-      "poll_option1_label": "Finish It",
-      "poll_option1_desc": "Backing down now hands Tehran a win and emboldens every adversary.",
-      "poll_option2_label": "End the War",
-      "poll_option2_desc": "Voters rejected this war; it's costing lives and spiking prices.",
-      "pexels_search_terms": "oil tanker strait naval warship"
-    },
-    {
-      "title": "Fair Play or Federal Overreach? Trump's Trans Athlete Crackdown Hits a Courtroom Wall",
-      "slug": "trans-athletes-school-sports-court-setback",
-      "topic_keywords": [
-        "transgender athletes",
-        "Title IX investigations",
-        "Education Department",
-        "school sports ban",
-        "Maine California Minnesota lawsuits"
-      ],
-      "conservative_headline": "Activist Judge Blocks Effort to Keep Boys Out of Girls' Sports Despite Supreme Court Ruling",
-      "liberal_headline": "Court Rebukes Trump's Campaign to Punish Schools That Protect Transgender Students",
-      "poll_question": "Should Washington force states to bar transgender girls from girls' sports?",
-      "poll_option1_label": "Protect Girls",
-      "poll_option1_desc": "Title IX exists to guarantee fair competition in female sports.",
-      "poll_option2_label": "States Decide",
-      "poll_option2_desc": "Federal funding threats bully schools and target vulnerable kids.",
-      "pexels_search_terms": "high school track running students"
-    },
-    {
-      "title": "Bipartisan Breakthrough or Green Sellout? Permitting Reform Bill Splits Democrats and Heads to Trump",
-      "slug": "permitting-reform-bill-baaja-trump-desk",
-      "topic_keywords": [
-        "permitting reform",
-        "BAAJA energy bill",
-        "pipeline approvals",
-        "clean energy buildout",
-        "tribal environmental groups"
-      ],
-      "conservative_headline": "Most Significant Bipartisan Victory in Decades: Congress Finally Frees American Energy From Red Tape",
-      "liberal_headline": "Democrats Fracture as Permitting Bill Fast-Tracks Fossil Fuel Projects Over Tribal Objections",
-      "poll_question": "Is the permitting reform bill good for America?",
-      "poll_option1_label": "Build Already",
-      "poll_option1_desc": "Endless reviews block pipelines, power lines and jobs for years.",
-      "poll_option2_label": "Sold Out",
-      "poll_option2_desc": "It steamrolls communities and locks in decades of fossil fuel pollution.",
-      "pexels_search_terms": "power lines construction energy infrastructure"
-    },
-    {
-      "title": "Counting Cases or Cooking Books? CDC and States Clash Over the Real Measles Death Toll",
-      "slug": "cdc-states-measles-death-toll-dispute",
-      "topic_keywords": [
-        "measles outbreak",
-        "CDC death toll",
-        "vaccination rates",
-        "RFK Jr HHS",
-        "state health departments"
-      ],
-      "conservative_headline": "Health Officials Admit Measles Scare Was Overblown as States Inflate Numbers",
-      "liberal_headline": "CDC Undercounts Measles Deaths as Kennedy's HHS Downplays a Preventable Outbreak",
-      "poll_question": "Do you trust the federal measles numbers?",
-      "poll_option1_label": "Trust CDC",
-      "poll_option1_desc": "Federal data is rigorous; states and media are inflating the panic.",
-      "poll_option2_label": "Trust States",
-      "poll_option2_desc": "Kennedy's HHS has every incentive to minimize vaccine-preventable deaths.",
-      "pexels_search_terms": "vaccine clinic child doctor"
-    },
-    {
-      "title": "Honest Error or Election Theft? Ohio County Finds Hundreds of Missing Ballots That Flip a Race",
-      "slug": "ohio-county-missing-ballots-flip-election",
-      "topic_keywords": [
-        "Ohio missing ballots",
-        "election certification",
-        "county board of elections",
-        "recount dispute",
-        "2026 midterms"
-      ],
-      "conservative_headline": "Hundreds of 'Missing' Ballots Suddenly Appear and Flip an Ohio Race \u2014 Where Was the Chain of Custody?",
-      "liberal_headline": "Every Vote Counted: Ohio Officials Find Uncounted Ballots and Correct the Record",
-      "poll_question": "What does the Ohio ballot discovery really show?",
-      "poll_option1_label": "Red Flag",
-      "poll_option1_desc": "Ballots that appear after Election Day destroy public trust in results.",
-      "poll_option2_label": "System Worked",
-      "poll_option2_desc": "Safeguards caught the error \u2014 that's accuracy, not fraud.",
-      "pexels_search_terms": "ballot box voting election workers"
-    },
-    {
-      "title": "Second Amendment Showdown or Common Sense? Supreme Court Weighs Whether States Can Ban AR-15s",
-      "slug": "supreme-court-ar15-ban-second-amendment",
-      "topic_keywords": [
-        "Supreme Court AR-15",
-        "assault weapons ban",
+        "Supreme Court",
+        "AR-15 ban",
         "Second Amendment",
-        "Cook County Connecticut",
-        "oral arguments"
+        "assault weapons",
+        "gun rights"
       ],
-      "conservative_headline": "Justices Signal Skepticism of Blue-State Bans on America's Most Popular Rifle",
-      "liberal_headline": "Supreme Court Could Strike Down Assault Weapons Bans as Mass Shootings Continue",
+      "conservative_headline": "SCOTUS Poised to Restore Gun Rights, Strike Down Blue-State Bans on America's Most Popular Rifle",
+      "liberal_headline": "Conservative Justices Appear Ready to Gut Assault Weapons Bans as Massacre Victims' Families Plead",
       "poll_question": "Should states be allowed to ban AR-15-style rifles?",
-      "poll_option1_label": "Shall Not Infringe",
-      "poll_option1_desc": "Banning the nation's most common rifle is flatly unconstitutional.",
-      "poll_option2_label": "States Can Act",
-      "poll_option2_desc": "Communities have every right to restrict weapons used in massacres.",
-      "pexels_search_terms": "supreme court building protest rifle"
+      "poll_option1_label": "Strike The Bans",
+      "poll_option1_desc": "Common rifles owned by millions are protected by the Second Amendment.",
+      "poll_option2_label": "Uphold The Bans",
+      "poll_option2_desc": "States should decide limits on weapons used in mass shootings.",
+      "pexels_search_terms": "supreme court building rifle protest"
     },
     {
-      "title": "Classroom Revolution or Corporate Experiment? Google Workers Break Ranks Over AI in Schools",
-      "slug": "google-employees-ai-in-schools-backlash",
+      "title": "Transparency Win or Political Theater? Congress Sends Second Epstein Files Bill to Trump's Desk",
+      "slug": "epstein-files-transparency-act-two-trump-desk",
       "topic_keywords": [
-        "AI in classrooms",
-        "Google education",
-        "student data privacy",
-        "teacher unions",
-        "edtech regulation"
+        "Epstein files",
+        "transparency act",
+        "DOJ",
+        "Congress",
+        "Trump"
       ],
-      "conservative_headline": "AI Tutors Could Rescue Failing Schools \u2014 If Unions and Bureaucrats Get Out of the Way",
-      "liberal_headline": "Even Google's Own Employees Warn: Big Tech Is Using Kids as AI Guinea Pigs",
-      "poll_question": "Should AI tools be rolled out broadly in K-12 classrooms?",
-      "poll_option1_label": "Embrace It",
-      "poll_option1_desc": "Personalized AI tutoring can lift scores where traditional schooling failed.",
-      "poll_option2_label": "Slow Down",
-      "poll_option2_desc": "Unproven tools and student data harvesting need guardrails before deployment.",
-      "pexels_search_terms": "students laptops classroom technology"
+      "conservative_headline": "Congress Unanimously Delivers Epstein Transparency Bill \u2014 Trump Says He'll Sign and End the Cover-Up Claims",
+      "liberal_headline": "Lawmakers Force DOJ's Hand Again After Stonewalling on Epstein Files Trump Promised to Release",
+      "poll_question": "Why did Congress need a second Epstein files law?",
+      "poll_option1_label": "Belt And Suspenders",
+      "poll_option1_desc": "Trump backed release; the bill just adds enforcement teeth for victims.",
+      "poll_option2_label": "DOJ Stonewalled",
+      "poll_option2_desc": "Justice Department defied the first law, forcing Congress to act again.",
+      "pexels_search_terms": "capitol dome documents gavel"
+    },
+    {
+      "title": "AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%",
+      "slug": "november-layoffs-spike-inflation-fed-rate-hike",
+      "topic_keywords": [
+        "layoffs",
+        "inflation",
+        "Federal Reserve",
+        "rate hike",
+        "jobs report"
+      ],
+      "conservative_headline": "Trump Touts Factory Boom and Strong Jobs Outlook as Fed's 'Inflation Yips' Threaten Another Rate Hike",
+      "liberal_headline": "Layoffs Surge to Highest November Since 2022 While Prices Climb \u2014 Trump's Economy Leaves Workers Behind",
+      "poll_question": "Who's to blame for rising layoffs and stubborn inflation?",
+      "poll_option1_label": "Fed's Fault",
+      "poll_option1_desc": "Rate hikes and AI transition pain, not Trump policy, drive the cuts.",
+      "poll_option2_label": "Trump's Economy",
+      "poll_option2_desc": "Tariffs and chaos raised costs while workers lose jobs.",
+      "pexels_search_terms": "empty office desk unemployment line"
+    },
+    {
+      "title": "Border Held or Fear Campaign? Officials Warn Migrant Caravans as Democrats Prepare to Take Congress",
+      "slug": "cbp-warns-migrant-caravans-democrat-congress-border",
+      "topic_keywords": [
+        "migrant caravan",
+        "CBP",
+        "border security",
+        "deportation",
+        "immigration policy"
+      ],
+      "conservative_headline": "CBP to Caravans: 'The Border Remains Closed' \u2014 Trump Threatens Double Tariffs If Mexico Lets Them Through",
+      "liberal_headline": "Administration Deploys Fear Messaging Abroad as Asylum Seekers Hope Democratic Congress Eases Crackdown",
+      "poll_question": "Should border policy loosen when Democrats take Congress in January?",
+      "poll_option1_label": "Keep It Closed",
+      "poll_option1_desc": "Crossings are at record lows; don't invite a new surge.",
+      "poll_option2_label": "Restore Asylum",
+      "poll_option2_desc": "Legal asylum access was gutted; families deserve a hearing.",
+      "pexels_search_terms": "border fence desert migrants"
+    },
+    {
+      "title": "Shielding the Executive or Gagging Oversight? Trump Orders Contractors to Clear Answers With White House First",
+      "slug": "trump-order-contractors-white-house-approval-congress",
+      "topic_keywords": [
+        "federal contractors",
+        "congressional oversight",
+        "executive power",
+        "Trump order",
+        "accountability"
+      ],
+      "conservative_headline": "Trump Ends Leak Free-for-All, Requires Contractors to Coordinate Before Handing Documents to Partisan Democrats",
+      "liberal_headline": "Trump Orders Contractors to Get Permission Before Answering Congress \u2014 Days Before Democrats Take the Gavel",
+      "poll_question": "Is requiring White House sign-off on contractor testimony legitimate?",
+      "poll_option1_label": "Proper Coordination",
+      "poll_option1_desc": "The executive branch can manage its own contractor communications.",
+      "poll_option2_label": "Obstruction",
+      "poll_option2_desc": "It blocks Congress from investigating waste, fraud, and abuse.",
+      "pexels_search_terms": "government contract documents office"
+    },
+    {
+      "title": "Religious Liberty or Taxpayer-Funded Discrimination? Supreme Court Leans Toward Catholic Schools in LGBTQ Case",
+      "slug": "colorado-catholic-preschool-lgbtq-parents-case",
+      "topic_keywords": [
+        "religious liberty",
+        "Catholic schools",
+        "LGBTQ parents",
+        "universal preschool",
+        "Colorado"
+      ],
+      "conservative_headline": "Justices Skeptical of Colorado Forcing Catholic Preschools to Abandon Faith to Join Public Program",
+      "liberal_headline": "Court Appears Ready to Make Taxpayers Fund Schools That Can Turn Away Kids of Same-Sex Parents",
+      "poll_question": "Can faith-based schools in public programs set their own admissions rules?",
+      "poll_option1_label": "Protect Faith",
+      "poll_option1_desc": "Religious schools shouldn't be forced to abandon doctrine for funding.",
+      "poll_option2_label": "No Public Discrimination",
+      "poll_option2_desc": "Taxpayer dollars shouldn't fund schools rejecting LGBTQ families' children.",
+      "pexels_search_terms": "preschool classroom church school"
+    },
+    {
+      "title": "DEI Comeback or Return of Division? Democrats Move to Restore Diversity Offices After Midterm Wins",
+      "slug": "democrats-restore-dei-offices-jeffries-texas",
+      "topic_keywords": [
+        "DEI",
+        "Hakeem Jeffries",
+        "diversity office",
+        "Texas legislature",
+        "culture war"
+      ],
+      "conservative_headline": "'DEI Is Back': Democrats Rush to Revive Divisive Race Bureaucracy the Moment They Win Power",
+      "liberal_headline": "Democrats Move to Undo GOP's Anti-DEI Purge, Restoring Programs That Never Should Have Been Cut",
+      "poll_question": "Should DEI offices be restored in Congress and state government?",
+      "poll_option1_label": "Keep Them Gone",
+      "poll_option1_desc": "DEI bureaucracy divides people and wastes taxpayer money.",
+      "poll_option2_label": "Bring Them Back",
+      "poll_option2_desc": "These programs expand opportunity and were killed for politics.",
+      "pexels_search_terms": "diverse office meeting university campus"
+    },
+    {
+      "title": "Peace Through Strength or Endless War? Rubio Warns Against Widening Ukraine Conflict as Poland Pushes NATO Shootdowns",
+      "slug": "rubio-nato-ukraine-poland-missile-shootdowns",
+      "topic_keywords": [
+        "NATO",
+        "Ukraine",
+        "Marco Rubio",
+        "Poland",
+        "Russia missiles"
+      ],
+      "conservative_headline": "Rubio Holds the Line Against NATO Escalation as Allies Push America Toward Direct War With Russia",
+      "liberal_headline": "US Brushes Off Poland's Plea for Air Defense as Russian Missiles Cross Into NATO Territory",
+      "poll_question": "Should NATO shoot down Russian missiles over Ukraine?",
+      "poll_option1_label": "Stay Out",
+      "poll_option1_desc": "Shootdowns risk dragging America into direct war with Russia.",
+      "poll_option2_label": "Defend Allies",
+      "poll_option2_desc": "NATO must protect its airspace as Russian missiles intrude.",
+      "pexels_search_terms": "nato flags military jets briefing"
+    },
+    {
+      "title": "Mercy or Payback? Trump Issues 63 Pardons Including Clean Air Act Violators",
+      "slug": "trump-63-pardons-clean-air-act-violators",
+      "topic_keywords": [
+        "Trump pardons",
+        "clemency",
+        "Clean Air Act",
+        "DOJ",
+        "executive power"
+      ],
+      "conservative_headline": "Trump Delivers Clemency to Americans Crushed by Weaponized Regulatory Prosecutions",
+      "liberal_headline": "Trump Pardons Polluters and Allies in Latest Clemency Spree as Oversight Looms",
+      "poll_question": "Were Trump's latest 63 pardons justified?",
+      "poll_option1_label": "Righting Wrongs",
+      "poll_option1_desc": "Clemency corrects overzealous federal prosecutions of ordinary Americans.",
+      "poll_option2_label": "Abuse Of Power",
+      "poll_option2_desc": "Pardons reward polluters and allies, undermining the rule of law.",
+      "pexels_search_terms": "presidential desk pen signing document"
+    },
+    {
+      "title": "Hardened Defenses or Government Overreach? NSA Pushes Faster Encryption Upgrades as AI Cyber Threats Mount",
+      "slug": "nsa-encryption-upgrade-ai-cybersecurity-push",
+      "topic_keywords": [
+        "NSA",
+        "encryption",
+        "AI cybersecurity",
+        "tech regulation",
+        "cyber director"
+      ],
+      "conservative_headline": "NSA Sounds Alarm: AI Breakthroughs Threaten US Networks While Washington Fumbles Cyber Leadership",
+      "liberal_headline": "White House Fires Cyber Chief Amid Outages \u2014 Then Demands Industry Fix the Mess It Created",
+      "poll_question": "Who should drive America's response to AI cyber threats?",
+      "poll_option1_label": "Industry Led",
+      "poll_option1_desc": "Companies innovate faster than federal mandates and red tape.",
+      "poll_option2_label": "Federal Mandates",
+      "poll_option2_desc": "Government must set binding security rules; voluntary action has failed.",
+      "pexels_search_terms": "cybersecurity server room code screen"
     }
   ]
 }
