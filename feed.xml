@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:13:05 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-04-november-layoffs-spike-inflation-fed-rate-hike.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-04-november-layoffs-spike-inflation-fed-rate-hike.html</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <description> | Right: Trump Touts Factory Boom and Strong Jobs Outlook as Fed's 'Inflation Yips' Threaten Another Rate Hike | Left: Layoffs Surge to Highest November Since 2022 While Prices Climb — Trump's Economy Leaves Workers Behind</description>
+    <enclosure url="https://images.pexels.com/photos/9830822/pexels-photo-9830822.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>National Security Betrayal or Political Theater? Jensen Huang Faces Congress Over China Chips</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-02-jensen-huang-nvidia-congress-china-chips-testimony.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Sun, 22 Mar 2026 12:00:00 +0000</pubDate>
     <description>U.S. Commission of Fine Arts approves 24-karat gold commemorative coin featuring President Trump for America's 250th anniversary, igniting debate over democratic norms and presidential imagery. | Right: Trump Gold Coin Honors America's 250th Anniversary with Strong Leadership | Left: Trump's 'Kingly' Gold Coin Breaks Democratic Norms for Personal Glorification</description>
     <enclosure url="https://images.pexels.com/photos/4386397/pexels-photo-4386397.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Innovation Catalyst or Corporate Handout? White House AI Framework Sparks Regulatory Battle</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-21-white-house-ai-framework-federal-state-regulation-debate.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-21-white-house-ai-framework-federal-state-regulation-debate.html</guid>
-    <pubDate>Sat, 21 Mar 2026 12:00:00 +0000</pubDate>
-    <description>White House releases National AI Legislative Framework urging Congress to preempt state regulations with a federal standard | Right: Trump Administration Champions American AI Dominance with Pro-Innovation Framework | Left: White House Pushes Corporate-Friendly AI Rules to Override State Consumer Protections</description>
-    <enclosure url="https://images.pexels.com/photos/17483850/pexels-photo-17483850.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
