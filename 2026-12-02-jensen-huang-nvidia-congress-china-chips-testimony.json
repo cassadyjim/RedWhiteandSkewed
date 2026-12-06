@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "title": "National Security Betrayal or Political Theater? Jensen Huang Faces Congress Over China Chips",
+  "subtitle": "",
+  "image": {
+    "url": "https://images.pexels.com/photos/28767589/pexels-photo-28767589.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Photo: Steve A Johnson / Pexels",
+    "alt": "National Security Betrayal or Political Theater? Jensen Huang Faces Congress Over China Chips",
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/abstract-image-of-a-microchip-with-heatmap-colors-28767589/",
+    "license": "Pexels License"
+  },
+  "poll": {
+    "question": "Did Nvidia put profits ahead of US national security?",
+    "options": [
+      {
+        "label": "Win The Race",
+        "description": "American chips should power global AI; restrictions only help Beijing."
+      },
+      {
+        "label": "Hold Them Accountable",
+        "description": "Export controls were evaded; Congress must investigate and tighten rules."
+      }
+    ]
+  },
+  "conservative": {
+    "headline": "Nvidia CEO Defends American AI Dominance as Washington Bureaucrats Demand More Red Tape",
+    "byline": "From the Right",
+    "paragraphs": [],
+    "sources": []
+  },
+  "liberal": {
+    "headline": "Reinstated Nvidia CEO Stonewalls Lawmakers as Top AI Chips Turn Up in China",
+    "byline": "From the Left",
+    "paragraphs": [],
+    "sources": []
+  },
+  "factcheck": {
+    "headline": "Just the Facts",
+    "byline": "Fact Check Desk",
+    "paragraphs": [],
+    "sources": []
+  }
+}

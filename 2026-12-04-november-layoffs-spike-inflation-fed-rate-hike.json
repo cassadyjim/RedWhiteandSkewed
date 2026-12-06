@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "title": "AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%",
+  "subtitle": "",
+  "image": {
+    "url": "https://images.pexels.com/photos/9830822/pexels-photo-9830822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Photo: Ron Lach / Pexels",
+    "alt": "AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%",
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/elderly-man-sitting-at-a-desk-with-a-computer-wrapped-with-a-tape-9830822/",
+    "license": "Pexels License"
+  },
+  "poll": {
+    "question": "Who's to blame for rising layoffs and stubborn inflation?",
+    "options": [
+      {
+        "label": "Fed's Fault",
+        "description": "Rate hikes and AI transition pain, not Trump policy, drive the cuts."
+      },
+      {
+        "label": "Trump's Economy",
+        "description": "Tariffs and chaos raised costs while workers lose jobs."
+      }
+    ]
+  },
+  "conservative": {
+    "headline": "Trump Touts Factory Boom and Strong Jobs Outlook as Fed's 'Inflation Yips' Threaten Another Rate Hike",
+    "byline": "From the Right",
+    "paragraphs": [],
+    "sources": []
+  },
+  "liberal": {
+    "headline": "Layoffs Surge to Highest November Since 2022 While Prices Climb \u2014 Trump's Economy Leaves Workers Behind",
+    "byline": "From the Left",
+    "paragraphs": [],
+    "sources": []
+  },
+  "factcheck": {
+    "headline": "Just the Facts",
+    "byline": "Fact Check Desk",
+    "paragraphs": [],
+    "sources": []
+  }
+}

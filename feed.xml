@@ -5,13 +5,45 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 00:49:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:13:05 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-04-november-layoffs-spike-inflation-fed-rate-hike.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-04-november-layoffs-spike-inflation-fed-rate-hike.html</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <description> | Right: Trump Touts Factory Boom and Strong Jobs Outlook as Fed's 'Inflation Yips' Threaten Another Rate Hike | Left: Layoffs Surge to Highest November Since 2022 While Prices Climb — Trump's Economy Leaves Workers Behind</description>
+    <enclosure url="https://images.pexels.com/photos/9830822/pexels-photo-9830822.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>National Security Betrayal or Political Theater? Jensen Huang Faces Congress Over China Chips</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-02-jensen-huang-nvidia-congress-china-chips-testimony.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-02-jensen-huang-nvidia-congress-china-chips-testimony.html</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    <description> | Right: Nvidia CEO Defends American AI Dominance as Washington Bureaucrats Demand More Red Tape | Left: Reinstated Nvidia CEO Stonewalls Lawmakers as Top AI Chips Turn Up in China</description>
+    <enclosure url="https://images.pexels.com/photos/28767589/pexels-photo-28767589.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Affordable Power or Climate Surrender? EPA's Power Plant Rollback Takes Effect</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-11-28-epa-power-plant-emissions-rollback-takes-effect.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-11-28-epa-power-plant-emissions-rollback-takes-effect.html</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>EPA Administrator Lee Zeldin finalized the repeal of Biden-era greenhouse gas emission standards for coal and natural gas power plants, effective November 16, 2026 | Right: Zeldin Delivers Largest Power Sector Deregulation Ever to Keep Lights Affordable | Left: EPA Frees Coal Plants to Emit Billions of Tons of Carbon Pollution</description>
+    <enclosure url="https://images.pexels.com/photos/2800832/pexels-photo-2800832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Peace Through Strength or Endless Quagmire? The $48 Billion Iran War Hits Congress's Wallet</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-11-25-iran-war-funding-fight-december-deadline.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-11-25-iran-war-funding-fight-december-deadline.html</guid>
+    <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Pentagon officials tell Congress the Iran conflict has cost $48.3 billion as Senate Democrats threaten to block war funding in the December 11 spending bill. | Right: Democrats Threaten to Defund Troops Mid-War to Score Political Points | Left: An Unauthorized $48 Billion War Americans Never Voted For — And Congress Can't Stop It</description>
+    <enclosure url="https://images.pexels.com/photos/8175122/pexels-photo-8175122.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Blowout or Bust? Jobs Keep Coming But Inflation Keeps Eating Paychecks</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-11-24-jobs-report-inflation-paychecks-divide.html</link>
@@ -379,38 +411,6 @@
     <pubDate>Sun, 22 Mar 2026 12:00:00 +0000</pubDate>
     <description>U.S. Commission of Fine Arts approves 24-karat gold commemorative coin featuring President Trump for America's 250th anniversary, igniting debate over democratic norms and presidential imagery. | Right: Trump Gold Coin Honors America's 250th Anniversary with Strong Leadership | Left: Trump's 'Kingly' Gold Coin Breaks Democratic Norms for Personal Glorification</description>
     <enclosure url="https://images.pexels.com/photos/4386397/pexels-photo-4386397.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Innovation Catalyst or Corporate Handout? White House AI Framework Sparks Regulatory Battle</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-21-white-house-ai-framework-federal-state-regulation-debate.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-21-white-house-ai-framework-federal-state-regulation-debate.html</guid>
-    <pubDate>Sat, 21 Mar 2026 12:00:00 +0000</pubDate>
-    <description>White House releases National AI Legislative Framework urging Congress to preempt state regulations with a federal standard | Right: Trump Administration Champions American AI Dominance with Pro-Innovation Framework | Left: White House Pushes Corporate-Friendly AI Rules to Override State Consumer Protections</description>
-    <enclosure url="https://images.pexels.com/photos/17483850/pexels-photo-17483850.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Bipartisan Bill or Executive Action? Congress Passes Historic Housing Legislation While Trump Pushes Deregulation</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-16-housing-affordability-congress-bill-vs-trump-deregulation.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-16-housing-affordability-congress-bill-vs-trump-deregulation.html</guid>
-    <pubDate>Mon, 16 Mar 2026 12:00:00 +0000</pubDate>
-    <description>Senate passes bipartisan housing bill 89-10 to ban Wall Street investors while Trump signs executive orders eliminating environmental regulations for home construction | Right: Trump Cuts Red Tape to Build More Homes While Senate Passes Bloated Housing Bill Full of Washington Spending | Left: Senate Passes Landmark Housing Bill to Ban Wall Street Investors, But Trump Dismisses It and Pushes Environmental Rollbacks</description>
-    <enclosure url="https://images.pexels.com/photos/17410515/pexels-photo-17410515.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>National Security or Big Brother? DHS Seeks Access to Massive Child Support Database</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-15-dhs-child-support-database-immigration-enforcement-privacy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-15-dhs-child-support-database-immigration-enforcement-privacy.html</guid>
-    <pubDate>Sun, 15 Mar 2026 12:00:00 +0000</pubDate>
-    <description>Department of Homeland Security requested access to a massive federal database containing employment and child support information on millions of Americans, raising concerns about privacy and immigrat | Right: DHS Requests Critical Database Access to Track Down Illegal Immigrants, Secure Borders | Left: Trump's DHS Demands Invasive Access to Private Child Support Data of Millions of Americans</description>
-    <enclosure url="https://images.pexels.com/photos/8369648/pexels-photo-8369648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Judicial Overreach or Independence Protected? Judge Blocks Trump DOJ's Powell Investigation</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-14-judge-blocks-trump-doj-powell-federal-reserve-investigation.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-14-judge-blocks-trump-doj-powell-federal-reserve-investigation.html</guid>
-    <pubDate>Sat, 14 Mar 2026 12:00:00 +0000</pubDate>
-    <description> | Right: Activist Obama Judge Shields Fed Chair From Criminal Probe, DOJ Vows Appeal | Left: Federal Judge Protects Fed Independence, Blocks Trump's 'Politically Motivated' Powell Probe</description>
-    
   </item>
   </channel>
 </rss>
