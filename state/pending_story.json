@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-06",
+  "email_sent_at": "2026-12-06T18:08:01.556893",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Power of the Purse or Defunding the Troops? Iran War Limits Become the Price of Avoiding a Friday Shutdown",
+      "slug": "iran-war-funding-limits-shutdown-deadline",
+      "category": "taxes-budget",
+      "topic_id": "iran-war-funding-shutdown",
+      "topic_keywords": [
+        "Iran war funding",
+        "government shutdown",
+        "continuing resolution",
+        "naval blockade",
+        "war powers"
+      ],
+      "what_happened": "With federal money running out Friday, December 11, a cross-party bargain took shape over the weekend of December 5-6: curbs on offensive Iran operations traded for extra Pentagon munitions cash. The sticking point is the naval blockade of Iranian ports, which falls under the funding bar in Democrats' text and which several Republicans call non-negotiable; the Senate's first procedural vote on the stopgap vehicle is set for Monday.",
+      "policy_stakes": "At stake are Congress's purse-string check on a war it never authorized, emergency Pentagon money and a possible lapse in all federal funding.",
+      "right_coverage": "Fox News relays GOP warnings that Democrats would close the government to choke off war money, and Gateway Pundit says defunding the blockade would forfeit America's grip on oil lanes.",
+      "left_coverage": "CNN and AP-wire accounts cast the deadline as Democrats' first real leverage to restrain the war, following months of unsuccessful attempts.",
+      "exclusion_check": "It is a live appropriations and war-powers negotiation with bill text and scheduled votes, not a personal attack.",
+      "evidence_urls": [
+        "https://www.fox21online.com/news/us-world/democrats-see-new-leverage-to-restrict-trump-s-war-in-iran-as-a-possible-government/article_9e9a1d13-ce17-5d68-bbc9-3a2a6ce7aa24.html",
+        "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble",
+        "https://www.thegatewaypundit.com/2026/12/senate-democrats-move-defund-what-trump-calls-best/",
+        "https://www.thehawk.in/news/world/america/us-congressman-meeks-vows-push-to-cut-iran-war-funding"
+      ],
+      "scores": {
+        "policy_impact": 10,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 9,
+        "total": 37
+      },
+      "conservative_headline": "Democrats Threaten Shutdown to Defund Trump's Iran Blockade",
+      "liberal_headline": "Congress Finally Moves to Rein In Trump's Unauthorized Iran War",
+      "poll_question": "Should Congress cut off funding for offensive operations against Iran?",
+      "poll_option1_label": "Fund the Mission",
+      "poll_option1_desc": "Keep funding flowing; restrictions undercut troops and leverage over Iran.",
+      "poll_option2_label": "Use the Purse",
+      "poll_option2_desc": "Congress should bar money for a war it never authorized.",
+      "pexels_search_terms": "US Capitol night budget",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A live appropriations and war-powers fight with bill text and votes, covered by both right and left with opposing framings."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Sanctuary Wave or Local Control? Newly Blue States Prepare to Cut Off Cooperation With ICE",
+      "slug": "blue-states-end-ice-cooperation",
+      "category": "immigration",
+      "topic_id": "state-ice-cooperation-287g",
+      "topic_keywords": [
+        "ICE",
+        "287(g)",
+        "sanctuary states",
+        "Texas",
+        "immigration enforcement"
+      ],
+      "what_happened": "The November wave is about to cost ICE much of its state-level help, according to Wall Street Journal reporting relayed December 6: Texas and Ohio are among the flipped states where enforcement partnerships and detention arrangements now face cancellation or new oversight. The plans land as a December 4 ICE shooting in San Antonio fuels local demands for accountability.",
+      "policy_stakes": "The fight decides how far states can withhold police and jails from federal deportation efforts, which rely heavily on local handoffs.",
+      "right_coverage": "Fox News stresses inmates who walk free when sheriffs drop 48-hour ICE holds, and conservative commentary warns states are treating federal law as optional.",
+      "left_coverage": "NPR centers Texas advocates urging Gov.-elect Hinojosa to end the state's ICE partnership immediately upon taking office, citing violence against immigrants.",
+      "exclusion_check": "The story concerns state law and federal-state enforcement agreements, not any official's character.",
+      "evidence_urls": [
+        "https://theintelligent.us/politics/2026/democratic-led-states-gear-hinder-federal-immigration-enforcement",
+        "https://www.npr.org/2026/11/09/nx-s1-6032870/immigration-enforcement-ice-democrats-election",
+        "https://houstonpublicmedia.org/articles/news/politics/immigration/2026/12/05/568513/protesters-rally-against-ice-in-san-antonio-following-shooting",
+        "https://www.yahoo.com/news/politics/articles/virginia-sheriffs-ice-partnership-halted-223908888.html"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 9,
+        "freshness": 8,
+        "reader_stakes": 8,
+        "total": 33
+      },
+      "conservative_headline": "Blue-State Democrats Plot to Shield Illegal Immigrants From ICE",
+      "liberal_headline": "Voters Rejected ICE Abuses, and New Governors Move to End State Complicity",
+      "poll_question": "Should states be allowed to refuse cooperation with ICE?",
+      "poll_option1_label": "Enforce the Law",
+      "poll_option1_desc": "States must help ICE remove people here illegally, especially offenders.",
+      "poll_option2_label": "Local Control",
+      "poll_option2_desc": "States may keep their police out of federal deportation work.",
+      "pexels_search_terms": "immigration enforcement police officers",
+      "review": {
+        "verdict": "PASS",
+        "reason": "State-versus-federal immigration enforcement policy, with substantive coverage on both sides and a real disagreement."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Election Integrity or Voter Suppression? Supreme Court Takes Up Arizona's Proof-of-Citizenship Law",
+      "slug": "scotus-arizona-proof-of-citizenship-argument",
+      "category": "elections-redistricting",
+      "topic_id": "arizona-proof-of-citizenship-nvra",
+      "topic_keywords": [
+        "proof of citizenship",
+        "Arizona",
+        "NVRA",
+        "Supreme Court",
+        "voter rolls"
+      ],
+      "what_happened": "Tuesday, December 8, brings oral argument in RNC v. Mi Familia Vota, the test of Arizona's 2022 laws demanding documentary proof of citizenship from voters. Weekend previews on December 5-6 cast it as a gauge of how far Justices Thomas and Alito can pull the Court on election law.",
+      "policy_stakes": "Voter-registration paperwork rules and pre-election roll purges in many states hinge on the outcome.",
+      "right_coverage": "The Center Square and Headline USA spotlight election-integrity groups who say the Ninth Circuit stretched federal registration law to block state citizenship checks.",
+      "left_coverage": "Arizona Mirror relays voting-rights lawyers' warning that federal registration protections are at risk, and a syndicated analysis notes scant evidence of noncitizen voting.",
+      "exclusion_check": "It is a pending Supreme Court case on election law with a genuine integrity-versus-access dispute.",
+      "evidence_urls": [
+        "https://headlineusa.com/supreme-court-to-hear-citizenship-voting-case-tuesday/",
+        "https://www.yahoo.com/news/politics/articles/supreme-court-hear-citizenship-voting-141600465.html",
+        "https://mezha.net/eng/news/mezha-1c3449c5dd3c18e642a6ecd0_arizona_citizenship-proof_case",
+        "https://azmirror.com/2026/10/23/arizonas-proof-of-citizenship-voting-law-heads-to-the-supreme-court-in-december/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 8,
+        "freshness": 7,
+        "reader_stakes": 8,
+        "total": 31
+      },
+      "conservative_headline": "Supreme Court Weighs Arizona's Right to Keep Noncitizens Off Voter Rolls",
+      "liberal_headline": "Supreme Court Case Could Let States Block Eligible Voters Who Lack Papers",
+      "poll_question": "Should states require documentary proof of citizenship to register to vote?",
+      "poll_option1_label": "Require Proof",
+      "poll_option1_desc": "Documents are the only sure way to keep noncitizens from voting.",
+      "poll_option2_label": "Protect Access",
+      "poll_option2_desc": "Paper requirements block eligible citizens while noncitizen voting is rare.",
+      "pexels_search_terms": "voter registration ballot box",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A pending Supreme Court election-law case with a genuine integrity-versus-access dispute and framing from both sides."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Leverage or Tax on Consumers? Trump's January 1 Auto Tariff Threat Forces a Canada Deal Deadline",
+      "slug": "canada-auto-tariff-deadline-section-338",
+      "category": "trade-tariffs",
+      "topic_id": "canada-tariffs-section-338",
+      "topic_keywords": [
+        "tariffs",
+        "Canada",
+        "Section 338",
+        "auto tariffs",
+        "trade deal"
+      ],
+      "what_happened": "January 1 is the date Trump has set for doubling duties on Canadian cars and auto parts, and on December 6 Canadian leaders were still insisting any interim deal erase his Section 338 tariffs on about US$20 billion of goods. A G20 summit in Miami later this month is the likeliest stage for an announcement.",
+      "policy_stakes": "At stake are North American auto tariff rates and who controls trade taxes, since incoming Senate Democrats' Section 338 repeal needs veto-proof majorities.",
+      "right_coverage": "No right-leaning outlet piece surfaced this weekend; the White House case such outlets carry credits tariffs and tax cuts with reviving factories.",
+      "left_coverage": "Bloomberg and The Hill foreground Democratic plans to claw back tariff powers, tempered by an admission that some duties would stay.",
+      "exclusion_check": "The story is about tariff rates, statutory authority and a negotiating deadline, not personalities.",
+      "evidence_urls": [
+        "https://www.bnnbloomberg.ca/tariffs/2026/12/06/were-frustrated-bcs-new-premier-wants-section-338-tariffs-gone-in-any-new-us-deal/",
+        "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297",
+        "https://www.bloomberg.com/news/articles/2026-12-01/democrats-weigh-trump-tariff-clawback-but-signal-some-will-stay",
+        "https://thehill.com/business/6205219-democrats-target-trump-tariffs/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 6,
+        "reader_stakes": 8,
+        "total": 28
+      },
+      "conservative_headline": "Trump's Tariff Pressure Brings Canada Back to the Table Before January Deadline",
+      "liberal_headline": "Trump's Tariff Chaos Threatens Auto Jobs as Democrats Vow Repeal",
+      "poll_question": "Should the U.S. double auto tariffs on Canada if no deal is reached by January 1?",
+      "poll_option1_label": "Keep Pressure",
+      "poll_option1_desc": "Tariffs force fairer deals and bring factories home.",
+      "poll_option2_label": "Roll Back",
+      "poll_option2_desc": "Tariffs raise prices and Congress should reclaim trade authority.",
+      "pexels_search_terms": "auto factory border trucks",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The candidate itself says no right-leaning outlet coverage surfaced, so it isn't heavily covered by both sides."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Justice Delivered or Barbaric Spectacle? Military Carries Out First Execution in 65 Years by Firing Squad",
+      "slug": "fort-hood-hasan-firing-squad-execution",
+      "category": "crime-guns",
+      "topic_id": "military-death-penalty-firing-squad",
+      "topic_keywords": [
+        "death penalty",
+        "firing squad",
+        "Fort Hood",
+        "military justice",
+        "habeas review"
+      ],
+      "what_happened": "Fort Hood became the site of the military's first execution in 65 years on December 5, with Nidal Hasan, gunman in the base's 2009 massacre of 13 people, facing a 14-soldier firing squad. No court stopped it: the last filing died at the Supreme Court minutes beforehand, and the ACLU objects that federal habeas review never happened.",
+      "policy_stakes": "The execution tests whether federal and military capital punishment expands, by what method and with how much appellate review, in a country where a slim majority backed this one.",
+      "right_coverage": "Fox News, which had a reporter among the two media witnesses, and Defense Secretary Hegseth present it as overdue justice for an Islamist terrorist.",
+      "left_coverage": "The Intercept and Common Dreams carry defense counsel and abolitionists who call it a political show that trampled due process.",
+      "exclusion_check": "The subject is a presidentially approved execution and death-penalty procedure, not gossip about an individual.",
+      "evidence_urls": [
+        "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
+        "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+        "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+        "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 27
+      },
+      "conservative_headline": "Justice at Last: Fort Hood Terrorist Executed by Firing Squad",
+      "liberal_headline": "Trump Administration Revives Firing Squads While Skipping Habeas Review",
+      "poll_question": "Should the military and federal government keep carrying out executions?",
+      "poll_option1_label": "Carry Out Sentences",
+      "poll_option1_desc": "Mass murderers and terrorists should face the penalty juries imposed.",
+      "poll_option2_label": "End Executions",
+      "poll_option2_desc": "The death penalty is irreversible, politicized and should be abolished.",
+      "pexels_search_terms": "courtroom gavel military base",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A capital punishment and military procedure story covered by both sides, with a real policy disagreement over method and review."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Essential Removal Tool or Due-Process End Run? Supreme Court to Hear Third-Country Deportation Case",
+      "slug": "scotus-third-country-deportations-argument",
+      "category": "courts",
+      "topic_id": "third-country-removals-dvd",
+      "topic_keywords": [
+        "third-country deportations",
+        "Supreme Court",
+        "due process",
+        "DHS",
+        "removal orders"
+      ],
+      "what_happened": "Wednesday, December 9, is argument day for DHS v. D.V.D., the challenge to sending deportees to countries absent from their removal orders without notice or a chance to raise torture fears. December 6 previews noted that the policy has stayed alive through three interim orders from the Court's majority.",
+      "policy_stakes": "Notice and hearing rights before removal to an unfamiliar country, for anyone with a final deportation order, hang on the decision expected by late June.",
+      "right_coverage": "No right-outlet article surfaced in this search; the administration's position, as NPR relays it, is that the practice is indispensable for expelling dangerous offenders.",
+      "left_coverage": "USA Today and Common Dreams lead with people sent to places where they have no ties and with the liberal justices' sharp dissents.",
+      "exclusion_check": "It is a merits case on deportation procedure with a real security-versus-due-process split.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/us/articles/third-country-problem-trump-deportations-100347331.html",
+        "https://www.npr.org/2026/09/29/g-s1-145266/supreme-court-trump-third-country-deportations",
+        "https://www.scotusblog.com/2026/09/supreme-court-to-hear-argument-on-trump-administrations-deportation-of-immigrants-to-third-party/",
+        "https://www.nacionale.com/en/articles/what-are-third-country-deportations-supreme-court-december-9-central-african-republic"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 6,
+        "total": 27
+      },
+      "conservative_headline": "Supreme Court Poised to Back Trump's Power to Deport Criminal Aliens to Third Countries",
+      "liberal_headline": "Supreme Court Weighs Whether Trump Can Send Migrants to Countries They've Never Seen",
+      "poll_question": "Should the government deport people to third countries without advance notice and a hearing?",
+      "poll_option1_label": "Allow Removals",
+      "poll_option1_desc": "Third-country removal is needed when home countries refuse dangerous deportees.",
+      "poll_option2_label": "Require Hearings",
+      "poll_option2_desc": "Everyone deserves notice and a chance to raise torture fears.",
+      "pexels_search_terms": "supreme court building columns",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No right-leaning outlet coverage surfaced, so the both-sides heavy coverage test isn't met."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Enforcing Disarmament or Sabotaging the Truce? Israel Kills Hamas Military Chief as Trump's Board of Peace Plan Stalls",
+      "slug": "israel-kills-hamas-chief-board-of-peace-plan",
+      "category": "foreign-policy-war",
+      "topic_id": "gaza-board-of-peace-disarmament",
+      "topic_keywords": [
+        "Gaza",
+        "Hamas",
+        "Board of Peace",
+        "Israel",
+        "ceasefire"
+      ],
+      "what_happened": "Hamas lost its military chief, Nafiz Sobaih, on Sunday, December 6, in an Israeli airstrike on a Gaza City apartment, with three other commanders and two children among the dead. Staged disarmament-for-withdrawal, the core of the US-backed ceasefire plan, is now in doubt: Netanyahu, who ordered the strike, insists Hamas disarm fully first, while the Board of Peace envoy still wants a stabilization force inside Gaza within two months.",
+      "policy_stakes": "The US-designed Gaza settlement of a stabilization force, technocratic governance and Hamas disarmament depends on whether Washington presses Israel or Hamas to move first.",
+      "right_coverage": "A Jerusalem Post opinion piece defends Israel's hard line, faulting the Trump plan for never assigning anyone the job of disarming Hamas; U.S. conservative outlets were not surfaced.",
+      "left_coverage": "NPR highlights the Board of Peace's own complaint about Israeli delays and the two children among the dead.",
+      "exclusion_check": "It concerns a military strike and the fate of a US-run peace framework, not a personality dispute.",
+      "evidence_urls": [
+        "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "https://pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+        "https://timesofisrael.com/board-of-peace-says-it-exerted-massive-pressure-on-israel-but-regional-leaders-say-it-wasnt-enough",
+        "https://www.jpost.com/opinion/article-916957"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 26
+      },
+      "conservative_headline": "Israel Eliminates Hamas Military Chief Rebuilding Terror Forces Under Ceasefire",
+      "liberal_headline": "Israeli Strike Kills Children and Imperils Trump's Own Gaza Peace Plan",
+      "poll_question": "Should the U.S. press Israel to halt strikes while Hamas disarms in stages?",
+      "poll_option1_label": "Back Israel",
+      "poll_option1_desc": "Hamas must fully disarm before Israel pulls back or stops strikes.",
+      "poll_option2_label": "Enforce the Deal",
+      "poll_option2_desc": "Washington should hold Israel to phased withdrawal and stop strikes.",
+      "pexels_search_terms": "Gaza city rubble ceasefire",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "U.S. conservative outlets weren't surfaced, only a foreign opinion piece, so there is no confirmed heavy coverage from both sides."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Clearing the Backlog or Dodging Scrutiny? Senate GOP Moves to Confirm 103 Trump Nominees in One Vote",
+      "slug": "senate-en-bloc-103-trump-nominees",
+      "category": "agency-power",
+      "topic_id": "lame-duck-en-bloc-nominations",
+      "topic_keywords": [
+        "nominations",
+        "en bloc",
+        "Senate rules",
+        "lame duck",
+        "Thune"
+      ],
+      "what_happened": "Monday evening, December 7, is when Thune's resolution to confirm 103 Trump nominees in a single roll call reaches its adoption vote, following a 51-36 cloture win on December 3. The January handover of the Senate to Democrats drives the rush, and the package carries U.S. attorneys, marshals and picks for the FEC, Treasury, HHS and HUD.",
+      "policy_stakes": "Staffing of agencies and prosecutors' offices for Trump's final two years is on the line, along with whether simple-majority batch confirmations become the Senate norm.",
+      "right_coverage": "American Wire scolds Thune for acting only in the lame duck, while The New Neo welcomes the batch moving ahead.",
+      "left_coverage": "No left-outlet article surfaced in this search; Bloomberg Government's straight account ties the push to Democrats assuming the majority in January.",
+      "exclusion_check": "The story is a Senate rules and confirmation vote, with individual nominees incidental.",
+      "evidence_urls": [
+        "https://news.bloomberglaw.com/bloomberg-government-news/senate-gop-tees-up-package-to-confirm-over-100-trump-nominees",
+        "https://qncnews.com/2026/12/04/senate-votes-51-to-36-to-advance-en-bloc-vote-on-103-trump-nominees/",
+        "https://americanwirenews.com/too-little-too-late-gop-senate-finally-does-something-worthwhile/",
+        "https://thenewneo.com/2026/12/04/103-nominees-moving-forward-in-the-senate/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 5,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 23
+      },
+      "conservative_headline": "Senate Republicans Beat Democrat Obstruction to Confirm 103 Trump Nominees",
+      "liberal_headline": "Lame-Duck GOP Rams Through 103 Trump Picks Without Individual Votes",
+      "poll_question": "Should the Senate confirm large batches of nominees in a single vote?",
+      "poll_option1_label": "Confirm Them",
+      "poll_option1_desc": "Presidents deserve their teams; blanket obstruction forced batch votes.",
+      "poll_option2_label": "Vote Individually",
+      "poll_option2_desc": "Each nominee deserves scrutiny, especially after voters flipped the Senate.",
+      "pexels_search_terms": "senate chamber capitol dome",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No left-outlet coverage surfaced, so heavy coverage from both sides isn't established."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Cutting Costs or Dirtying Port Air? Congress Sends Trump Repeal of California's Ship Emissions Rules",
+      "slug": "congress-overturns-california-ship-emissions-waivers",
+      "category": "energy-environment",
+      "topic_id": "california-vessel-emissions-cra",
+      "topic_keywords": [
+        "California",
+        "Congressional Review Act",
+        "ship emissions",
+        "EPA waiver",
+        "ports"
+      ],
+      "what_happened": "Two Congressional Review Act resolutions erasing EPA sign-off on California's pollution rules for docked ships and harbor craft now sit on Trump's desk after Senate passage on December 3 by 51-46 and 50-39. Follow-up coverage through December 4 stressed that the state rules have not automatically lapsed and that a legal dispute over the maneuver persists.",
+      "policy_stakes": "Roughly $4.8 billion in claimed compliance savings is set against projected health gains, and the vote tests whether Congress can cancel California's clean-air waivers through the Review Act.",
+      "right_coverage": "The Daily Caller and Conservative Brief cheer the votes as sparing shippers and consumers billions in California-imposed costs.",
+      "left_coverage": "Left-outlet coverage was thin in this search; clean-air advocates quoted in trade press warn that port communities lose protections projected to avert hundreds of premature deaths.",
+      "exclusion_check": "It is legislation awaiting signature on state-versus-federal regulatory power, not a personal controversy.",
+      "evidence_urls": [
+        "https://dailycaller.com/2026/12/04/senate-california-port-rules-tugboats-docked-ships-james-gallagher-alex-padilla/",
+        "https://www.seatrade-maritime.com/regulations/congress-strikes-down-california-s-2-3bn-at-berth-emissions-mandate",
+        "https://shipandbunker.com/news/am/539961-us-senate-votes-to-roll-back-californias-shore-power-rules-for-ships-at-berth",
+        "https://conservativebrief.com/senate-votes-2-106256/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 5,
+        "reader_stakes": 5,
+        "total": 22
+      },
+      "conservative_headline": "Congress Sinks California's Costly Green Mandates on Ships and Tugboats",
+      "liberal_headline": "Republicans Gut Clean-Air Rules Protecting California Port Communities",
+      "poll_question": "Should Congress override California's emissions rules for ships and harbor craft?",
+      "poll_option1_label": "Override",
+      "poll_option1_desc": "One state shouldn't impose costly rules on national commerce.",
+      "poll_option2_label": "Let California Regulate",
+      "poll_option2_desc": "States may protect port communities' air under longstanding waivers.",
+      "pexels_search_terms": "container ship port smoke",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Left-outlet coverage was thin, so the story isn't covered heavily by both sides."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 447.6,
+    "input_tokens": 509144,
+    "output_tokens": 49929
+  }
+}
