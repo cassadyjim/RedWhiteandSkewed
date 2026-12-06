@@ -1467,7 +1467,17 @@ def handle_option_1(state):
         else:
             log_message("Story generation did not return an image URL — keeping earlier image_data")
     else:
-        log_message("Warning: Could not generate full content — publishing with headlines only")
+        log_message("Error: Could not generate full content — NOT publishing a headline-only story")
+        try:
+            send_simple_email(
+                "jim@redwhiteandskewed.com",
+                "RWS story generation failed - nothing published",
+                "Story: " + str(story_data.get("title", "")) + "\n\nFull article generation failed, so no story was published. "
+                "Check the Reply Monitor logs in GitHub Actions.",
+            )
+        except Exception as e:
+            log_message(f"Warning: failure email not sent: {e}")
+        return False
 
     # Step 3: Save complete story JSON (with full content if available)
     if not story_filename:
