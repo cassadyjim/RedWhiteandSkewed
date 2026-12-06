@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:51:25 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Build Faster or Pollute Faster? House Passes BAAJA Permitting Bill Backed by Energy and Tech</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-06-house-passes-baaja-permitting-reform-bill.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-06-house-passes-baaja-permitting-reform-bill.html</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The House passed the Bipartisan American Affordability and Jobs Act, a sweeping federal permitting overhaul, by 249 to 176 on Dec. 1, and President Trump signed it into law on Dec. 3. | Right: House Slashes Red Tape to Unleash American Energy and AI Dominance | Left: House Guts Environmental Protections in Gift to Big Oil and Big Tech</description>
+    <enclosure url="https://images.pexels.com/photos/33448107/pexels-photo-33448107.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-04-november-layoffs-spike-inflation-fed-rate-hike.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Thu, 21 May 2026 12:00:00 +0000</pubDate>
     <description>The Justice Department announced a $1.776 billion fund to compensate alleged victims of government 'weaponization,' sparking fierce debate over whether it's justice or corruption. | Right: Trump Administration Creates Fund to Compensate Victims of Biden's Weaponized DOJ | Left: Trump Raids Treasury for $1.8 Billion Slush Fund to Pay Off Political Allies</description>
     <enclosure url="https://images.pexels.com/photos/5668882/pexels-photo-5668882.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Presidential Portrait or King Complex? Trump Gold Coin Divides America on 250th Birthday</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-03-22-trump-gold-coin-commemorative-controversy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-03-22-trump-gold-coin-commemorative-controversy.html</guid>
-    <pubDate>Sun, 22 Mar 2026 12:00:00 +0000</pubDate>
-    <description>U.S. Commission of Fine Arts approves 24-karat gold commemorative coin featuring President Trump for America's 250th anniversary, igniting debate over democratic norms and presidential imagery. | Right: Trump Gold Coin Honors America's 250th Anniversary with Strong Leadership | Left: Trump's 'Kingly' Gold Coin Breaks Democratic Norms for Personal Glorification</description>
-    <enclosure url="https://images.pexels.com/photos/4386397/pexels-photo-4386397.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
