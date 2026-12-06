@@ -26,6 +26,8 @@ from urllib.error import URLError
 import time
 
 SCRIPT_DIR = pathlib.Path(__file__).parent
+sys.path.insert(0, str(SCRIPT_DIR))
+import rws_selector as sel  # noqa: E402
 HISTORY_FILE = SCRIPT_DIR / "story_history.json"
 LOG_FILE = pathlib.Path("/tmp/rws_daily_auto.log")
 LOCK_FILE = pathlib.Path("/tmp/rws_daily.lock")
@@ -121,203 +123,14 @@ def check_lock_file(force=False):
 
 
 def load_history():
-    """Load story history from JSON file."""
-    if not HISTORY_FILE.exists():
-        log_message("History file not found, starting with empty history")
-        return []
-    
-    try:
-        with open(HISTORY_FILE, "r") as f:
-            data = json.load(f)
-            return data.get("stories", [])
-    except Exception as e:
-        log_message(f"Error loading history: {e}")
-        return []
+    """Story history (shared implementation lives in rws_selector)."""
+    return sel.load_history()
 
 
-def save_history(stories):
-    """Save stories to history JSON file."""
-    try:
-        data = {
-            "_description": "Tracks story topics published in the last 7 days. Auto-updated by rws_daily_auto.py.",
-            "stories": stories
-        }
-        with open(HISTORY_FILE, "w") as f:
-            json.dump(data, f, indent=2)
-        log_message(f"History saved with {len(stories)} entries")
-    except Exception as e:
-        log_message(f"Error saving history: {e}")
-
-
-def get_recent_topics(days=7):
-    """Get set of topic keywords from last N days."""
-    stories = load_history()
-    cutoff_date = datetime.date.today() - datetime.timedelta(days=days)
-    recent_topics = set()
-    
-    for story in stories:
-        try:
-            story_date = datetime.date.fromisoformat(story.get("date", ""))
-            if story_date >= cutoff_date:
-                topic = story.get("topic", "")
-                if topic:
-                    recent_topics.add(topic)
-        except Exception as e:
-            log_message(f"Error parsing story date: {e}")
-    
-    log_message(f"Found {len(recent_topics)} recent topics in last {days} days")
-    return recent_topics
-
-
-def add_to_history(date_str, slug, topic):
-    """Add new story to history and prune old entries."""
-    stories = load_history()
-    
-    stories.append({
-        "date": date_str,
-        "slug": slug,
-        "topic": topic
-    })
-    
-    cutoff_date = datetime.date.today() - datetime.timedelta(days=14)
-    stories = [
-        s for s in stories 
-        if datetime.date.fromisoformat(s.get("date", "")) >= cutoff_date
-    ]
-    
-    save_history(stories)
+def add_to_history(date_str, slug, topic, **kwargs):
+    """Add a published story to history; entries older than 14 days are pruned."""
+    sel.add_to_history(date_str, slug, topic, **kwargs)
     log_message(f"Added story to history: {slug}")
-
-
-def select_story(recent_topics):
-    """Call Anthropic API with live web search to select 10 story candidates for today.
-
-    Uses web_search_20250305 so Claude actually searches for today's news
-    rather than drawing from training data (which would produce stale 2025 stories).
-    Returns a list of 10 story dicts. The user picks one by replying 1–10.
-    """
-    try:
-        import anthropic
-    except ImportError:
-        log_message("Error: anthropic library not installed. Run: pip install anthropic")
-        return None
-
-    if not ENV.get("ANTHROPIC_API_KEY"):
-        log_message("Error: ANTHROPIC_API_KEY not set in .env")
-        return None
-
-    today = datetime.date.today().isoformat()
-    recent_topics_str = ", ".join(sorted(recent_topics)) if recent_topics else "None"
-
-    system_prompt = f"""You are the story selector for Red White & Skewed, a political news site that covers stories with maximum partisan divide. TODAY IS {today}. You MUST use web_search to find today's real breaking news — do NOT use stories from your training data."""
-
-    user_prompt = f"""TODAY IS {today}. Recent topics already covered (AVOID these): {recent_topics_str}.
-
-STEP 1 — Search broadly across multiple issue areas. Run ALL of these searches:
-- "US political news {today}"
-- "breaking news politics today"
-- "Congress White House news today"
-- "Supreme Court ruling news today"
-- "economy inflation jobs news today"
-- "immigration border news today"
-- "foreign policy military news today"
-- "culture war education news today"
-
-STEP 2 — From your search results, identify 10 stories with strong partisan divide happening RIGHT NOW (today or yesterday at the earliest). Each must be a story that conservatives and liberals are framing very differently.
-
-MANDATORY DIVERSITY RULES — your 10 stories MUST span at least 6 different issue areas from this list:
-1. Political investigations / legal / DOJ / courts
-2. Economy / inflation / jobs / taxes / budget
-3. Immigration / border / deportation
-4. Foreign policy / military / national security
-5. Culture / education / social issues / DEI
-6. Environment / climate / energy
-7. Healthcare / social programs
-8. Congress / legislation / elections
-9. Supreme Court / judiciary
-10. Tech / AI / regulation / media
-
-Do NOT pick multiple stories from the same issue area. Avoid topics already covered (listed above).
-
-STEP 3 — Return ONLY a valid JSON array of exactly 10 story objects (no markdown, no explanation) with these exact keys per story:
-[
-  {{
-    "title": "RWS-style headline framed as 'X or Y? Description'",
-    "slug": "url-safe-filename-no-spaces",
-    "topic_keywords": ["keyword1", "keyword2", "keyword3", "keyword4", "keyword5"],
-    "conservative_headline": "How Fox News would frame this headline",
-    "liberal_headline": "How MSNBC would frame this headline",
-    "poll_question": "Short question about the core debate",
-    "poll_option1_label": "Conservative label (1-3 words)",
-    "poll_option1_desc": "Conservative position description (under 15 words)",
-    "poll_option2_label": "Liberal label (1-3 words)",
-    "poll_option2_desc": "Liberal position description (under 15 words)",
-    "pexels_search_terms": "3-4 keywords for finding a relevant photo"
-  }},
-  ... 9 more stories ...
-]"""
-
-    try:
-        client = anthropic.Anthropic(api_key=ENV["ANTHROPIC_API_KEY"])
-        tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 8}]
-        messages = [{"role": "user", "content": user_prompt}]
-
-        response_text = ""
-        for iteration in range(12):
-            response = client.messages.create(
-                model="claude-opus-5-5",
-                max_tokens=12000,
-                system=system_prompt,
-                tools=tools,
-                messages=messages,
-            )
-            log_message(f"Story selection iteration {iteration + 1}: stop_reason={response.stop_reason}")
-
-            if response.stop_reason == "end_turn":
-                for block in response.content:
-                    if hasattr(block, "text"):
-                        response_text += block.text
-                break
-            elif response.stop_reason == "pause_turn":
-                messages.append({"role": "assistant", "content": response.content})
-            else:
-                for block in response.content:
-                    if hasattr(block, "text"):
-                        response_text += block.text
-                break
-
-        if not response_text:
-            log_message("Error: No text response from story selection")
-            return None
-
-        # Strip markdown fences if present
-        response_text = re.sub(r'^```(?:json)?\s*', '', response_text.strip(), flags=re.MULTILINE)
-        response_text = re.sub(r'\s*```$', '', response_text.strip(), flags=re.MULTILINE)
-
-        # Find the JSON array [...] in the response
-        array_match = re.search(r'\[.*\]', response_text, re.DOTALL)
-        if not array_match:
-            log_message(f"Error: No JSON array found in story selection response: {response_text[:200]}")
-            return None
-
-        stories = json.loads(array_match.group())
-        if not isinstance(stories, list) or len(stories) == 0:
-            log_message(f"Error: Expected JSON array of stories, got: {type(stories)}")
-            return None
-
-        # Trim to exactly 10 if we got more
-        stories = stories[:10]
-        log_message(f"Stories selected: {len(stories)} candidates")
-        for i, s in enumerate(stories, 1):
-            log_message(f"  {i}. {s.get('slug', 'unknown')} — {s.get('title', '')[:60]}")
-        return stories
-
-    except json.JSONDecodeError as e:
-        log_message(f"Error parsing story selection JSON: {e}")
-        return None
-    except Exception as e:
-        log_message(f"Error calling Anthropic API for story selection: {e}")
-        return None
 
 
 def find_pexels_image(search_terms):
@@ -404,7 +217,7 @@ def find_pexels_image(search_terms):
         return {"url": "", "page": "", "credit": "Image search failed"}
 
 
-def send_story_email(stories):
+def send_story_email(stories, auto_index=None, auto_grace_min=0):
     """Send HTML email with 10 numbered story options to jim@redwhiteandskewed.com.
 
     The user replies with the number (1–10) of the story they want published.
@@ -420,7 +233,10 @@ def send_story_email(stories):
         log_message("Error: SMTP_PASSWORD not set in .env")
         return False
 
-    subject = f"🗞️ RWS Story Choices — {today} — Reply 1–{len(stories)} to Publish"
+    if auto_index is not None:
+        subject = f"🗞️ RWS Story Choices — {today} — Auto-publishing #{auto_index + 1} (reply 1–{len(stories)} to override)"
+    else:
+        subject = f"🗞️ RWS Story Choices — {today} — Reply 1–{len(stories)} to Publish"
 
     # Build numbered story cards
     stories_html = ""
@@ -429,12 +245,24 @@ def send_story_email(stories):
         con_head = story.get("conservative_headline", "")
         lib_head = story.get("liberal_headline", "")
         bg_color = "#ffffff" if i % 2 == 0 else "#f9f9f9"
+        review = story.get("review") or {}
+        pick_badge = ""
+        if auto_index is not None and i - 1 == auto_index:
+            bg_color = "#e8f6ec"
+            pick_badge = '<span style="background:#27ae60;color:#fff;border-radius:4px;padding:2px 8px;font-size:12px;margin-left:8px;">AUTO-PICK</span>'
+        scores = story.get("scores") or {}
+        meta_line = " · ".join(x for x in [
+            story.get("category", ""),
+            f"score {scores.get('total')}/40" if scores.get("total") else "",
+            f"review: {review.get('verdict')} — {review.get('reason')}" if review.get("verdict") else "",
+        ] if x)
         stories_html += f"""
         <div style="background: {bg_color}; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 12px 0;">
             <p style="margin: 0 0 8px 0; font-size: 22px; font-weight: bold; color: #1a1a1a;">
                 <span style="display: inline-block; background: #1a1a1a; color: white; border-radius: 50%; width: 32px; height: 32px; text-align: center; line-height: 32px; margin-right: 10px; font-size: 16px;">{i}</span>
-                {title}
+                {title}{pick_badge}
             </p>
+            <p style="margin: 2px 0 6px 42px; color: #777; font-size: 12px;">{meta_line}</p>
             <p style="margin: 6px 0 4px 42px; color: #c0392b; font-size: 13px;">
                 🔴 <strong>Right:</strong> {con_head}
             </p>
@@ -442,6 +270,15 @@ def send_story_email(stories):
                 🔵 <strong>Left:</strong> {lib_head}
             </p>
         </div>"""
+
+    if auto_index is not None:
+        banner_html = (f"<strong>Fully automatic:</strong> story #{auto_index + 1} will be generated, published and "
+                       f"verified in about {auto_grace_min}–{auto_grace_min + 30} minutes. "
+                       f"To pick a different one, <strong>reply with its number (1–{len(stories)})</strong> before then. "
+                       "No reply needed otherwise.")
+    else:
+        banner_html = (f"<strong>Reply to this email with a number (1–{len(stories)})</strong> to publish that story today. "
+                       "No reply by 9 AM tomorrow = story skipped.")
 
     html_body = f"""
     <html>
@@ -454,8 +291,7 @@ def send_story_email(stories):
 
             <div style="background: #fff3cd; border-left: 4px solid #f39c12; padding: 14px 18px; border-radius: 6px; margin-bottom: 20px;">
                 <p style="margin: 0; font-size: 15px;">
-                    <strong>Reply to this email with a number (1–{len(stories)})</strong> to publish that story today.
-                    No reply by 9 AM tomorrow = story skipped.
+                    {banner_html}
                 </p>
             </div>
 
@@ -490,7 +326,7 @@ def send_story_email(stories):
         return False
 
 
-def save_state(stories):
+def save_state(stories, auto_index=None, meta=None):
     """Save list of 10 story candidates to state/pending_story.json for reply_monitor.
 
     The reply_monitor reads this and uses the user's reply number (1–10) to look up
@@ -504,6 +340,11 @@ def save_state(stories):
         "email_sent_at": email_sent_at,
         "stories": stories,   # list of up to 10 story dicts
     }
+    if auto_index is not None:
+        state["auto_pick_index"] = auto_index        # 0-based index into stories
+        state["auto_attempts"] = 0
+    if meta:
+        state["selector_meta"] = {k: meta.get(k) for k in ("model", "searches", "seconds", "input_tokens", "output_tokens")}
 
     try:
         STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -516,11 +357,28 @@ def save_state(stories):
         return False
 
 
+def send_alert(subject, body):
+    """Plain-text alert email to Jim (best effort)."""
+    try:
+        from email.mime.text import MIMEText as _MT
+        msg = _MT(body)
+        msg["Subject"] = subject
+        msg["From"] = ENV.get("SMTP_FROM", "info@redwhiteandskewed.com")
+        msg["To"] = "jim@redwhiteandskewed.com"
+        ctx = ssl.create_default_context()
+        with smtplib.SMTP_SSL(ENV.get("SMTP_HOST", "send.one.com"), int(ENV.get("SMTP_PORT", "465")), context=ctx) as srv:
+            srv.login(msg["From"], ENV.get("SMTP_PASSWORD", ""))
+            srv.sendmail(msg["From"], msg["To"], msg.as_string())
+    except Exception as e:
+        log_message(f"Warning: alert email failed: {e}")
+
+
 def main():
     """Main execution function."""
     parser = argparse.ArgumentParser(description="Red White & Skewed Daily Story Automation")
     parser.add_argument("--test-email", action="store_true", help="Send test email only")
     parser.add_argument("--force", action="store_true", help="Run even if already ran today")
+    parser.add_argument("--dry-run", action="store_true", help="Select + review stories and print them; no email, no state, no lock")
     args = parser.parse_args()
     
     log_message("=" * 60)
@@ -550,31 +408,54 @@ def main():
         log_message("Test email completed")
         return
     
+    if args.dry_run:
+        result = sel.select_daily(ENV.get("ANTHROPIC_API_KEY", ""), log=log_message)
+        if not result:
+            log_message("Dry run: selection failed")
+            return
+        for i, st in enumerate(result["stories"]):
+            mark = "  <== AUTO-PICK" if i == result["top_index"] else ""
+            rv = (st.get("review") or {})
+            log_message(f"{i + 1}. [{st.get('category')}] {st.get('title')} | {rv.get('verdict')}: {rv.get('reason')}{mark}")
+        log_message(f"Meta: {result['meta']}")
+        return
+
     if not check_lock_file(force=args.force):
         log_message("Exiting: Script already ran today")
         return
     
     try:
-        recent_topics = get_recent_topics(days=7)
+        auto_mode = os.environ.get("RWS_AUTO_PICK", ENV.get("RWS_AUTO_PICK", "1")) != "0"
+        grace = int(os.environ.get("RWS_AUTO_GRACE_MIN", "45"))
 
-        stories = select_story(recent_topics)
-        if not stories:
-            log_message("Error: Failed to select stories, aborting")
+        result = sel.select_daily(ENV.get("ANTHROPIC_API_KEY", ""), log=log_message)
+        if not result or not result["stories"]:
+            log_message("Error: no usable stories selected, aborting")
+            send_alert("RWS selector: no stories today",
+                       "The selector returned no usable candidates (API error, or every candidate repeated a topic "
+                       "from the last 5 days). Nothing will be published unless you run it manually.")
             return
+        stories = result["stories"]
+        auto_index = result["top_index"] if auto_mode else None
+        if auto_mode and auto_index is None:
+            send_alert("RWS selector: every candidate rejected",
+                       "The standards review rejected all of today's candidates, so nothing will auto-publish. "
+                       "Reply to the selection email with a number to publish one anyway.")
 
-        # No image search here — images are fetched only when the user picks a story
-        # (in handle_option_1 → generate_full_story). This avoids wasting 10 image
-        # searches for stories that will never be published.
+        # No image search here — images are fetched only when a story is chosen
+        # (handle_option_1 → generate_full_story).
 
-        email_sent = send_story_email(stories)
+        email_sent = send_story_email(stories, auto_index=auto_index, auto_grace_min=grace)
         if not email_sent:
             log_message("Error: Failed to send email, aborting")
             return
 
-        save_state(stories)
+        save_state(stories, auto_index=auto_index, meta=result["meta"])
 
-        log_message(f"Success: {len(stories)} story options emailed. Waiting for user reply (1–{len(stories)})...")
-        
+        log_message(f"Success: {len(stories)} options emailed; "
+                    + (f"auto-pick #{auto_index + 1} publishes after {grace} min unless overridden"
+                       if auto_index is not None else "waiting for user reply"))
+
     except Exception as e:
         log_message(f"Unexpected error in main: {e}")
         import traceback

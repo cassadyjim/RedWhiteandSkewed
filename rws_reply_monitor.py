@@ -29,6 +29,8 @@ from urllib.error import URLError
 import time
 
 SCRIPT_DIR = pathlib.Path(__file__).parent
+sys.path.insert(0, str(SCRIPT_DIR))
+import rws_selector as sel  # noqa: E402
 HISTORY_FILE = SCRIPT_DIR / "story_history.json"
 LOG_FILE = pathlib.Path("/tmp/rws_reply_monitor.log")
 STATE_FILE = SCRIPT_DIR / "state" / "pending_story.json"
@@ -124,140 +126,29 @@ def save_history(stories):
         log_message(f"Error saving history: {e}")
 
 
-def get_recent_topics(days=7):
-    """Get set of topic keywords from last N days."""
-    stories = load_history()
-    cutoff_date = datetime.date.today() - datetime.timedelta(days=days)
-    recent_topics = set()
-    
-    for story in stories:
-        try:
-            story_date = datetime.date.fromisoformat(story.get("date", ""))
-            if story_date >= cutoff_date:
-                topic = story.get("topic", "")
-                if topic:
-                    recent_topics.add(topic)
-        except Exception as e:
-            log_message(f"Error parsing story date: {e}")
-    
-    log_message(f"Found {len(recent_topics)} recent topics in last {days} days")
-    return recent_topics
+def get_recent_topics(days=sel.DEDUP_DAYS):
+    """Set of topic strings published in the last N days (default: the 5-day no-repeat window)."""
+    topics = {e.get("topic", "") for e in sel.recent_entries(days) if e.get("topic")}
+    log_message(f"Found {len(topics)} recent topics in last {days} days")
+    return topics
 
 
-def add_to_history(date_str, slug, topic):
-    """Add new story to history and prune old entries."""
-    stories = load_history()
-    
-    stories.append({
-        "date": date_str,
-        "slug": slug,
-        "topic": topic
-    })
-    
-    cutoff_date = datetime.date.today() - datetime.timedelta(days=14)
-    stories = [
-        s for s in stories 
-        if datetime.date.fromisoformat(s.get("date", "")) >= cutoff_date
-    ]
-    
-    save_history(stories)
+def add_to_history(date_str, slug, topic, **kwargs):
+    """Record a published story (title/topic_id/category/keywords power the 5-day dedup)."""
+    sel.add_to_history(date_str, slug, topic, **kwargs)
     log_message(f"Added story to history: {slug}")
 
 
 def select_story(recent_topics):
-    """Call Anthropic API with live web search to select today's breaking story.
-
-    Uses web_search_20250305 so Claude actually searches for today's news
-    rather than drawing from training data (which would produce stale 2025 stories).
-    """
-    try:
-        import anthropic
-    except ImportError:
-        log_message("Error: anthropic library not installed. Run: pip install anthropic")
+    """Pick ONE replacement story (used by option 2) via the shared selector."""
+    key = ENV.get("ANTHROPIC_API_KEY")
+    if not key:
+        log_message("Error: ANTHROPIC_API_KEY not set")
         return None
-
-    if not ENV.get("ANTHROPIC_API_KEY"):
-        log_message("Error: ANTHROPIC_API_KEY not set in .env")
+    result = sel.select_daily(key, log=log_message)
+    if not result or result["top_index"] is None:
         return None
-
-    today = datetime.date.today().isoformat()
-    recent_topics_str = ", ".join(sorted(recent_topics)) if recent_topics else "None"
-
-    system_prompt = f"""You are the story selector for Red White & Skewed, a political news site that covers stories with maximum partisan divide. TODAY IS {today}. You MUST use web_search to find today's real breaking news — do NOT use stories from your training data."""
-
-    user_prompt = f"""TODAY IS {today}. Recent topics already covered (AVOID these): {recent_topics_str}.
-
-STEP 1 — Search for today's breaking US political news. Run these searches:
-- "US political news {today}"
-- "breaking news politics today"
-- "Congress White House news today"
-- "top political story today partisan"
-
-STEP 2 — From your search results, identify the ONE story with the strongest partisan divide happening RIGHT NOW (today or yesterday at the earliest). It must be a story that conservatives and liberals are framing very differently.
-
-STEP 3 — Return ONLY a valid JSON object (no markdown, no explanation) with these exact keys:
-{{
-  "title": "RWS-style headline framed as 'X or Y? Description'",
-  "slug": "url-safe-filename-no-spaces",
-  "topic_keywords": ["keyword1", "keyword2", "keyword3", "keyword4", "keyword5"],
-  "conservative_headline": "How Fox News would frame this headline",
-  "liberal_headline": "How MSNBC would frame this headline",
-  "poll_question": "Short question about the core debate",
-  "poll_option1_label": "Conservative label (1-3 words)",
-  "poll_option1_desc": "Conservative position description (under 15 words)",
-  "poll_option2_label": "Liberal label (1-3 words)",
-  "poll_option2_desc": "Liberal position description (under 15 words)",
-  "pexels_search_terms": "3-4 keywords for finding a relevant photo"
-}}"""
-
-    try:
-        client = anthropic.Anthropic(api_key=ENV["ANTHROPIC_API_KEY"])
-        tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 6}]
-        messages = [{"role": "user", "content": user_prompt}]
-
-        response_text = ""
-        for iteration in range(10):
-            response = client.messages.create(
-                model="claude-opus-5-5",
-                max_tokens=8000,
-                system=system_prompt,
-                tools=tools,
-                messages=messages,
-            )
-            log_message(f"Story selection iteration {iteration + 1}: stop_reason={response.stop_reason}")
-
-            if response.stop_reason == "end_turn":
-                for block in response.content:
-                    if hasattr(block, "text"):
-                        response_text += block.text
-                break
-            elif response.stop_reason == "pause_turn":
-                messages.append({"role": "assistant", "content": response.content})
-            else:
-                for block in response.content:
-                    if hasattr(block, "text"):
-                        response_text += block.text
-                break
-
-        if not response_text:
-            log_message("Error: No text response from story selection")
-            return None
-
-        json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
-        if not json_match:
-            log_message(f"Error: No JSON found in story selection response: {response_text[:200]}")
-            return None
-
-        story_data = json.loads(json_match.group())
-        log_message(f"Story selected: {story_data.get('slug', 'unknown')} — {story_data.get('title', '')[:60]}")
-        return story_data
-
-    except json.JSONDecodeError as e:
-        log_message(f"Error parsing story selection JSON: {e}")
-        return None
-    except Exception as e:
-        log_message(f"Error calling Anthropic API for story selection: {e}")
-        return None
+    return result["stories"][result["top_index"]]
 
 
 def find_pexels_image(search_terms, exclude_id=None):
@@ -1538,7 +1429,25 @@ def handle_option_1(state):
     slug = story_data.get("slug", "")
     today = datetime.date.today().isoformat()
 
-    add_to_history(today, slug, topic)
+    add_to_history(today, slug, topic,
+                   title=story_data.get("title", ""),
+                   topic_id=story_data.get("topic_id", ""),
+                   category=story_data.get("category", ""),
+                   keywords=story_data.get("topic_keywords", []))
+
+    # Verify the story is actually live and complete; one automatic re-upload on failure
+    verification = None
+    try:
+        from rws_verify_publish import verify_story, format_report as format_verify
+        verification = verify_story(story_filename)
+        log_message(format_verify(verification))
+        if not verification["ok"]:
+            log_message("Verification failed — re-uploading once and re-checking")
+            publish_story(story_filename)
+            verification = verify_story(story_filename, attempts=3)
+            log_message(format_verify(verification))
+    except Exception as e:
+        log_message(f"Warning: verification step errored (non-fatal): {e}")
 
     # Social cross-posting (non-fatal). Each script emails Jim a ready-to-post
     # draft unless API credentials + *_POST_LIVE=1 are set.
@@ -1580,12 +1489,23 @@ def handle_option_1(state):
     else:
         log_message("Warning: No image URL available — confirmation email will not have image preview")
 
+    if verification is None:
+        verify_subject, verify_html = "✅ Story Published!", ""
+    elif verification["ok"]:
+        verify_subject = "✅ Story Published & Verified"
+        verify_html = '<p style="color:#27ae60;"><strong>Verified live:</strong> page, JSON, index, sitemap and image all checked out.</p>'
+    else:
+        verify_subject = "⚠️ Story published but VERIFICATION FAILED"
+        verify_html = ('<p style="color:#c0392b;"><strong>Verification failed after a re-upload:</strong></p><pre style="font-size:12px;">'
+                       + format_verify(verification) + "</pre>")
+
     send_simple_email(
         "jim@redwhiteandskewed.com",
-        "✅ Story Published!",
+        verify_subject,
         f"""<html><body style="font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 20px;">
         <h2 style="color: #1a1a1a;">Story Published!</h2>
         <p><strong>{story_data.get('title', '')}</strong></p>
+        {verify_html}
         {pub_image_html}
         <p><a href="https://redwhiteandskewed.com" style="color: #0066cc;">View on Red White &amp; Skewed →</a></p>
         </body></html>"""
@@ -1750,7 +1670,37 @@ def main():
         reply = check_imap_for_reply(email_sent_at_str=state.get("email_sent_at"))
 
         if not reply:
-            log_message("No reply received yet, continuing to wait")
+            auto_index = state.get("auto_pick_index")
+            stories_list = state.get("stories")
+            if auto_index is None or not stories_list or not (0 <= auto_index < len(stories_list)):
+                log_message("No reply received yet, continuing to wait")
+                return
+            grace_min = int(os.environ.get("RWS_AUTO_GRACE_MIN", "45"))
+            try:
+                age_min = (datetime.datetime.now() - datetime.datetime.fromisoformat(email_sent_at)).total_seconds() / 60
+            except Exception:
+                age_min = grace_min  # unparseable timestamp: do not stall forever
+            if age_min < grace_min:
+                log_message(f"Auto-pick #{auto_index + 1} queued; {grace_min - age_min:.0f} min of override window left")
+                return
+            attempts = int(state.get("auto_attempts", 0))
+            chosen = stories_list[auto_index]
+            if attempts >= 3:
+                log_message("Auto-publish failed 3 times — giving up and alerting")
+                send_simple_email("jim@redwhiteandskewed.com",
+                                  "🚨 RWS auto-publish FAILED after 3 attempts",
+                                  "Story: " + str(chosen.get("title", "")) + "\n\nCheck the Reply Monitor run logs. "
+                                  "Reply to the selection email with a number to publish manually.")
+                clear_pending_state()
+                return
+            state["auto_attempts"] = attempts + 1
+            try:
+                with open(STATE_FILE, "w") as f:
+                    json.dump(state, f, indent=2)
+            except Exception as e:
+                log_message(f"Warning: could not persist attempt counter: {e}")
+            log_message(f"AUTO-PUBLISH attempt {attempts + 1}/3: #{auto_index + 1} {chosen.get('title', '')[:60]}")
+            handle_option_1({"story": chosen, "image": {}})
             return
 
         option = reply.get("option")
