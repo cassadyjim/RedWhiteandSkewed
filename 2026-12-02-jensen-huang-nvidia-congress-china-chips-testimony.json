@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "title": "National Security Betrayal or Political Theater? Jensen Huang Faces Congress Over China Chips",
-  "subtitle": "",
+  "subtitle": "Nvidia CEO Jensen Huang, recently reinstated after a brief resignation, faced bipartisan questioning in Congress this week over AI chip smuggling to China and his relationship with a woman accused of ties to Chinese intelligence.",
   "image": {
     "url": "https://images.pexels.com/photos/28767589/pexels-photo-28767589.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "credit": "Photo: Steve A Johnson / Pexels",
@@ -25,20 +25,123 @@
   },
   "conservative": {
     "headline": "Nvidia CEO Defends American AI Dominance as Washington Bureaucrats Demand More Red Tape",
-    "byline": "From the Right",
-    "paragraphs": [],
-    "sources": []
+    "byline": "As seen on Fox News, Breitbart, Verdict with Ted Cruz, War Room",
+    "paragraphs": [
+      "<strong>For much of the right, this week's grilling of Nvidia's CEO was less about national security than about Washington's habit of putting America's AI champions on trial while Beijing races ahead.</strong>",
+      "On Fox News, Jesse Watters told viewers bluntly that \"A lot of today <a href=\"https://www.breitbart.com/clips/2026/12/04/fncs-watters-a-lot-of-the-jensen-huang-hearing-was-a-fishing-expedition/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">was a fishing expedition</a>,\" according to Breitbart's clip of the segment.",
+      "Sen. Ted Cruz went further on his podcast, Verdict with Ted Cruz. As <a href=\"https://www.breitbart.com/politics/2026/12/05/watch-sen-ted-cruz-defends-nvidia-ceo-claims-lawmakers-tried-to-destroy-huang-during-hearing/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Breitbart reported</a>, Cruz said lawmakers tried to \"destroy\" Huang. He warned that \"Well, crippling Nvidia is <a href=\"https://www.breitbart.com/politics/2026/12/05/watch-sen-ted-cruz-defends-nvidia-ceo-claims-lawmakers-tried-to-destroy-huang-during-hearing/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">not standing up to China</a>.\"",
+      "To this wing of the movement, the argument is simple: hobbling an American chipmaker with more hearings and more restrictions hands the advantage to Beijing, not to Washington.",
+      "But conservative media is far from united. Sen. Pete Ricketts, a Republican on the Banking Committee, told Fox News Digital that \"<a href=\"https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Jensen Huang has no credibility</a>.\" Fox's own news coverage described Huang as having fumbled a fiery Senate hearing.",
+      "Even populist firebrand Steve Bannon offered no cover. \"That was <a href=\"https://www.thedailybeast.com/maga-delivers-brutal-verdict-on-jensen-huang\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">not Jensen Huang's shining moment</a>,\" Bannon said on his War Room podcast.",
+      "Banking Committee Chairman Tim Scott, a Republican, framed the hearing in stark terms: \"Hear me clearly: We are here today because <a href=\"https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">our national security was jeopardized</a>.\"",
+      "<strong>That leaves the right with an open question: is the bigger threat China's hunger for American chips, or Washington's urge to punish the companies that keep America ahead?</strong>"
+    ],
+    "sources": [
+      {
+        "text": "Breitbart \u2014 FNC's Watters: A lot of the Jensen Huang hearing was a fishing expedition",
+        "url": "https://www.breitbart.com/clips/2026/12/04/fncs-watters-a-lot-of-the-jensen-huang-hearing-was-a-fishing-expedition/"
+      },
+      {
+        "text": "Breitbart \u2014 Sen. Ted Cruz defends Nvidia CEO, claims lawmakers tried to 'destroy' Huang during hearing",
+        "url": "https://www.breitbart.com/politics/2026/12/05/watch-sen-ted-cruz-defends-nvidia-ceo-claims-lawmakers-tried-to-destroy-huang-during-hearing/"
+      },
+      {
+        "text": "Fox News \u2014 Tech titan fumbles fiery Senate hearing on China sales, alleged spy ties",
+        "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties"
+      },
+      {
+        "text": "The Daily Beast \u2014 MAGA delivers brutal verdict on Jensen Huang",
+        "url": "https://www.thedailybeast.com/maga-delivers-brutal-verdict-on-jensen-huang"
+      },
+      {
+        "text": "CBS News \u2014 Live updates: Jensen Huang testifies before Senate Banking Committee",
+        "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+      }
+    ]
   },
   "liberal": {
     "headline": "Reinstated Nvidia CEO Stonewalls Lawmakers as Top AI Chips Turn Up in China",
-    "byline": "From the Left",
-    "paragraphs": [],
-    "sources": []
+    "byline": "As seen on MS NOW, The Daily Beast, HuffPost, CNN",
+    "paragraphs": [
+      "<strong>To progressives, Jensen Huang's week on Capitol Hill was an alarming picture: a powerful tech CEO who couldn't remember key details, conceded that his chips are being smuggled, and was put back in charge with the White House's blessing.</strong>",
+      "Rep. Gregory Meeks, the top Democrat on the House Foreign Affairs Committee, appeared on MS NOW's The Weeknight. Citing closed-door testimony, he alleged that President Trump personally negotiated a deal allowing Nvidia to sell restricted chips to China. As <a href=\"https://www.thedailybeast.com/trump-hit-with-explosive-nvidia-claim-after-secret-testimony\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">The Daily Beast reported</a>, Meeks warned that \"our <a href=\"https://www.thedailybeast.com/trump-hit-with-explosive-nvidia-claim-after-secret-testimony\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">national security is at risk</a> because it's up for sale.\"",
+      "MS NOW host Stephanie Ruhle was scathing about Huang's testimony, calling it \"<a href=\"https://www.huffpost.com/entry/stephanie-ruhle-slams-jensen-huang-hogwash-testimony_n_6b11bdece4b0178911048089\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">hogwash, horse pucky, silly nonsense</a> that you cannot do this,\" according to HuffPost.",
+      "CNN senior legal analyst Elie Honig suggested Huang's answers may have put him in legal jeopardy. Speaking on News Central, Honig said \"the right legal move is he <a href=\"https://www.huffpost.com/entry/cnn-legal-analyst-elie-honig-shreds-jensen-huang-implausible-senate-testimony-disaster_n_6b12f538e4b0113c43a9d8f3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">should have taken the fifth</a>.\"",
+      "Sen. Elizabeth Warren, the Banking Committee's ranking Democrat, tied the threads together: \"This is a <a href=\"https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">huge national security scandal</a> and a huge corruption scandal.\"",
+      "Critics say the stonewalling speaks for itself. Reuters, citing the House Foreign Affairs Committee, reported that Huang said \"<a href=\"https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">I do not recall</a>\" 138 times and \"I don't know\" 122 times during his closed-door interview.",
+      "Even so, Huang made a striking admission behind closed doors: \"I don't <a href=\"https://www.arabnews.com/world/nvidia-chief-admits-chip-smuggling-to-china-details-affair-with-woman-accused-of-spy-links-3015296\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">dispute that there is smuggling</a>,\" he told lawmakers, according to Reuters reporting.",
+      "<strong>For progressives, the conclusion is clear: memory lapses, smuggling admissions and a CEO restored to power with political backing add up to a scandal that demands real accountability, not a shrug.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "The Daily Beast \u2014 Trump hit with explosive Nvidia claim after secret testimony",
+        "url": "https://www.thedailybeast.com/trump-hit-with-explosive-nvidia-claim-after-secret-testimony"
+      },
+      {
+        "text": "HuffPost \u2014 Stephanie Ruhle slams Jensen Huang's 'hogwash' testimony",
+        "url": "https://www.huffpost.com/entry/stephanie-ruhle-slams-jensen-huang-hogwash-testimony_n_6b11bdece4b0178911048089"
+      },
+      {
+        "text": "HuffPost \u2014 CNN legal analyst Elie Honig shreds Jensen Huang's Senate testimony",
+        "url": "https://www.huffpost.com/entry/cnn-legal-analyst-elie-honig-shreds-jensen-huang-implausible-senate-testimony-disaster_n_6b12f538e4b0113c43a9d8f3"
+      },
+      {
+        "text": "CBS News \u2014 Live updates: Jensen Huang testifies before Senate Banking Committee",
+        "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+      },
+      {
+        "text": "Reuters via Investing.com \u2014 Takeaways from Nvidia CEO Huang's US House testimony",
+        "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485"
+      },
+      {
+        "text": "Arab News \u2014 Nvidia chief admits chip smuggling to China, details affair with woman accused of spy links",
+        "url": "https://www.arabnews.com/world/nvidia-chief-admits-chip-smuggling-to-china-details-affair-with-woman-accused-of-spy-links-3015296"
+      }
+    ]
   },
   "factcheck": {
-    "headline": "Just the Facts",
-    "byline": "Fact Check Desk",
-    "paragraphs": [],
-    "sources": []
+    "headline": "Separating Fact from Spin",
+    "paragraphs": [
+      "<strong>Both sides are presenting selective versions of events. Here is what we actually know.</strong>",
+      "<p class=\"text-xl font-bold text-purple-900\">THE UNDISPUTED FACTS:</p>",
+      "\u2713 <strong>Bipartisan scrutiny:</strong> Huang, recently reinstated as Nvidia's CEO after a brief resignation, <a href=\"https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">faced bipartisan criticism</a> at a Senate hearing over reports of extramarital affairs, one of them with alleged Chinese spy Alice Huang.",
+      "\u2713 <strong>Smuggling conceded:</strong> In a closed-door House interview, Huang told lawmakers, \"I don't <a href=\"https://www.arabnews.com/world/nvidia-chief-admits-chip-smuggling-to-china-details-affair-with-woman-accused-of-spy-links-3015296\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">dispute that there is smuggling</a>.\"",
+      "\u2713 <strong>Frequent non-answers:</strong> The House Foreign Affairs Committee's count, reported by Reuters, found Huang said \"<a href=\"https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">I do not recall</a>\" 138 times and \"I don't know\" 122 times.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">CONSERVATIVE SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> The hearing was a partisan fishing expedition. In reality, the Republican chairman, Sen. Tim Scott, opened by declaring that \"<a href=\"https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">our national security was jeopardized</a>.\" GOP Sen. Pete Ricketts told Fox News Digital that Huang <a href=\"https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">has no credibility</a>.",
+      "\u2713 <strong>Fair Point:</strong> Cruz's argument that weakening a leading American chipmaker could backfire against China reflects a real, unresolved policy debate over how tight export controls should be.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">LIBERAL SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> Trump sold out national security on Nvidia chips. Rep. Meeks's statement that Trump personally negotiated a chip deal with China is <a href=\"https://www.thedailybeast.com/trump-hit-with-explosive-nvidia-claim-after-secret-testimony\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">his account of closed-door testimony</a>. It has not been established in the public record, and \"up for sale\" is his characterization, not a proven finding.",
+      "\u2713 <strong>Fair Point:</strong> Huang's own words, including his concession on smuggling and his hundreds of \"I don't know\" and \"I do not recall\" answers, give critics real grounds to question his oversight.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">THE BIGGER PICTURE:</p>",
+      "Neither side's story is complete. Some prominent conservatives treat any scrutiny of Nvidia as an attack on American competitiveness. Many progressives fold the episode into a broader narrative about Trump. Meanwhile, the underlying policy question has no agreed answer on either side: how to stop advanced chips from leaking to China without crippling a key U.S. industry.",
+      "<strong>The Bottom Line: Huang's testimony drew sharp criticism from members of both parties. He conceded that smuggling occurs and offered frequent non-answers. The most serious allegations of political corruption remain claims, not established facts.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "The Hill \u2014 Ted Cruz defends Huang after Nvidia Senate hearing",
+        "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/"
+      },
+      {
+        "text": "Arab News (Reuters reporting) \u2014 Nvidia chief admits chip smuggling to China",
+        "url": "https://www.arabnews.com/world/nvidia-chief-admits-chip-smuggling-to-china-details-affair-with-woman-accused-of-spy-links-3015296"
+      },
+      {
+        "text": "Reuters via Investing.com \u2014 Takeaways from Nvidia CEO Huang's US House testimony",
+        "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485"
+      },
+      {
+        "text": "CBS News \u2014 Live updates: Jensen Huang testifies before Senate Banking Committee",
+        "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+      },
+      {
+        "text": "Fox News \u2014 Tech titan fumbles fiery Senate hearing on China sales, alleged spy ties",
+        "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties"
+      },
+      {
+        "text": "The Daily Beast \u2014 Trump hit with explosive Nvidia claim after secret testimony",
+        "url": "https://www.thedailybeast.com/trump-hit-with-explosive-nvidia-claim-after-secret-testimony"
+      }
+    ]
   }
 }

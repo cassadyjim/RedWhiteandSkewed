@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "title": "AI Boom or Worker Bust? Layoffs Spike 71% in November as Inflation Hits 3.8%",
-  "subtitle": "",
+  "subtitle": "The U.S. economy lost 6,000 jobs in November, announced job cuts rose 71% from October, and the Fed's preferred inflation gauge reached 3.8% ahead of the Federal Reserve's December 8-9 meeting, where a rate hike is widely expected.",
   "image": {
     "url": "https://images.pexels.com/photos/9830822/pexels-photo-9830822.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "credit": "Photo: Ron Lach / Pexels",
@@ -25,20 +25,124 @@
   },
   "conservative": {
     "headline": "Trump Touts Factory Boom and Strong Jobs Outlook as Fed's 'Inflation Yips' Threaten Another Rate Hike",
-    "byline": "From the Right",
-    "paragraphs": [],
-    "sources": []
+    "byline": "As seen on Fox Business, Breitbart, Washington Examiner",
+    "paragraphs": [
+      "<strong>Conservatives say one soft payroll number is being blown out of proportion. In their view, the bigger story is an economy so close to full employment that employers are running out of available workers, and a Federal Reserve that may be about to choke off the boom.</strong>",
+      "President Trump took aim at the Fed's push to tighten, dismissing it as \"inflation yips.\" He argued that strong growth should bring borrowing costs down rather than trigger another hike. As <a href=\"https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Fox Business reported</a>, the president insisted that <a href=\"https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">a great economy can reduce inflation</a>.",
+      "White House economic adviser Kevin Hassett told Fox Business viewers that the weak headline number reflects a tight labor market, not a collapsing one. He said the country is <a href=\"https://www.breitbart.com/clips/2026/12/05/white-house-we-have-tight-job-market-jobs-coming-from-somewhere-else-not-unemployed/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">starting to see the sort of strains that happen</a> when you're at full employment. He pointed to fewer government jobs and lower immigration, and warned against reading too much into one month.",
+      "Breitbart's coverage focused on the numbers it says the doom headlines leave out. <a href=\"https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">The unemployment rate fell to 4.0 percent</a> even as payrolls dipped. Government employment fell by 12,000, and the civilian labor force shrank by 178,000. To conservatives, those figures describe a smaller federal workforce and a tighter labor pool, not mass unemployment.",
+      "The White House stood by its record. Spokesman Matthew Middleton told reporters that since President Trump took office, the private sector has <a href=\"https://www.thedailybeast.com/trump-humiliated-with-bombshell-hours-after-bragging-over-jobs-market\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">added nearly 1.2 million jobs</a>, including 24,000 manufacturing jobs and 108,000 construction jobs.",
+      "Some economists cited on the right agreed that the panic is overdone. Allianz Trade Americas senior economist Dan North told the <a href=\"https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Washington Examiner</a> the report was \"shocking, but not surprising.\" He added: \"I don't think <a href=\"https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">one number is going to change</a> the narrative.\"",
+      "Not every voice on the right went along with the upbeat message. Fox Business host Dagen McDowell broke ranks on air, saying, \"You should not have <a href=\"https://www.mediaite.com/media/news/you-dont-want-an-economy-thats-shedding-jobs-fox-news-host-decries-latest-jobs-report/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">an economy that is shedding jobs</a> if it's growing.\" Many on the right see that tension as one more reason the Fed should stop raising rates.",
+      "<strong>For Trump's allies, the takeaway is that the economy can keep running hot if Washington gets out of the way. They argue that another rate hike at next week's Fed meeting is the real threat to American workers, not a single soft jobs report.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "Fox Business \u2014 Trump dismisses Fed's 'inflation yips,' says strong economy demands lower rates",
+        "url": "https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates"
+      },
+      {
+        "text": "Breitbart \u2014 White House: We have a tight job market, jobs coming from somewhere else, not unemployed",
+        "url": "https://www.breitbart.com/clips/2026/12/05/white-house-we-have-tight-job-market-jobs-coming-from-somewhere-else-not-unemployed/"
+      },
+      {
+        "text": "Breitbart \u2014 U.S. Economy Lost Jobs In November\u2014But Unemployment Fell",
+        "url": "https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/"
+      },
+      {
+        "text": "Washington Examiner \u2014 Economists react to November jobs report",
+        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/"
+      },
+      {
+        "text": "Mediaite \u2014 Fox host decries latest jobs report",
+        "url": "https://www.mediaite.com/media/news/you-dont-want-an-economy-thats-shedding-jobs-fox-news-host-decries-latest-jobs-report/"
+      },
+      {
+        "text": "The Daily Beast \u2014 White House statement on November jobs data",
+        "url": "https://www.thedailybeast.com/trump-humiliated-with-bombshell-hours-after-bragging-over-jobs-market"
+      }
+    ]
   },
   "liberal": {
     "headline": "Layoffs Surge to Highest November Since 2022 While Prices Climb \u2014 Trump's Economy Leaves Workers Behind",
-    "byline": "From the Left",
-    "paragraphs": [],
-    "sources": []
+    "byline": "As seen on MSNBC's MaddowBlog, The New Republic, The Daily Beast",
+    "paragraphs": [
+      "<strong>Progressive outlets say the week's data cuts through the White House's happy talk. Payrolls shrank, and employers announced <a href=\"https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">75,321 job cuts in November</a>, the most for that month since 2022. Meanwhile, the prices families pay keep climbing.</strong>",
+      "At MSNBC's <a href=\"https://www.ms.now/rachel-maddow-show/maddowblog/jobs-unemployment-economy-november-bls\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">MaddowBlog</a>, Steve Benen called the year's job total \"deeply disappointing.\" He said it \"plainly contradicts the White House's <a href=\"https://www.ms.now/rachel-maddow-show/maddowblog/jobs-unemployment-economy-november-bls\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">routinely happy talk about current conditions</a>.\" Benen noted the economy has added 893,000 jobs over Trump's 23-month second term, compared with nearly 3.54 million over the previous 23 months.",
+      "The New Republic warned of red flags across the report. It quoted Navy Federal Credit Union chief economist Heather Long: \"It was a <a href=\"https://newrepublic.com/post/218619/november-jobs-report-five-alarm-warning-trump-economy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">shockingly bad November jobs report</a>.\" The magazine added that the numbers come just before a Fed meeting that could signal another rate hike, \"much to the ire of President Trump.\"",
+      "Democrats on Capitol Hill piled on. Sen. Chris Coons of Delaware wrote, \"This is a <a href=\"https://www.benzinga.com/news/politics/26/12/63899999/pelosi-trump-jobs-november\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">shockingly bad jobs report</a>.\" He argued that Trump's economic policies are not working for American families.",
+      "Former House Speaker Nancy Pelosi tied the numbers to the outgoing GOP Congress. She called the report <a href=\"https://www.benzinga.com/news/politics/26/12/63899999/pelosi-trump-jobs-november\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">a fitting end to Republican congressional majorities</a>, which she said ignored working families while handing tax breaks to billionaires.",
+      "Pay is falling behind prices. <a href=\"https://www.thedailybeast.com/trump-humiliated-with-bombshell-hours-after-bragging-over-jobs-market\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">The Daily Beast reported</a> that average hourly earnings rose 3% over the past year. That makes eight straight months in which inflation wiped out workers' wage gains, coming just hours after the president bragged about the job market.",
+      "At the same time, inflation is moving the wrong way. The Fed's preferred gauge <a href=\"https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">accelerated to 3.8% in October</a>, nearly twice the central bank's target. Progressives say that combination is squeezing working families from both sides: weaker hiring and higher prices.",
+      "<strong>For the left, Trump's promised boom amounts to cuts, layoffs and shrinking paychecks. They argue the president is blaming the Fed for an economy his own tariffs and policies helped create.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "MaddowBlog (MS NOW) \u2014 U.S. economy lost jobs again in November, adding to Trump-era economic woes",
+        "url": "https://www.ms.now/rachel-maddow-show/maddowblog/jobs-unemployment-economy-november-bls"
+      },
+      {
+        "text": "The New Republic \u2014 Jobs Report Flashes Major Warning Signs About Trump's Economy",
+        "url": "https://newrepublic.com/post/218619/november-jobs-report-five-alarm-warning-trump-economy"
+      },
+      {
+        "text": "Benzinga \u2014 Pelosi, Democrats react to November jobs report",
+        "url": "https://www.benzinga.com/news/politics/26/12/63899999/pelosi-trump-jobs-november"
+      },
+      {
+        "text": "The Daily Beast \u2014 Trump Humiliated With Bombshell Hours After Bragging Over Jobs Market",
+        "url": "https://www.thedailybeast.com/trump-humiliated-with-bombshell-hours-after-bragging-over-jobs-market"
+      },
+      {
+        "text": "The Hill \u2014 US job cuts jump 71 percent in November as AI expands, data shows",
+        "url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows"
+      },
+      {
+        "text": "CNBC \u2014 Fed's preferred inflation gauge accelerated to 3.8% in October",
+        "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+      }
+    ]
   },
   "factcheck": {
-    "headline": "Just the Facts",
-    "byline": "Fact Check Desk",
-    "paragraphs": [],
-    "sources": []
+    "headline": "Separating Fact from Spin",
+    "paragraphs": [
+      "<strong>Both sides are presenting selective versions of events. Here is what we actually know.</strong>",
+      "<p class=\"text-xl font-bold text-purple-900\">THE UNDISPUTED FACTS:</p>",
+      "\u2713 <strong>Payrolls fell, but unemployment dropped:</strong> The economy <a href=\"https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">lost 6,000 jobs in November</a>, while the unemployment rate fell to 4.0% from 4.1%. Economists had expected a gain of about 90,000 jobs. Both numbers can be true because the labor force shrank by 178,000.",
+      "\u2713 <strong>Earlier months were revised down:</strong> According to <a href=\"https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Fortune's analysis of the BLS data</a>, revisions cut another 78,000 jobs from the September and October totals.",
+      "\u2713 <strong>The 71% figure is real, but it measures announcements:</strong> Challenger, Gray & Christmas counted <a href=\"https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">75,321 announced job cuts</a> in November, up 6% from November 2025. Companies attributed 28% of those cuts to artificial intelligence.",
+      "\u2713 <strong>The 3.8% is PCE inflation, not CPI:</strong> The <a href=\"https://www.foxbusiness.com/economy/october-2026-pce-inflation\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">personal consumption expenditures index rose 3.8%</a> in the year through October. Core PCE, which excludes food and energy, rose 3.3%. Both are well above the Fed's 2% target.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">CONSERVATIVE SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> A strong economy should bring rates down, and the Fed chair privately agrees. The Fed's own mandate calls for tightening when inflation runs nearly double its target, as it does now. Trump's account of a friendly call with Fed Chair Warsh is his alone; according to <a href=\"https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Fox Business</a>, a Fed spokesperson declined to comment.",
+      "\u2713 <strong>Fair Point:</strong> Hassett's tight-labor-market argument has support in the data. In his <a href=\"https://www.breitbart.com/clips/2026/12/05/white-house-we-have-tight-job-market-jobs-coming-from-somewhere-else-not-unemployed/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Fox Business interview</a>, he cited federal job-openings data showing almost a million more openings than unemployed people. Falling unemployment alongside a shrinking workforce does fit a labor market with fewer available workers.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">LIBERAL SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> Layoffs are surging. The November spike is real, but it counts layoffs companies have announced, not layoffs already carried out, and it covers a single month. Through November, announced cuts were down 41% from the same period last year, the lowest January-to-November total since 2023.",
+      "\u2713 <strong>Fair Point:</strong> Workers' purchasing power is slipping. According to <a href=\"https://www.thedailybeast.com/trump-humiliated-with-bombshell-hours-after-bragging-over-jobs-market\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">BLS figures cited by The Daily Beast</a>, wage growth of 3% has lagged inflation for months, so many households really are falling behind.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">THE BIGGER PICTURE:</p>",
+      "Both sides tend to skip the demographic story. An aging population and lower immigration mean the economy may need far fewer new jobs each month just to hold unemployment steady. <a href=\"https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Economists quoted by Fortune</a> estimate that break-even number may now be close to zero. That makes a negative payroll reading less alarming than it once would have been, but it also limits how fast the economy can grow.",
+      "<strong>The Bottom Line: November's labor market was weak but not in freefall. Payrolls slipped, announced layoffs jumped, and inflation is rising, yet unemployment fell and year-to-date layoffs remain low. The real fight is over whether the Fed should raise rates next week, and both parties are reading the same data to support the answer they already wanted.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "Breitbart (John Carney) \u2014 U.S. Economy Lost Jobs In November\u2014But Unemployment Fell",
+        "url": "https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/"
+      },
+      {
+        "text": "Fortune \u2014 'Welcome to the new zero': The economy lost 6,000 jobs, and unemployment fell anyway",
+        "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/"
+      },
+      {
+        "text": "The Hill \u2014 US job cuts jump 71 percent in November as AI expands, data shows",
+        "url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows"
+      },
+      {
+        "text": "Fox Business \u2014 Fed's favored inflation gauge rose in October ahead of expected Fed rate hike next month",
+        "url": "https://www.foxbusiness.com/economy/october-2026-pce-inflation"
+      },
+      {
+        "text": "Challenger, Gray & Christmas \u2014 November 2026 Job Cuts Report",
+        "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+      }
+    ]
   }
 }
