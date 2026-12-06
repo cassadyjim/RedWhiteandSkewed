@@ -218,8 +218,8 @@ STEP 3 — Return ONLY a valid JSON object (no markdown, no explanation) with th
         response_text = ""
         for iteration in range(10):
             response = client.messages.create(
-                model="claude-sonnet-4-5-20250929",
-                max_tokens=1024,
+                model="claude-opus-5-5",
+                max_tokens=8000,
                 system=system_prompt,
                 tools=tools,
                 messages=messages,
@@ -378,8 +378,8 @@ def find_image_via_search(search_terms):
         response_text = ""
         for _ in range(6):
             resp = client.messages.create(
-                model="claude-haiku-4-5-20251001",
-                max_tokens=300,
+                model="claude-haiku-5-5",
+                max_tokens=2000,
                 tools=tools,
                 messages=messages,
             )
@@ -1155,8 +1155,8 @@ Output the JSON now. Every link must come from your Quote Ledger. No invented UR
 
         for iteration in range(max_iterations):
             response = client.messages.create(
-                model="claude-sonnet-4-5-20250929",
-                max_tokens=4096,
+                model="claude-sonnet-5-5",
+                max_tokens=16000,
                 system=system_prompt,
                 tools=tools,
                 messages=messages,
@@ -1194,8 +1194,8 @@ Output the JSON now. Every link must come from your Quote Ledger. No invented UR
         ledger_text = ""
         for iteration in range(5):
             response = client.messages.create(
-                model="claude-sonnet-4-5-20250929",
-                max_tokens=2048,
+                model="claude-sonnet-5-5",
+                max_tokens=16000,
                 system=system_prompt,
                 tools=tools,
                 messages=ledger_messages,
@@ -1231,8 +1231,8 @@ Output the JSON now. Every link must come from your Quote Ledger. No invented UR
         response_text = ""
         for iteration in range(5):  # Write phase rarely needs more than 1-2 turns
             response = client.messages.create(
-                model="claude-sonnet-4-5-20250929",
-                max_tokens=8192,
+                model="claude-opus-5-5",
+                max_tokens=16000,
                 system=system_prompt,
                 tools=tools,
                 messages=write_messages,
@@ -1442,6 +1442,20 @@ def handle_option_1(state):
 
     if full_content:
         log_message("Full article content generated successfully")
+        # Validate source links; strip dead/stale ones and alert Jim
+        try:
+            from rws_link_check import clean_story_links, format_report
+            full_content, link_report = clean_story_links(full_content)
+            log_message("Link check: " + format_report(link_report))
+            if link_report["dead"] or link_report["checked"] == 0:
+                send_simple_email(
+                    "jim@redwhiteandskewed.com",
+                    "RWS link check: dead/stale source links removed",
+                    "Story: " + str(story_data.get("title", "")) + "\n\n" + format_report(link_report)
+                    + "\n\nReview the story before it gets wide attention.",
+                )
+        except Exception as e:
+            log_message(f"Warning: link check failed (non-fatal): {e}")
         # If generate_full_story also found an image, prefer it — but only if it's a real URL
         ai_image = full_content.get("image", {})
         ai_url = ai_image.get("url", "")

@@ -265,8 +265,8 @@ STEP 3 — Return ONLY a valid JSON array of exactly 10 story objects (no markdo
         response_text = ""
         for iteration in range(12):
             response = client.messages.create(
-                model="claude-opus-5",
-                max_tokens=6000,
+                model="claude-opus-5-5",
+                max_tokens=12000,
                 system=system_prompt,
                 tools=tools,
                 messages=messages,
@@ -361,8 +361,8 @@ def find_pexels_image(search_terms):
         response_text = ""
         for _ in range(6):
             resp = client.messages.create(
-                model="claude-haiku-4-5-20251001",
-                max_tokens=512,
+                model="claude-haiku-5-5",
+                max_tokens=2000,
                 tools=tools,
                 messages=messages,
             )
