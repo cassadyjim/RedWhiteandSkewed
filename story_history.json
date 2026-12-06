@@ -1,5 +1,5 @@
 {
-  "_description": "Tracks story topics published in the last 7 days. Auto-updated by rws_daily_auto.py.",
+  "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
       "date": "2026-11-24",
@@ -30,6 +30,21 @@
       "date": "2026-12-06",
       "slug": "house-passes-baaja-permitting-reform-bill",
       "topic": "permitting reform BAAJA energy data centers environmental review"
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "iran-war-funding-limits-shutdown-deadline",
+      "topic": "Iran war funding government shutdown continuing resolution naval blockade war powers",
+      "title": "Power of the Purse or Defunding the Troops? Iran War Limits Become the Price of Avoiding a Friday Shutdown",
+      "topic_id": "iran-war-funding-shutdown",
+      "category": "taxes-budget",
+      "keywords": [
+        "Iran war funding",
+        "government shutdown",
+        "continuing resolution",
+        "naval blockade",
+        "war powers"
+      ]
     }
   ]
 }

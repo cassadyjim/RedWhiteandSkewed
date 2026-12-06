@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:05:59 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Power of the Purse or Defunding the Troops? Iran War Limits Become the Price of Avoiding a Friday Shutdown</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-06-iran-war-funding-limits-shutdown-deadline.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-06-iran-war-funding-limits-shutdown-deadline.html</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Senate Democrats are pushing to attach limits on offensive military operations against Iran to a stopgap funding bill as the federal government faces a Friday, Dec. 11 shutdown deadline. | Right: Democrats Threaten Shutdown to Defund Trump's Iran Blockade | Left: Congress Finally Moves to Rein In Trump's Unauthorized Iran War</description>
+    <enclosure url="https://images.pexels.com/photos/3526039/pexels-photo-3526039.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Build Faster or Pollute Faster? House Passes BAAJA Permitting Bill Backed by Energy and Tech</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-06-house-passes-baaja-permitting-reform-bill.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Sun, 24 May 2026 12:00:00 +0000</pubDate>
     <description>House GOP leaders abruptly canceled a vote on a war powers resolution that would have required Trump to withdraw forces from Iran or seek congressional authorization, with Democrats accusing Republica | Right: House Leaders Rightfully Support Commander-in-Chief's Authority to Defend America | Left: GOP Aborts Vote to Hide Lack of Congressional Authorization for Trump's Illegal Iran War</description>
     <enclosure url="https://images.pexels.com/photos/11563773/pexels-photo-11563773.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Justice or Corruption? Trump's $1.8B 'Anti-Weaponization' Fund Sparks Firestorm</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-21-trump-anti-weaponization-fund-controversy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-21-trump-anti-weaponization-fund-controversy.html</guid>
-    <pubDate>Thu, 21 May 2026 12:00:00 +0000</pubDate>
-    <description>The Justice Department announced a $1.776 billion fund to compensate alleged victims of government 'weaponization,' sparking fierce debate over whether it's justice or corruption. | Right: Trump Administration Creates Fund to Compensate Victims of Biden's Weaponized DOJ | Left: Trump Raids Treasury for $1.8 Billion Slush Fund to Pay Off Political Allies</description>
-    <enclosure url="https://images.pexels.com/photos/5668882/pexels-photo-5668882.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
