@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-05",
-  "email_sent_at": "2026-12-05T10:26:06.552124",
+  "date": "2026-12-06",
+  "email_sent_at": "2026-12-06T10:06:55.980764",
   "stories": [
     {
-      "title": "Accountability or Vendetta? Bolton Sentenced to Six Months as Trump Calls Him a 'Sleazebag'",
-      "slug": "bolton-sentenced-six-months-classified-documents",
+      "title": "Accountability or Retribution? John Bolton Gets 6 Months in Prison for Keeping Classified Information",
+      "slug": "john-bolton-sentenced-six-months-classified-info",
       "topic_keywords": [
         "John Bolton",
         "classified documents",
@@ -12,185 +12,185 @@
         "DOJ",
         "Trump critics"
       ],
-      "conservative_headline": "Justice Served: Leaker Bolton Gets Prison for Hoarding America's Secrets",
-      "liberal_headline": "Trump Gloats as DOJ Jails Another Critic \u2014 Former Adviser Sentenced After Years of Presidential Attacks",
-      "poll_question": "Was Bolton's prison sentence justice or political payback?",
-      "poll_option1_label": "Equal Justice",
-      "poll_option1_desc": "He mishandled classified intel and deserved prison like anyone else.",
-      "poll_option2_label": "Political Revenge",
-      "poll_option2_desc": "DOJ targeted a Trump critic while allies escape all accountability.",
-      "pexels_search_terms": "courthouse gavel justice department"
+      "conservative_headline": "Bolton Finally Faces Justice: Ex-Adviser Who Mishandled Secrets Heads to Prison",
+      "liberal_headline": "Trump's DOJ Sends Prominent Critic to Prison in Latest Act of Political Payback",
+      "poll_question": "Was John Bolton's prison sentence fair justice or political retribution?",
+      "poll_option1_label": "Fair Justice",
+      "poll_option1_desc": "Mishandling classified information is a crime, regardless of who does it.",
+      "poll_option2_label": "Political Payback",
+      "poll_option2_desc": "Trump's DOJ is targeting critics while overlooking allies' misconduct.",
+      "pexels_search_terms": "courthouse justice gavel law"
     },
     {
-      "title": "Executive Privilege or Mob Tactics? Trump Orders Contractors to Clear Testimony With White House",
-      "slug": "trump-contractor-testimony-order-witness-intimidation",
-      "topic_keywords": [
-        "Jamie Raskin",
-        "witness intimidation",
-        "executive privilege",
-        "federal contractors",
-        "oversight"
-      ],
-      "conservative_headline": "Trump Protects Privileged Info as Democrats Launch Endless Subpoena Circus",
-      "liberal_headline": "'Criminal Witness Intimidation': Raskin Says Trump Is Using Mob-Boss Tactics to Gag Witnesses",
-      "poll_question": "Is Trump's contractor directive lawful or witness intimidation?",
-      "poll_option1_label": "Lawful Privilege",
-      "poll_option1_desc": "Presidents may protect confidential executive branch communications from fishing expeditions.",
-      "poll_option2_label": "Intimidation",
-      "poll_option2_desc": "Threatening contractors who talk to Congress obstructs lawful oversight.",
-      "pexels_search_terms": "congressional hearing capitol testimony"
-    },
-    {
-      "title": "Shutdown Showdown or War Powers Grab? Iran Limits Enter Funding Talks Before Dec. 11",
-      "slug": "shutdown-deal-iran-war-powers-limits",
+      "title": "Fiscal Responsibility or Hostage-Taking? Shutdown Looms as Funding Talks Hit December 11 Deadline",
+      "slug": "december-11-government-shutdown-funding-deal",
       "topic_keywords": [
         "government shutdown",
+        "spending bill",
         "December 11",
-        "war powers",
-        "Iran",
-        "appropriations"
+        "appropriations",
+        "budget"
       ],
-      "conservative_headline": "Democrats Hold Troop Funding Hostage to Tie the Commander-in-Chief's Hands on Iran",
-      "liberal_headline": "Congress Finally Moves to Rein In an Undeclared War as Shutdown Deadline Nears",
-      "poll_question": "Should a funding deal include limits on Iran military operations?",
-      "poll_option1_label": "No Handcuffs",
-      "poll_option1_desc": "Congress shouldn't micromanage military operations during an active confrontation.",
-      "poll_option2_label": "Reclaim War Powers",
-      "poll_option2_desc": "Only Congress can authorize war; funding leverage is legitimate.",
-      "pexels_search_terms": "capitol dome budget negotiation night"
+      "conservative_headline": "Lame-Duck Democrats Threaten Holiday Shutdown to Tie Trump's Hands",
+      "liberal_headline": "Congress Races to Keep the Government Open as Trump White House Resists Guardrails",
+      "poll_question": "Should Congress attach policy limits to the stopgap funding deal?",
+      "poll_option1_label": "Clean Funding",
+      "poll_option1_desc": "Pass a clean bill to keep the government open without policy riders.",
+      "poll_option2_label": "Attach Limits",
+      "poll_option2_desc": "Funding leverage is a legitimate way to check executive overreach.",
+      "pexels_search_terms": "US Capitol building Congress"
     },
     {
-      "title": "Blockade Victory or Endless War? Trump Touts Iran Siege as 163 Ships Turned Back",
-      "slug": "iran-naval-blockade-trump-victory-claim",
+      "title": "Invasion Warning or Fearmongering? Officials Warn Migrant Caravans After Democratic Midterm Sweep",
+      "slug": "migrant-caravan-warning-after-democratic-midterms",
       "topic_keywords": [
-        "Iran blockade",
-        "CENTCOM",
+        "migrant caravan",
+        "border security",
+        "DHS",
+        "midterms",
+        "Guatemala"
+      ],
+      "conservative_headline": "Caravans Surge North as Migrants Bet on Democrats' New Congress",
+      "liberal_headline": "Trump Officials Use Caravan Scare to Undercut Voters' Rebuke of ICE Tactics",
+      "poll_question": "Do the Democratic midterm wins invite a new border surge?",
+      "poll_option1_label": "Surge Coming",
+      "poll_option1_desc": "Migrants see Democratic control as a signal that enforcement is ending.",
+      "poll_option2_label": "Scare Tactics",
+      "poll_option2_desc": "Officials are exaggerating caravans to justify harsh enforcement policies.",
+      "pexels_search_terms": "border wall desert fence"
+    },
+    {
+      "title": "Strength or Quagmire? F-16 Goes Down Near Strait of Hormuz as Iran War Escalates",
+      "slug": "f16-downed-strait-of-hormuz-iran-war",
+      "topic_keywords": [
+        "Iran war",
+        "F-16",
         "Strait of Hormuz",
-        "Rubio",
-        "oil exports"
+        "war powers",
+        "military"
       ],
-      "conservative_headline": "Peace Through Strength: Trump's Blockade Strangles Iran's Economy Without Firing a Shot",
-      "liberal_headline": "An Undeclared Blockade, Mined Tankers and a Downed F-16 \u2014 Where Does Trump's Iran War End?",
-      "poll_question": "Is the Iran naval blockade working or dangerously escalating?",
-      "poll_option1_label": "It's Working",
-      "poll_option1_desc": "Economic pressure beats endless diplomacy and avoids a ground war.",
-      "poll_option2_label": "Reckless Escalation",
-      "poll_option2_desc": "An act of war with no authorization, risking a wider conflict.",
-      "pexels_search_terms": "naval warship ocean aircraft carrier"
+      "conservative_headline": "Pilot Rescued in 'Great Shape' as U.S. Keeps Pressure on Iranian Regime",
+      "liberal_headline": "Downed Jet Shows Dangers of Trump's Unauthorized War With Iran",
+      "poll_question": "Should Congress restrict U.S. military operations against Iran?",
+      "poll_option1_label": "Keep Pressure",
+      "poll_option1_desc": "Backing off now would embolden Tehran and endanger U.S. forces.",
+      "poll_option2_label": "Restrict War",
+      "poll_option2_desc": "Congress never authorized this war and must reclaim its powers.",
+      "pexels_search_terms": "fighter jet military aircraft"
     },
     {
-      "title": "Lost in the System or Rogue Deportations? Nicaraguan Sent to Mexico Turns Up in Africa",
-      "slug": "deportation-mixup-nicaraguan-central-african-republic",
+      "title": "Honoring an Icon or Culture War Theater? Trump Fires Back After John Wayne's Name Removed From Airport",
+      "slug": "trump-john-wayne-airport-executive-order",
       "topic_keywords": [
-        "third country deportation",
-        "ICE",
-        "Central African Republic",
-        "due process",
-        "removals"
+        "John Wayne",
+        "executive order",
+        "airport renaming",
+        "national forest",
+        "cancel culture"
       ],
-      "conservative_headline": "Paperwork Error Can't Erase the Fact: Illegal Aliens Are Being Removed as Promised",
-      "liberal_headline": "The Government Literally Lost a Human Being It Deported to a Country He's Never Seen",
-      "poll_question": "Are third-country deportations acceptable enforcement?",
-      "poll_option1_label": "Enforce the Law",
-      "poll_option1_desc": "Removals must happen; clerical errors don't undermine lawful deportation authority.",
-      "poll_option2_label": "Due Process",
-      "poll_option2_desc": "Shipping people to unknown countries with no ties is lawless cruelty.",
-      "pexels_search_terms": "airport deportation detention fence"
+      "conservative_headline": "Trump Defends American Legend From Woke Cancel Mob With John Wayne Orders",
+      "liberal_headline": "Trump Uses Executive Power on Petty Culture War Over Airport Name",
+      "poll_question": "Was Trump right to respond to the airport renaming?",
+      "poll_option1_label": "Honor Legacy",
+      "poll_option1_desc": "Erasing American icons is cancel culture and deserves pushback.",
+      "poll_option2_label": "Petty Distraction",
+      "poll_option2_desc": "Local decisions don't require presidential culture-war executive actions.",
+      "pexels_search_terms": "western cowboy mountain landscape"
     },
     {
-      "title": "Second Amendment Restored or Mass Shooting Green Light? Supreme Court Leans Toward Striking AR-15 Bans",
-      "slug": "supreme-court-ar15-ban-arguments-second-amendment",
+      "title": "Build Faster or Pollute Faster? House Passes BAAJA Permitting Bill Backed by Energy and Tech",
+      "slug": "house-passes-baaja-permitting-reform-bill",
+      "topic_keywords": [
+        "permitting reform",
+        "BAAJA",
+        "energy",
+        "data centers",
+        "environmental review"
+      ],
+      "conservative_headline": "House Slashes Red Tape to Unleash American Energy and AI Dominance",
+      "liberal_headline": "House Guts Environmental Protections in Gift to Big Oil and Big Tech",
+      "poll_question": "Should environmental reviews be fast-tracked for energy projects?",
+      "poll_option1_label": "Cut Red Tape",
+      "poll_option1_desc": "Faster permits lower energy costs and help America win the AI race.",
+      "poll_option2_label": "Protect Environment",
+      "poll_option2_desc": "Weakening reviews endangers communities and benefits corporate polluters.",
+      "pexels_search_terms": "power plant energy pipeline"
+    },
+    {
+      "title": "Religious Liberty or Public Health? Supreme Court Won't Exempt Religious Parents From School Vaccine Mandate",
+      "slug": "supreme-court-religious-exemption-school-vaccine-mandate",
+      "topic_keywords": [
+        "vaccine mandate",
+        "religious exemption",
+        "schools",
+        "public health",
+        "Supreme Court"
+      ],
+      "conservative_headline": "Supreme Court Leaves Parents of Faith Without Protection From Vaccine Mandates",
+      "liberal_headline": "Supreme Court Upholds School Vaccine Rules, Protecting Kids From Outbreaks",
+      "poll_question": "Should parents get religious exemptions from school vaccine mandates?",
+      "poll_option1_label": "Parental Rights",
+      "poll_option1_desc": "Faith and parental choice should override government vaccine requirements.",
+      "poll_option2_label": "Public Health",
+      "poll_option2_desc": "School vaccine rules protect all children from preventable disease outbreaks.",
+      "pexels_search_terms": "vaccine syringe child doctor"
+    },
+    {
+      "title": "Executive Privilege or Witness Intimidation? Trump Orders Contractors to Check With White House Before Talking to Congress",
+      "slug": "trump-contractors-congress-witness-intimidation",
+      "topic_keywords": [
+        "executive privilege",
+        "congressional oversight",
+        "Raskin",
+        "federal contractors",
+        "investigations"
+      ],
+      "conservative_headline": "Trump Shields Executive Branch From Democrats' Incoming Partisan Witch Hunts",
+      "liberal_headline": "Raskin and Blumenthal Accuse White House of Intimidating Witnesses to Block Probes",
+      "poll_question": "Can the White House control what contractors tell Congress?",
+      "poll_option1_label": "Protect Privilege",
+      "poll_option1_desc": "Presidents may guard confidential executive communications from partisan fishing expeditions.",
+      "poll_option2_label": "Obstructing Oversight",
+      "poll_option2_desc": "Blocking contractors from testifying hides corruption from constitutional oversight.",
+      "pexels_search_terms": "White House Washington government"
+    },
+    {
+      "title": "Constitutional Right or Weapon of War? Supreme Court Weighs AR-15 Bans in Blockbuster Gun Case",
+      "slug": "supreme-court-ar15-assault-weapons-ban-case",
       "topic_keywords": [
         "AR-15",
         "Second Amendment",
-        "Supreme Court",
         "assault weapons ban",
-        "Connecticut Illinois"
+        "Supreme Court",
+        "gun control"
       ],
-      "conservative_headline": "Court Poised to Strike Down Blue-State Bans on America's Most Popular Rifle",
-      "liberal_headline": "MAGA Court Signals It Will Void Assault Weapons Bans Passed by Voters After Mass Shootings",
+      "conservative_headline": "Justices Signal Skepticism of Unconstitutional Bans on America's Most Popular Rifle",
+      "liberal_headline": "Schumer Blasts 'MAGA Supreme Court' as Justices Signal They May Strike Down Assault Weapons Bans",
       "poll_question": "Should states be allowed to ban AR-15-style rifles?",
-      "poll_option1_label": "Protected Right",
-      "poll_option1_desc": "Banning common rifles owned by millions violates the Second Amendment.",
-      "poll_option2_label": "States Decide",
-      "poll_option2_desc": "Legislatures can restrict weapons of war to protect public safety.",
-      "pexels_search_terms": "supreme court building protest rifle"
+      "poll_option1_label": "Gun Rights",
+      "poll_option1_desc": "The Second Amendment protects common rifles owned by millions of Americans.",
+      "poll_option2_label": "Allow Bans",
+      "poll_option2_desc": "States should be able to restrict weapons used in mass shootings.",
+      "pexels_search_terms": "rifle gun store firearms"
     },
     {
-      "title": "Protecting Victims or Protecting Himself? Trump Hedges on Signing New Epstein Files Bill",
-      "slug": "trump-hedges-epstein-files-bill-signature",
+      "title": "Free Speech or Bought Elections? FEC Filings Show Elon Musk Spent Over $500 Million on 2026 Midterms",
+      "slug": "elon-musk-500-million-2026-election-spending",
       "topic_keywords": [
-        "Epstein files",
-        "transparency bill",
-        "Trump signature",
-        "DOJ redactions",
-        "Congress"
+        "Elon Musk",
+        "campaign finance",
+        "FEC",
+        "billionaires",
+        "midterms"
       ],
-      "conservative_headline": "Trump Says He's Been Exonerated as Congress Burns Another Year on Epstein Obsession",
-      "liberal_headline": "Why Won't He Sign? Trump Dodges Commitment on Epstein Files Congress Just Passed",
-      "poll_question": "Should Trump immediately sign the new Epstein files bill?",
-      "poll_option1_label": "Protect Victims",
-      "poll_option1_desc": "Redactions are needed; this is a political fishing expedition, not transparency.",
-      "poll_option2_label": "Release It All",
-      "poll_option2_desc": "Refusing to commit looks like a cover-up of powerful men.",
-      "pexels_search_terms": "sealed documents files folder"
-    },
-    {
-      "title": "Premium Relief or Rate Shock? ACA Payback Caps Vanish With Dec. 15 Deadline Looming",
-      "slug": "aca-subsidy-payback-caps-gone-december-deadline",
-      "topic_keywords": [
-        "ACA subsidies",
-        "premium tax credit",
-        "open enrollment",
-        "healthcare costs",
-        "subsidy cliff"
-      ],
-      "conservative_headline": "Taxpayers Finally Stop Eating Obamacare Overpayments \u2014 Report Your Real Income",
-      "liberal_headline": "Families Face Four-Figure Clawbacks as GOP Lets Health Subsidy Protections Expire",
-      "poll_question": "Should Congress restore enhanced ACA subsidies and payback caps?",
-      "poll_option1_label": "End the Subsidies",
-      "poll_option1_desc": "Temporary pandemic credits ballooned costs; people should repay what they overclaimed.",
-      "poll_option2_label": "Restore Them",
-      "poll_option2_desc": "Millions face doubled premiums and surprise tax bills they can't afford.",
-      "pexels_search_terms": "health insurance paperwork medical bills"
-    },
-    {
-      "title": "DEI Is Back or DEI Never Left? Democrats Push Revival as Heritage Says 78% of Colleges Never Complied",
-      "slug": "dei-revival-democrats-heritage-report-colleges",
-      "topic_keywords": [
-        "DEI",
-        "universities",
-        "Heritage Foundation",
-        "Texas Democrats",
-        "higher education"
-      ],
-      "conservative_headline": "Caught Red-Handed: 78% of Universities Quietly Kept DEI While Democrats Vow to Bring It Back",
-      "liberal_headline": "After Their Midterm Wipeout, Democrats Move to Undo the GOP's Campus Censorship Regime",
-      "poll_question": "Should universities be allowed to run DEI offices and programs?",
-      "poll_option1_label": "Merit Only",
-      "poll_option1_desc": "DEI bureaucracies divide students by race and should stay banned.",
-      "poll_option2_label": "Bring It Back",
-      "poll_option2_desc": "Diversity programs support students; bans were political censorship of campuses.",
-      "pexels_search_terms": "college campus students diversity lecture"
-    },
-    {
-      "title": "Fighter or Flack? Trump Names Signalgate's Mike Waltz White House Press Secretary",
-      "slug": "mike-waltz-white-house-press-secretary-pick",
-      "topic_keywords": [
-        "Mike Waltz",
-        "press secretary",
-        "Signalgate",
-        "White House press",
-        "media"
-      ],
-      "conservative_headline": "Combat Veteran Mike Waltz Takes the Podium to Take On a Hostile Press Corps",
-      "liberal_headline": "Failing Up: The Man Who Texted War Plans to a Journalist Will Now Speak for the White House",
-      "poll_question": "Is Waltz a fit choice for White House press secretary?",
-      "poll_option1_label": "Right Pick",
-      "poll_option1_desc": "A decorated veteran and diplomat who can handle an adversarial press.",
-      "poll_option2_label": "Failing Upward",
-      "poll_option2_desc": "Signalgate disqualified him; loyalty keeps being rewarded over competence.",
-      "pexels_search_terms": "white house press briefing podium microphones"
+      "conservative_headline": "Musk's Political Spending Is Free Speech, Just Like Soros and Democratic Megadonors",
+      "liberal_headline": "Musk Spent Half a Billion Trying to Buy the Midterms \u2014 and Voters Rejected It",
+      "poll_question": "Should billionaire spending in elections be limited?",
+      "poll_option1_label": "Free Speech",
+      "poll_option1_desc": "Political donations are protected speech; both sides have megadonors.",
+      "poll_option2_label": "Limit Spending",
+      "poll_option2_desc": "Unlimited billionaire money corrupts democracy and drowns out ordinary voters.",
+      "pexels_search_terms": "money ballot box election"
     }
   ]
 }
