@@ -44,7 +44,7 @@ SCRIPT_DIR = Path(__file__).parent
 STATE_FILE = SCRIPT_DIR / "state" / "reddit_posted.json"
 SITE = "https://www.redwhiteandskewed.com"
 UA = "script:rws-story-poster:v1.0 (by /u/{user})"
-DEFAULT_SUBS = "PoliticalHumor,neutral_politics,MediaBias"
+DEFAULT_SUBS = "PoliticalHumor"  # r/neutral_politics bans self-authored links; r/MediaBias is inactive
 MAX_BODY = 38000  # Reddit self-post limit is 40,000 chars
 
 
