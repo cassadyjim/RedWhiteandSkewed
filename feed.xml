@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:29:51 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-07-scotus-parents-standing-washington-gender-shelter-law.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-07-scotus-parents-standing-washington-gender-shelter-law.html</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The U.S. Supreme Court heard arguments on whether parents can sue to challenge a Washington state law that changed when youth shelters must notify parents about runaway minors seeking gender-affirming | Right: Parents Ask Supreme Court for Their Day in Court Against Washington's Secretive Trans Runaway Law | Left: Supreme Court Hears Challenge to Trans Youth Shelter Protections From Parents the Law Never Touched</description>
+    <enclosure url="https://images.pexels.com/photos/36984937/pexels-photo-36984937.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Power of the Purse or Defunding the Troops? Iran War Limits Become the Price of Avoiding a Friday Shutdown</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-06-iran-war-funding-limits-shutdown-deadline.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Mon, 25 May 2026 12:00:00 +0000</pubDate>
     <description>Trump administration pauses $14 billion Taiwan arms sale, citing munitions needs for Iran operations while using weapons as leverage with China | Right: Navy Wisely Prioritizes Iran Operations Over Routine Taiwan Weapons Transfers | Left: Trump Administration Abandons Taiwan to China by Halting Critical Weapons</description>
     <enclosure url="https://images.pexels.com/photos/18959229/pexels-photo-18959229.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Iran War Powers Showdown: House GOP Cancels Vote to Shield Trump from Rebuke</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-24-iran-war-powers-house-vote-cancelled.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-24-iran-war-powers-house-vote-cancelled.html</guid>
-    <pubDate>Sun, 24 May 2026 12:00:00 +0000</pubDate>
-    <description>House GOP leaders abruptly canceled a vote on a war powers resolution that would have required Trump to withdraw forces from Iran or seek congressional authorization, with Democrats accusing Republica | Right: House Leaders Rightfully Support Commander-in-Chief's Authority to Defend America | Left: GOP Aborts Vote to Hide Lack of Congressional Authorization for Trump's Illegal Iran War</description>
-    <enclosure url="https://images.pexels.com/photos/11563773/pexels-photo-11563773.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
