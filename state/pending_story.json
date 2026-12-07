@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-07",
+  "email_sent_at": "2026-12-07T11:16:33.449127",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law",
+      "slug": "scotus-parents-standing-washington-gender-shelter-law",
+      "category": "courts",
+      "topic_id": "scotus-parental-rights-gender-care-standing",
+      "topic_keywords": [
+        "Supreme Court",
+        "parental rights",
+        "gender-affirming care",
+        "Washington state",
+        "standing"
+      ],
+      "what_happened": "The justices were scheduled to hear argument on Monday, Dec. 7, in International Partners for Ethical Care v. Ferguson, a challenge by parents to Washington's 2023 youth-shelter notification rules. The Ninth Circuit had dismissed the suit for lack of standing because none of the parents' children had run away or used a shelter.",
+      "policy_stakes": "The ruling, due by June 2027, will decide when parents nationwide can sue over state laws on minors' gender care, with 22 states backing the parents and 17 plus D.C. backing Washington.",
+      "right_coverage": "The Daily Signal, Washington Examiner and Washington Times cast the law as a state-imposed blackout that cuts parents out of life-altering medical decisions.",
+      "left_coverage": "The Advocate and Washington's Democratic officials stress that the plaintiffs' children never used the law and that it lets no one withhold information or provide care.",
+      "exclusion_check": "This is a Supreme Court case on standing and state law, with dozens of states split on each side, not a personal attack or a viral flap.",
+      "evidence_urls": [
+        "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
+        "https://www.washingtontimes.com/news/2026/dec/4/supreme-court-hear-challenge-washington-states-transgender-runaway/",
+        "https://www.newsnationnow.com/politics/supreme-court-parental-rights-gender-transition-case/",
+        "https://thecentersquare.com/washington/article_12e7ead7-fa3f-4ab1-b3c7-729a0fbeda67.html"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 7,
+        "total": 32
+      },
+      "conservative_headline": "Parents Ask Supreme Court for Their Day in Court Against Washington's Secretive Trans Runaway Law",
+      "liberal_headline": "Supreme Court Hears Challenge to Trans Youth Shelter Protections From Parents the Law Never Touched",
+      "poll_question": "Should parents be able to sue over state gender-care laws before their own child is affected?",
+      "poll_option1_label": "Let Parents Sue",
+      "poll_option1_desc": "Parents are the law's target and deserve a hearing before harm occurs.",
+      "poll_option2_label": "Require Real Injury",
+      "poll_option2_desc": "Courts should not hear speculative claims that endanger vulnerable youth protections.",
+      "pexels_search_terms": "supreme court building family",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court case on parental standing and state law, with right and left outlets framing it differently and dozens of states split on each side."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Clearing the Backlog or Dodging Scrutiny? Senate GOP Moves 103 Trump Nominees in a Single Vote",
+      "slug": "senate-en-bloc-103-trump-nominees-vote",
+      "category": "agency-power",
+      "topic_id": "senate-en-bloc-nominations",
+      "topic_keywords": [
+        "Senate",
+        "nominations",
+        "en bloc",
+        "Thune",
+        "advice and consent"
+      ],
+      "what_happened": "Senators were set to vote at about 5:30 p.m. on Monday, Dec. 7, on S.Res. 979, John Thune's resolution to take up 103 non-judicial nominees as one package. Cloture on the measure cleared 51 to 36 on Dec. 3.",
+      "policy_stakes": "The package would install more than a hundred executive-branch officials, including military commanders and an inspector general, in the weeks before Democrats take over the Senate in January.",
+      "right_coverage": "Thune and conservative blogs such as The New Neo present the package as Republicans prioritizing the president's nominees against what Thune calls 'historic Democrat opposition.'",
+      "left_coverage": "Progressive outlets such as NPI's Cascadia Advocate flag the scale of a single vote on more than a hundred Trump nominees.",
+      "exclusion_check": "The story concerns a Senate procedure and who will staff federal agencies, not any individual's character.",
+      "evidence_urls": [
+        "https://legis1.com/news/senate-nominations-eyes-one-vote-103-nominees",
+        "https://qncnews.com/2026/12/04/senate-votes-51-to-36-to-advance-en-bloc-vote-on-103-trump-nominees/",
+        "https://thelibraryestate.com/today-in-washington-dc-friday-december-4-2026/",
+        "https://nwprogressive.org/weblog/2026/12/last-week-in-congress-how-cascadias-u-s-lawmakers-voted-november-30th-december-4th.html"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Senate Republicans Break Democrat Blockade, Move to Confirm 103 Trump Nominees",
+      "liberal_headline": "Lame-Duck GOP Senate Rushes 103 Trump Nominees Through in One Vote",
+      "poll_question": "Should the Senate confirm large batches of nominees in a single vote?",
+      "poll_option1_label": "End the Stalling",
+      "poll_option1_desc": "A president deserves his team, and bloc votes overcome obstruction.",
+      "poll_option2_label": "Vet Each One",
+      "poll_option2_desc": "Advice and consent means scrutinizing nominees individually, not in bulk.",
+      "pexels_search_terms": "senate chamber capitol vote",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The procedural vote is real policy, but the cited coverage is only thin blog-level reaction, not heavy coverage from both sides."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Vetting Safeguard or Unlawful Detention? Judge Voids Trump Policy Returning Refugees to Custody",
+      "slug": "judge-strikes-refugee-detention-green-card-policy",
+      "category": "immigration",
+      "topic_id": "refugee-detention-green-card-policy",
+      "topic_keywords": [
+        "refugees",
+        "detention",
+        "green cards",
+        "Refugee Act",
+        "DHS"
+      ],
+      "what_happened": "U.S. District Judge Richard Stearns on Friday, Dec. 4, vacated a DHS policy requiring lawfully admitted refugees to return to federal custody a year after arrival for green-card review. Weekend coverage on Dec. 6 focused on his finding that the 1980 Refugee Act has never been read to permit such detention.",
+      "policy_stakes": "The class-wide ruling shields tens of thousands of refugees from detention and limits how far DHS can re-vet people already admitted.",
+      "right_coverage": "American Tribune foregrounds the administration's case that the rule was a public-safety fix for fraud and screening gaps.",
+      "left_coverage": "AP-carried reports highlight refugee groups calling the policy cruel and place it within a broader rollback of refugee admissions.",
+      "exclusion_check": "A federal court ruling on a written DHS policy affecting a certified class is squarely about law, not personality.",
+      "evidence_urls": [
+        "https://www.stamfordadvocate.com/news/politics/article/judge-strikes-down-trump-administration-policy-22565455.php",
+        "https://www.click2houston.com/news/politics/2026/12/05/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally/",
+        "https://www.yahoo.com/news/us/articles/mass-federal-judge-blocks-detention-164245781.html",
+        "https://americantribune.com/federal-judge-blocks-trump-policy-requiring-refugees-to-return-for-green-card-vetting"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 6,
+        "total": 27
+      },
+      "conservative_headline": "Clinton-Appointed Judge Blocks Trump Effort to Re-Vet Refugees for Fraud and Security Risks",
+      "liberal_headline": "Judge Strikes Down Trump Plan to Detain Tens of Thousands of Legal Refugees",
+      "poll_question": "Should refugees return to federal custody for green-card vetting after one year?",
+      "poll_option1_label": "Re-Vet in Custody",
+      "poll_option1_desc": "Admission is conditional, and stricter screening protects public safety.",
+      "poll_option2_label": "No Detention",
+      "poll_option2_desc": "Lawfully admitted refugees should not be jailed over paperwork delays.",
+      "pexels_search_terms": "refugee family immigration court",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A federal ruling on a DHS detention policy is a real legal and policy dispute with clearly different framings, and reasonable people can disagree."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Justice Delivered or Due Process Denied? Military Carries Out First Firing-Squad Execution Since 1945",
+      "slug": "hasan-firing-squad-military-death-penalty",
+      "category": "crime-guns",
+      "topic_id": "federal-military-firing-squad-executions",
+      "topic_keywords": [
+        "death penalty",
+        "firing squad",
+        "military justice",
+        "Fort Hood",
+        "habeas review"
+      ],
+      "what_happened": "The Army executed Fort Hood shooter Nidal Hasan by firing squad on Saturday, Dec. 5, minutes after the Supreme Court refused a final stay. It was the first military execution since 1961, and on Dec. 6 his lawyer denounced it as unlawful.",
+      "policy_stakes": "The execution puts into practice the administration's revival of firing squads and, the ACLU says, sets a precedent for executing someone without federal habeas review.",
+      "right_coverage": "Defense Secretary Hegseth and administration allies hail the execution as long-delayed justice for an Islamist terrorist, a view survivors echoed.",
+      "left_coverage": "The Intercept, Mother Jones and Common Dreams emphasize the skipped habeas review and call the method a brutal political spectacle.",
+      "exclusion_check": "The story is about execution method and appellate review in capital cases, and a cited poll found 53 percent support, so there is a real split.",
+      "evidence_urls": [
+        "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+        "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+        "https://www.motherjones.com/politics/2026/12/nidal-hasan-execution-fort-hood/",
+        "https://www.commondreams.org/news/nidal-hasan-firing-squad"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 8,
+        "freshness": 8,
+        "reader_stakes": 5,
+        "total": 27
+      },
+      "conservative_headline": "Justice at Last: Fort Hood Terrorist Executed 17 Years After Massacre of 13",
+      "liberal_headline": "Trump Administration Revives Firing Squad, Executes Prisoner Before Full Federal Review",
+      "poll_question": "Should the federal government and military carry out executions by firing squad?",
+      "poll_option1_label": "Justice Served",
+      "poll_option1_desc": "The worst offenders deserve swift, certain capital punishment.",
+      "poll_option2_label": "End Executions",
+      "poll_option2_desc": "Rushed executions erode due process and should be abolished.",
+      "pexels_search_terms": "military courthouse justice gavel",
+      "review": {
+        "verdict": "PASS",
+        "reason": "The story centers on execution method and habeas review, a concrete policy action with polarized coverage and a real public split."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Overdue Update or Racial Gerrymander? Mississippi Redraws Its Supreme Court Map, With Legislative Lines Next",
+      "slug": "mississippi-supreme-court-redistricting-map",
+      "category": "elections-redistricting",
+      "topic_id": "mississippi-judicial-redistricting",
+      "topic_keywords": [
+        "redistricting",
+        "Mississippi",
+        "Voting Rights Act",
+        "state supreme court",
+        "Callais"
+      ],
+      "what_happened": "Mississippi lawmakers sent Gov. Tate Reeves a new state Supreme Court map on Dec. 4 after votes of 72 to 37 in the House and 32 to 17 in the Senate. Reporting on Dec. 7 said a second round, on legislative districts, could begin within days.",
+      "policy_stakes": "The first redraw since 1987 adds Republican voters to the Central District and tests how much Voting Rights Act protection survives the Supreme Court's Callais decision.",
+      "right_coverage": "Republican leaders, quoted in local coverage, defend the map as a population-based update that restores one person, one vote.",
+      "left_coverage": "Mississippi Today and Democracy Docket describe a Republican gerrymander that dilutes Black voting power and expect a new lawsuit.",
+      "exclusion_check": "A map passed by a legislature and headed for court is a concrete election-law change with national Voting Rights Act implications.",
+      "evidence_urls": [
+        "https://mississippitoday.org/2026/12/04/legislature-court-redistricting-mississippi-reeves/",
+        "https://abcnews.com/Politics/wireStory/national-redistricting-battle-resumes-mississippi-weighs-new-supreme-138608815",
+        "https://www.actionnews5.com/2026/12/04/governor-reeves-hints-more-redistricting-mississippi/",
+        "https://www.democracydocket.com/news-alerts/mississippi-governor-targets-state-supreme-court-for-redistricting-in-special-session/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "Mississippi Updates 40-Year-Old Court Districts to Reflect Population Shifts",
+      "liberal_headline": "Mississippi GOP Passes Court Map That Critics Say Erases Black Representation",
+      "poll_question": "Should states be free to redraw judicial districts for partisan advantage?",
+      "poll_option1_label": "Legislature's Call",
+      "poll_option1_desc": "Elected lawmakers may redraw outdated lines under current Supreme Court precedent.",
+      "poll_option2_label": "Protect Black Voters",
+      "poll_option2_desc": "Maps that dilute minority voting strength should be blocked.",
+      "pexels_search_terms": "voting map ballot courthouse",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A legislature-passed redistricting map with Voting Rights Act implications, framed very differently by each side."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Protecting American Investment or Dictating to a Democracy? White House Warns Venezuela's Machado Off Oil Deals",
+      "slug": "white-house-warns-machado-venezuela-oil-deals",
+      "category": "foreign-policy-war",
+      "topic_id": "venezuela-oil-deals-transition",
+      "topic_keywords": [
+        "Venezuela",
+        "Machado",
+        "oil contracts",
+        "White House",
+        "energy policy"
+      ],
+      "what_happened": "Axios reported on Sunday, Dec. 6, that White House officials told opposition leader Maria Corina Machado she would face a serious problem with Washington if she reversed U.S.-brokered oil contracts. Her energy adviser replied on the record that lawfully executed contracts with U.S. companies would be honored.",
+      "policy_stakes": "At stake are more than 80 oil agreements signed under interim leader Delcy Rodriguez and whether U.S. policy puts contract permanence ahead of a democratic transition.",
+      "right_coverage": "Fox News has showcased the Venezuela oil arrangements as an energy-dominance win that returns U.S. firms to the country.",
+      "left_coverage": "Critical coverage, including reports of oil proceeds held in Qatari accounts, asks whether Congress and Venezuelan voters get any say.",
+      "exclusion_check": "The Axios report rests on unnamed officials but was answered on the record by Machado's adviser, and it concerns U.S. strategy, not personal conduct.",
+      "evidence_urls": [
+        "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+        "https://www.trtworld.com/article/83bec6bc8119?amp=&amp=",
+        "https://riotimesonline.com/white-house-warns-machado-venezuela-oil-contracts",
+        "https://gazewire.com/energy-climate/oil-gas-petrochemicals/white-house-warns-venezuelan-opposition-over-oil-contract-review"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "White House to Venezuela's Opposition: No Return to Chavez-Style Seizures of American Oil Investments",
+      "liberal_headline": "Trump Team Threatens Venezuela's Democratic Leader to Protect Oil Deals Cut With Maduro's Deputy",
+      "poll_question": "Should the U.S. insist that a future Venezuelan government keep current oil deals?",
+      "poll_option1_label": "Honor the Deals",
+      "poll_option1_desc": "Contract certainty protects American investment and energy security.",
+      "poll_option2_label": "Let Venezuelans Decide",
+      "poll_option2_desc": "An elected government should be free to review deals made without it.",
+      "pexels_search_terms": "oil refinery Venezuela flag",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "It rests on a single Axios report citing unnamed officials, and the cited coverage is not heavy on both sides."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Factory Boom or Tax on Consumers? Trump Renews Threat of Tariffs Up to 300% on Firms That Don't Build in America",
+      "slug": "trump-300-percent-tariff-factory-ultimatum",
+      "category": "trade-tariffs",
+      "topic_id": "tariff-factory-ultimatum",
+      "topic_keywords": [
+        "tariffs",
+        "manufacturing",
+        "trade policy",
+        "South Korea",
+        "Canada"
+      ],
+      "what_happened": "In a Dec. 4 keynote at the Reagan National Defense Forum, reported by UPI on Dec. 6, Trump said firms selling in the U.S. without American plants would face duties of 100 to 300 percent. No formal order has followed, and sectoral tariffs on Canada are separately due to double to 50 percent in the new year.",
+      "policy_stakes": "The ultimatum signals where import taxes on major partners such as South Korea, Japan, Mexico and Canada could go, with consequences for prices and investment.",
+      "right_coverage": "The White House line, repeated in the speech, holds that tariff pressure is drawing trillions in factory investment that would not otherwise come.",
+      "left_coverage": "Wire coverage contrasts the approach with Reagan's free-trade stance, and CBS has tracked 25 states suing over the latest tariff round.",
+      "exclusion_check": "This is a repeated, prepared policy ultimatum with stated rates rather than an offhand gaffe, though it remains a threat and is ranked last for that reason.",
+      "evidence_urls": [
+        "https://www.upi.com/Top_News/World-News/2026/12/06/donald-trump-tariffs/7081796595714/",
+        "https://en.sedaily.com/world/2026/12/05/trump-says-korea-japan-china-abused-us-with-tariffs-warns",
+        "https://en.koreadaily.com/trump-tariffs-300-percent-import-tax/",
+        "https://www.strtrade.com/trade-news-resources/str-trade-report/december/in-the-news-tariffs-trade-talks-export-controls"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 4,
+        "freshness": 7,
+        "reader_stakes": 7,
+        "total": 23
+      },
+      "conservative_headline": "Trump to Foreign Companies: Build in America or Pay Up to 300%",
+      "liberal_headline": "Trump Threatens 300% Tariffs on Allies Despite Voter Backlash Over Prices",
+      "poll_question": "Should the U.S. impose very high tariffs on companies that don't manufacture here?",
+      "poll_option1_label": "Build Here",
+      "poll_option1_desc": "High tariffs force investment and bring factory jobs home.",
+      "poll_option2_label": "Lower Prices",
+      "poll_option2_desc": "Steep tariffs raise consumer costs and alienate allies.",
+      "pexels_search_terms": "shipping containers factory port",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "It is a rhetorical threat from a speech with no formal order, so no concrete policy action has occurred."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 182.8,
+    "input_tokens": 372269,
+    "output_tokens": 19097
+  }
+}
