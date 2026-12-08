@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:29:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:29:08 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-08-scotus-parents-standing-washington-gender-shelter-law.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-08-scotus-parents-standing-washington-gender-shelter-law.html</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The Supreme Court heard arguments Monday over whether a group of Washington parents can sue to challenge state laws on how youth shelters handle runaway minors seeking gender-affirming care, after low | Right: Parents Ask Supreme Court for Their Day in Court Against Washington's Secretive Trans Runaway Law | Left: Supreme Court Hears Challenge to Trans Youth Shelter Protections From Parents the Law Never Touched</description>
+    <enclosure url="https://images.pexels.com/photos/36623409/pexels-photo-36623409.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-07-scotus-parents-standing-washington-gender-shelter-law.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Tue, 26 May 2026 12:00:00 +0000</pubDate>
     <description>The Department of Justice removed hundreds of press releases related to January 6 prosecutions from its website, calling them 'partisan propaganda' from the Biden administration. | Right: Justice Department Strips Biden-Era Partisan Propaganda From Official Website | Left: Trump DOJ Scrubs Public Records of Jan 6 Criminal Cases, Critics Warn</description>
     <enclosure url="https://images.pexels.com/photos/5668882/pexels-photo-5668882.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Taiwan Arms Sales Pause: Strategic Iran Focus or Abandoning Allies?</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-25-taiwan-arms-sales-pause-iran.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-25-taiwan-arms-sales-pause-iran.html</guid>
-    <pubDate>Mon, 25 May 2026 12:00:00 +0000</pubDate>
-    <description>Trump administration pauses $14 billion Taiwan arms sale, citing munitions needs for Iran operations while using weapons as leverage with China | Right: Navy Wisely Prioritizes Iran Operations Over Routine Taiwan Weapons Transfers | Left: Trump Administration Abandons Taiwan to China by Halting Critical Weapons</description>
-    <enclosure url="https://images.pexels.com/photos/18959229/pexels-photo-18959229.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
