@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-09",
+  "email_sent_at": "2026-12-09T14:37:48.522533",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Election Integrity or Voter Suppression? Supreme Court Weighs Arizona's Proof-of-Citizenship Law and Voter-Roll Purges",
+      "slug": "supreme-court-arizona-proof-of-citizenship-voter-roll-purges",
+      "category": "elections-redistricting",
+      "topic_id": "arizona-proof-of-citizenship-scotus",
+      "topic_keywords": [
+        "Supreme Court",
+        "Arizona",
+        "proof of citizenship",
+        "voter rolls",
+        "NVRA"
+      ],
+      "what_happened": "Oral argument on Dec. 8 in RNC v. Mi Familia Vota put Arizona's proof-of-citizenship registration rule and its voter-roll removals within 90 days of an election before the justices. The outcome appears to rest with Kavanaugh and Barrett, who pressed both sides while four fellow conservatives leaned toward the GOP and the three liberals leaned against.",
+      "policy_stakes": "State power to demand citizenship papers for federal voter registration and to cull rolls close to elections is on the line, and late June is the outer date for an opinion.",
+      "right_coverage": "Fox News built a live blog around the RNC's defense of state barriers to noncitizen voting and headlined an RNC lawyer's pushback on Justice Jackson's 'absurd' reading of the voter-list law.",
+      "left_coverage": "Democracy Docket brands the statutes 'anti-voting laws' that could cost eligible citizens without paperwork their registration, and AP's write-up treats Republican talk of widespread noncitizen voting as unproven.",
+      "exclusion_check": "It is a pending Supreme Court case on election law argued on the merits by both parties, not a personal attack or manufactured dispute.",
+      "evidence_urls": [
+        "https://www.foxnews.com/live-news/supreme-court-hears-oral-arguments-as-rnc-defends-state-efforts-to-defend-against-non-citizen-voting-december-8-2026",
+        "https://www.cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens/",
+        "https://www.democracydocket.com/news-alerts/supreme-court-could-greenlight-proof-of-citizenship-requirements-after-arguments-in-arizona-voting-case/",
+        "https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 9,
+        "total": 36
+      },
+      "conservative_headline": "Supreme Court Weighs Arizona's Right to Keep Noncitizens Off the Voter Rolls",
+      "liberal_headline": "Justices May Bless Paperwork Hurdles and Last-Minute Voter Purges",
+      "poll_question": "Should states be allowed to require documentary proof of citizenship to register for federal elections?",
+      "poll_option1_label": "Require Proof",
+      "poll_option1_desc": "States should verify citizenship with documents before anyone registers to vote.",
+      "poll_option2_label": "Protect Access",
+      "poll_option2_desc": "Document mandates and purges block eligible citizens; sworn attestation is enough.",
+      "pexels_search_terms": "supreme court voting ballot registration",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Pending Supreme Court election-law case with heavy, sharply different coverage from right and left outlets and genuine room for reasonable disagreement."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Strategic Win or Proliferation Risk? Senate Lets Trump's Saudi Nuclear Deal Stand by One Vote",
+      "slug": "senate-saudi-nuclear-deal-one-vote",
+      "category": "foreign-policy-war",
+      "topic_id": "us-saudi-nuclear-agreement",
+      "topic_keywords": [
+        "Saudi Arabia",
+        "nuclear agreement",
+        "Senate vote",
+        "uranium enrichment",
+        "nonproliferation"
+      ],
+      "what_happened": "One vote separated Democrats on Dec. 8 from forcing Senate debate on a measure to kill the 30-year U.S.-Saudi civilian nuclear pact (49-50). GOP defections numbered three (Collins, Kennedy, Paul), and a stroke kept Democrat Chris Murphy off the floor.",
+      "policy_stakes": "Riyadh would get U.S. nuclear technology with no Additional Protocol inspections and a possible opening to enrich uranium at home.",
+      "right_coverage": "Enrichment is off the table in Foreign Relations Chairman Risch's telling to The Hill, and keeping Riyadh away from Chinese or Russian suppliers is Rubio's selling point.",
+      "left_coverage": "The NYT and Guardian both ran the failed block, and Merkley's post-vote line was that Republicans preferred handing Riyadh 'a path to a nuclear bomb'.",
+      "exclusion_check": "It is a recorded Senate vote on a binding international agreement with a real security-versus-alliance trade-off, not a personality story.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/politics/articles/senate-fails-block-trump-saudi-000504018.html",
+        "https://www.washingtonsun.com/congress/senate-saudia-arabia-trump-nuclear-deal",
+        "https://www.anews.com.tr/world/2026/12/09/us-senate-blocks-bid-to-stop-nuclear-deal-with-saudi-arabia",
+        "https://clashreport.com/world/articles/senate-saudi-nuclear-deal-vote-49-50-rl7f4i54wfh"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 30
+      },
+      "conservative_headline": "Senate Republicans Defeat Democrat Bid to Sink Trump's Landmark Saudi Nuclear Deal",
+      "liberal_headline": "GOP Clears Trump's Saudi Nuclear Pact Despite Missing Safeguards and Arms-Race Fears",
+      "poll_question": "Should the U.S. share civilian nuclear technology with Saudi Arabia under this agreement?",
+      "poll_option1_label": "Back the Deal",
+      "poll_option1_desc": "It binds a key ally to America instead of China or Russia.",
+      "poll_option2_label": "Block the Deal",
+      "poll_option2_desc": "Without stricter inspections it risks a Middle East nuclear arms race.",
+      "pexels_search_terms": "nuclear power plant senate capitol",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A recorded Senate vote on a nuclear pact with a real security-versus-proliferation trade-off, covered by both sides with different framings."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Real Reform or Loophole? House GOP Forces Vote on Stock-Trading Ban for All Three Branches",
+      "slug": "house-stock-trading-ban-three-branches-vote",
+      "category": "other",
+      "topic_id": "government-stock-trading-ban",
+      "topic_keywords": [
+        "stock trading ban",
+        "Congress ethics",
+        "Luna bill",
+        "divestment",
+        "lame duck"
+      ],
+      "what_happened": "Dec. 9 is the floor test for Rep. Luna's three-branch stock-trading ban, which dies unless enough Democrats supply a two-thirds majority. Democratic leadership is noncommittal, and the party's ban advocates object that officials could keep the stocks they already hold.",
+      "policy_stakes": "The fork is forced divestment versus a freeze on new trades, with Democrats promising their own version once they hold the House in January.",
+      "right_coverage": "In the Washington Times' account, Democrats have lost their earlier objection now that the GOP bill reaches the executive branch.",
+      "left_coverage": "Democrats quoted by The Hill dismiss any measure that lets members keep stock as a 'phony' ban, and CNBC casts Republicans as racing to act before losing the House.",
+      "exclusion_check": "The fight is over statutory text, but both parties say they want a ban, so editors should weigh fake-divide risk; the Dec. 9 vote result was not yet reported when searched.",
+      "evidence_urls": [
+        "https://www.washingtontimes.com/news/2026/dec/8/republicans-tee-vote-stock-trading-ban-three-branches/",
+        "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+        "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Republicans Move to Ban Stock Trading Across Washington as Democrats Hesitate",
+      "liberal_headline": "GOP's Last-Minute Stock Ban Lets Officials Keep Their Portfolios, Democrats Warn",
+      "poll_question": "Should a stock-trading ban force officials to sell the stocks they already own?",
+      "poll_option1_label": "Ban New Trades",
+      "poll_option1_desc": "Pass the three-branch trading ban now; forced sell-offs go too far.",
+      "poll_option2_label": "Full Divestment",
+      "poll_option2_desc": "A real ban requires officials to sell existing individual stocks.",
+      "pexels_search_terms": "stock market capitol building trading",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A floor vote on stock-trading ban legislation, with real disputes over divestment versus a freeze and both sides covering it, although both parties nominally favor a ban."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Fixing Race-Based Maps or Entrenching GOP Power? Mississippi Opens Special Session to Redraw Its Legislature",
+      "slug": "mississippi-special-session-legislative-redistricting",
+      "category": "elections-redistricting",
+      "topic_id": "mississippi-mid-decade-redistricting",
+      "topic_keywords": [
+        "Mississippi",
+        "redistricting",
+        "special session",
+        "Callais",
+        "Tate Reeves"
+      ],
+      "what_happened": "A fresh round of Mississippi map-drawing opens Dec. 9, with every state House and Senate district on the table for 2027 and new state Supreme Court lines passed only last week. Congressional lines stay outside Gov. Reeves's call for now, a limit he says could change.",
+      "policy_stakes": "The partisan tilt of the Legislature and the reach of the Callais ruling's limits on race in districting are both on the line.",
+      "right_coverage": "Race-conscious line-drawing in the existing 2022 and court-revised maps is the right-leaning Magnolia Tribune's emphasis.",
+      "left_coverage": "A leaked draft padding an already lopsided GOP advantage leads Mississippi Free Press coverage, alongside Democratic lawmakers' opposition to any redraw now.",
+      "exclusion_check": "It is a legislative map-drawing session with national redistricting implications after Callais, not a local human-interest or personality item.",
+      "evidence_urls": [
+        "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392",
+        "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
+        "https://magnoliatribune.com/2026/12/07/governor-calls-lawmakers-back-for-special-session-on-legislative-redistricting-as-potential-maps-leak/",
+        "https://mississippifreepress.org/gov-tate-reeves-calls-special-session-to-redraw-the-mississippi-legislatures-district-maps-2"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 26
+      },
+      "conservative_headline": "Mississippi Moves to Scrub Race-Based Districts After Supreme Court Ruling",
+      "liberal_headline": "Mississippi GOP Rushes Mid-Decade Redraw to Lock In Power Before 2027",
+      "poll_question": "Should states redraw legislative maps mid-decade after the Supreme Court's Callais ruling?",
+      "poll_option1_label": "Redraw Now",
+      "poll_option1_desc": "Maps drawn using race should be replaced to comply with the Court.",
+      "poll_option2_label": "Leave Maps",
+      "poll_option2_desc": "Mid-decade redraws are partisan power grabs that dilute minority voters.",
+      "pexels_search_terms": "state capitol map legislature Mississippi",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A redistricting special session with national implications after Callais, where the right and left framings differ and reasonable people disagree."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "One National Standard or States' Rights? Industry Pushes Federal AI Law That Would Override State Rules",
+      "slug": "federal-ai-law-state-preemption-fight",
+      "category": "tech-ai",
+      "topic_id": "ai-state-preemption",
+      "topic_keywords": [
+        "AI regulation",
+        "preemption",
+        "ITI framework",
+        "state laws",
+        "frontier AI"
+      ],
+      "what_happened": "Industry's opening bid for the next Congress landed Dec. 7 from trade group ITI: one federal frontier-AI safety law overriding state pre-deployment rules, paired with audit and disclosure duties for top developers. Preemption faces a wall in January's Democratic Congress, the White House still wants light-touch national rules, and Newsom is promising California will regulate anyway.",
+      "policy_stakes": "Authority over AI safety rules is being decided, including whether any federal law caps state action or merely sets a floor.",
+      "right_coverage": "National-security and foreign-policy costs of state-by-state rules are the White House's argument; no named conservative outlet piece surfaced in this sweep.",
+      "left_coverage": "Raskin and Malinowski's Dec. 8 Lawfare essay demands democratic rule-writing over industry self-policing, and state leadership being smothered by Washington is Newsom's complaint.",
+      "exclusion_check": "It is a federal-versus-state regulatory fight over proposed legislation, though the fresh hook is an industry proposal rather than a vote, so confidence is moderate.",
+      "evidence_urls": [
+        "https://runtimewire.com/article/tech-industry-offers-to-accept-frontier-ai-rules-provided-there-is-only-one-set",
+        "https://www.roic.ai/news/microsoft-president-warns-lawmakers-sleepwalking-into-ai-catastrophe-12-08-2026",
+        "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+        "https://ivn.us/gavin-newsom-ai-regulation-emergency-brake/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 6,
+        "reader_stakes": 7,
+        "total": 25
+      },
+      "conservative_headline": "Tech Leaders Back One National AI Standard to End Blue-State Regulatory Patchwork",
+      "liberal_headline": "Big Tech Asks Congress to Wipe Out State AI Protections",
+      "poll_question": "Should a federal AI law override state AI safety rules?",
+      "poll_option1_label": "One Standard",
+      "poll_option1_desc": "A single light-touch national rule keeps America ahead of China.",
+      "poll_option2_label": "Let States Act",
+      "poll_option2_desc": "States must keep power to protect residents while Congress stalls.",
+      "pexels_search_terms": "artificial intelligence data center congress",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The hook is an industry proposal rather than a vote or decision, and the sweep found no conservative outlet coverage, so heavy coverage on both sides is unconfirmed."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Efficient Governing or Dodging Scrutiny? Lame-Duck Senate GOP Bundles 103 Trump Nominees Into One Package",
+      "slug": "senate-en-bloc-103-trump-nominees",
+      "category": "agency-power",
+      "topic_id": "en-bloc-nominee-confirmations",
+      "topic_keywords": [
+        "Senate confirmations",
+        "en bloc",
+        "Trump nominees",
+        "advice and consent",
+        "lame duck"
+      ],
+      "what_happened": "Lame-duck timing drove the Dec. 7 move: 103 Trump civilian nominees were bundled into one package on a 51-43 tally with no Democratic support. Accounts differ on whether that tally itself confirmed the slate or only cleared it for a later bloc vote; the slate reaches as far as the CFPB directorship and two CFTC seats.",
+      "policy_stakes": "Ambassadorships, inspector-general posts and other executive jobs get filled before Democrats can slow them, and bloc voting itself tests how much scrutiny advice-and-consent demands.",
+      "right_coverage": "A race against the January handover is the Daily Caller News Foundation's frame, with Sen. Kennedy 'very' confident of a clean sweep, and GOP leadership's own tally boasts of topping Trump's first-term pace.",
+      "left_coverage": "'Rubber-stamp' is MS NOW's word for the package, which its opinion writer predicts will be the last such batch.",
+      "exclusion_check": "It concerns Senate procedure and who runs federal agencies, not any individual nominee's character.",
+      "evidence_urls": [
+        "https://www.ms.now/opinion/trump-senate-nominees-vote-lame-duck",
+        "https://thedailybs.com/2026/12/08/senate-gop-running-out-of-time-to-confirm-trumps-judges/",
+        "https://qncnews.com/2026/12/08/senate-adopts-thune-resolution-to-consider-103-trump-nominees-in-one-bloc-vote/",
+        "https://www.republicanleader.senate.gov/leader-board/research/the-senate-is-advancing-103-of-president-trumps-nominations-at-once/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "Senate GOP Beats Democrat Obstruction, Advances 103 Trump Nominees at Once",
+      "liberal_headline": "Republicans Rubber-Stamp 100-Plus Trump Picks Before Losing the Senate",
+      "poll_question": "Should the Senate confirm large groups of nominees in a single vote?",
+      "poll_option1_label": "Confirm Together",
+      "poll_option1_desc": "Bloc votes end obstruction and let the president staff his government.",
+      "poll_option2_label": "Vote Individually",
+      "poll_option2_desc": "Each nominee deserves separate scrutiny under advice and consent.",
+      "pexels_search_terms": "senate chamber vote capitol",
+      "review": {
+        "verdict": "PASS",
+        "reason": "The bloc confirmation of 103 nominees is a concrete Senate procedural action with different framings on each side, though accounts differ on whether it was the confirming vote."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Fraud Prevention or Coverage Barrier? ACA Sign-Ups Slide Under New Identity Checks and Higher Premiums",
+      "slug": "aca-enrollment-decline-identity-checks-premiums",
+      "category": "healthcare",
+      "topic_id": "aca-enrollment-subsidies-2027",
+      "topic_keywords": [
+        "ACA",
+        "open enrollment",
+        "premium tax credits",
+        "identity verification",
+        "uninsured"
+      ],
+      "what_happened": "Another enrollment drop is the forecast in KFF Health News reporting dated Dec. 9, six days ahead of the Dec. 15 cutoff for January coverage. Blame is landing on the administration's stiffer identity-proofing as well as premium hikes (a conservative budget group complained to CMS), and declines approach 20% in some states.",
+      "policy_stakes": "Restoration of the enhanced premium credits that lapsed after 2025 is the money question, alongside whether CMS relaxes verification or stretches the sign-up window.",
+      "right_coverage": "An extension of the sign-up deadline is what conservative groups are asking of the administration, per a Hill headline; this sweep surfaced no Fox or WSJ editorial treatment, so the fraud-prevention framing is unverified.",
+      "left_coverage": "GOP cuts and the lapsed tax credits take the blame in Protect Our Care's 'Premium Disaster Watch', and coverage losses are the centerpiece of a Senate Finance Democratic staff memo obtained by The Hill.",
+      "exclusion_check": "It concerns enrollment rules and subsidy law, but opposing right-side coverage was thin in this sweep, so treat it as lower confidence.",
+      "evidence_urls": [
+        "https://cancerhealth.com/article/aca-signups-expected-decline-enrollees-encountering-new-hurdles",
+        "https://thehill.com/policy/healthcare/6266290-wyden-plans-healthcare-agenda-2027/",
+        "https://www.protectourcare.org/premium-disaster-watch-this-is-an-emergency-as-millions-brace-for-double-digit-premium-hikes-in-2027/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 4,
+        "freshness": 6,
+        "reader_stakes": 7,
+        "total": 23
+      },
+      "conservative_headline": "Obamacare Enrollment Falls as Tighter ID Checks Target Improper Sign-Ups",
+      "liberal_headline": "Red Tape and Soaring Premiums Push Americans Off ACA Coverage",
+      "poll_question": "Should Congress restore the enhanced ACA premium subsidies?",
+      "poll_option1_label": "Hold the Line",
+      "poll_option1_desc": "Subsidies mask rising costs; verify eligibility and control spending.",
+      "poll_option2_label": "Restore Subsidies",
+      "poll_option2_desc": "Bring back the credits and ease sign-up hurdles to keep people insured.",
+      "pexels_search_terms": "health insurance enrollment doctor paperwork",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Right-leaning coverage was thin and the fraud-prevention framing is unverified, so heavy coverage on both sides is not established."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Enforcing Immigration Law or Jailing the Lawfully Admitted? Judge Voids Policy to Detain Refugees Without Green Cards",
+      "slug": "judge-voids-refugee-detention-green-card-policy",
+      "category": "immigration",
+      "topic_id": "refugee-detention-green-card-policy",
+      "topic_keywords": [
+        "refugees",
+        "ICE detention",
+        "green cards",
+        "federal court",
+        "immigration enforcement"
+      ],
+      "what_happened": "A February ICE/USCIS directive exposing refugees without green cards to detention is dead for now after a Dec. 4 loss in Boston federal court, with coverage still running Dec. 8. Statutory authority for mandatory detention was found lacking, and the opinion stopped short of endorsing IRAP's count of more than 180,000 affected refugees.",
+      "policy_stakes": "Detention power over lawfully admitted refugees with green cards still pending after a year is the authority in dispute.",
+      "right_coverage": "This sweep surfaced no right-leaning coverage of the ruling, so the conservative framing is unverified.",
+      "left_coverage": "The Boston Globe gives the plaintiffs' lawyer the closing word, celebrating the decision as proof the administration must follow the law.",
+      "exclusion_check": "It is a court ruling on a detention policy, but the ruling is five days old and right-side coverage was not found, so it is the weakest pick.",
+      "evidence_urls": [
+        "https://www.bostonglobe.com/2026/12/08/metro/judge-blocks-trump-refugee-policy/",
+        "https://www.yahoo.com/news/us/articles/green-card-judge-strikes-down-124343174.html",
+        "https://en.cibercuba.com/noticias/2026-12-08-u1-e208933-s27061-nid347635-juez-federal-anula-politica-trump-permitia-ice"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 3,
+        "freshness": 5,
+        "reader_stakes": 5,
+        "total": 19
+      },
+      "conservative_headline": "Boston Judge Blocks Trump Policy Enforcing Green-Card Deadline for Refugees",
+      "liberal_headline": "Court Strikes Down Trump Plan to Jail Lawfully Admitted Refugees",
+      "poll_question": "Should ICE be able to detain refugees who have not obtained a green card after one year?",
+      "poll_option1_label": "Allow Detention",
+      "poll_option1_desc": "The executive should enforce status deadlines and re-vet refugees.",
+      "poll_option2_label": "Bar Detention",
+      "poll_option2_desc": "Lawfully admitted refugees should not be jailed over government processing delays.",
+      "pexels_search_terms": "immigration court refugees federal courthouse",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No right-leaning coverage was found and the story rests on a single court ruling with only left-side sourcing, so it isn't covered heavily by both sides."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 367.4,
+    "input_tokens": 335033,
+    "output_tokens": 41659
+  }
+}
