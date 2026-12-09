@@ -312,7 +312,7 @@
     }
   ],
   "auto_pick_index": 0,
-  "auto_attempts": 0,
+  "auto_attempts": 1,
   "selector_meta": {
     "model": "claude-fable-5-2",
     "searches": 20,

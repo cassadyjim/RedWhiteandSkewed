@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:20:04 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Election Integrity or Voter Suppression? Supreme Court Weighs Arizona's Proof-of-Citizenship Rule and Pre-Election Roll Purges</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-09-scotus-arizona-proof-of-citizenship-voter-purges.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-09-scotus-arizona-proof-of-citizenship-voter-purges.html</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The Supreme Court heard arguments Tuesday over two Arizona laws. One requires documentary proof of citizenship to register to vote. The other requires monthly citizenship checks that can remove suspec | Right: Supreme Court Hears Arizona's Fight to Keep Noncitizens Off the Voter Rolls | Left: Supreme Court Weighs GOP Rules That Could Disenfranchise Eligible Voters</description>
+    <enclosure url="https://images.pexels.com/photos/36984937/pexels-photo-36984937.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-08-scotus-parents-standing-washington-gender-shelter-law.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Wed, 27 May 2026 12:00:00 +0000</pubDate>
     <description>Supreme Court ruling in Louisiana v. Callais strikes down race-based redistricting, potentially affecting up to 19 Congressional Black Caucus seats nationwide | Right: Supreme Court Restores Colorblind Redistricting, Ending Decades of Race-Based Gerrymandering | Left: Supreme Court Guts Voting Rights Act in Ruling That Could Eliminate 19 Black Congressional Seats</description>
     <enclosure url="https://images.pexels.com/photos/7103191/pexels-photo-7103191.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Erasing History or Removing Propaganda? DOJ Deletes Jan 6 Case Files From Website</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-26-doj-removes-january-6-press-releases.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-26-doj-removes-january-6-press-releases.html</guid>
-    <pubDate>Tue, 26 May 2026 12:00:00 +0000</pubDate>
-    <description>The Department of Justice removed hundreds of press releases related to January 6 prosecutions from its website, calling them 'partisan propaganda' from the Biden administration. | Right: Justice Department Strips Biden-Era Partisan Propaganda From Official Website | Left: Trump DOJ Scrubs Public Records of Jan 6 Criminal Cases, Critics Warn</description>
-    <enclosure url="https://images.pexels.com/photos/5668882/pexels-photo-5668882.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
