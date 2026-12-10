@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-10",
+  "email_sent_at": "2026-12-10T16:42:08.357768",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Inflation Fighter or Growth Killer? Warsh's Fed Hikes Rates Again Over Trump's Objections",
+      "slug": "fed-hikes-rates-again-over-trump-objections",
+      "category": "fed-rates",
+      "topic_id": "fed-december-rate-hike",
+      "topic_keywords": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "interest rates",
+        "Fed independence",
+        "Trump"
+      ],
+      "what_happened": "On Dec. 9 all 12 FOMC voters backed a quarter-point increase that puts the federal funds target at 4.00-4.25%, the second hike of 2026, with projections pointing to more in 2027. Trump answered on Dec. 10 that he was disappointed and that his own Fed chair is reluctant to confront the board.",
+      "policy_stakes": "Borrowing costs for mortgages, cards and business loans are at stake, along with how far a president can lean on the central bank.",
+      "right_coverage": "Trump-aligned framing, carried on outlets such as SRN News, says the Fed is strangling a strong economy and that rates should be far lower.",
+      "left_coverage": "NPR and the Washington Post stress that the Fed defied White House pressure and that household borrowing costs will climb.",
+      "exclusion_check": "This is a unanimous monetary-policy decision with direct cost-of-living effects, not a personality feud.",
+      "evidence_urls": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+        "https://srnnews.com/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank/",
+        "https://www.nhpr.org/2026-12-10/morning-news-brief"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 10,
+        "total": 37
+      },
+      "conservative_headline": "Trump Blasts Fed Board for Another Rate Hike That Threatens a Booming Economy",
+      "liberal_headline": "Fed Defies Trump's Pressure Campaign as Inflation Forces Another Rate Hike",
+      "poll_question": "Should the Fed keep raising rates despite the president's objections?",
+      "poll_option1_label": "Lower Rates",
+      "poll_option1_desc": "High rates choke growth; the Fed should ease and heed elected leaders.",
+      "poll_option2_label": "Independent Fed",
+      "poll_option2_desc": "Let the Fed fight inflation without White House interference.",
+      "pexels_search_terms": "Federal Reserve building interest rates",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A unanimous Fed rate decision with real cost-of-living effects, covered by both sides with sharply different framings."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Swift Removal or Due Process Denied? Supreme Court Weighs Third-Country Deportations",
+      "slug": "supreme-court-third-country-deportations-dvd",
+      "category": "immigration",
+      "topic_id": "third-country-deportations-scotus",
+      "topic_keywords": [
+        "third-country deportations",
+        "Supreme Court",
+        "DHS v. D.V.D.",
+        "due process",
+        "Convention Against Torture"
+      ],
+      "what_happened": "The justices heard DHS v. D.V.D. on Dec. 9, a challenge to sending deportees to countries other than their own on roughly 24 hours' notice. Questioning turned on whether a single district judge can block the policy for a whole class and how much warning migrants are owed.",
+      "policy_stakes": "The ruling will decide how fast the government can remove people to third countries and how much power lower courts have to stop it.",
+      "right_coverage": "The Washington Examiner reports the court looks ready to uphold the policy and stresses final removal orders and lower-court interference.",
+      "left_coverage": "Democracy Now and CBS News foreground torture and abuse fears and Justice Sotomayor's point that many deportees are not hardened criminals.",
+      "exclusion_check": "This is a pending Supreme Court case on a federal enforcement policy, not a personal attack or viral outrage.",
+      "evidence_urls": [
+        "https://www.washingtonexaminer.com/news/supreme-court/4827988/supreme-court-open-affirm-trump-third-country-deportations/",
+        "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+        "https://www.c-span.org/event/public-affairs-event/supreme-court-weighs-due-process-protections-in-third-country-deportation-case/449871",
+        "https://www.democracynow.org/2026/12/10/headlines"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 32
+      },
+      "conservative_headline": "Justices Signal Support for Trump's Power to Deport Illegal Immigrants to Third Countries",
+      "liberal_headline": "Supreme Court May Let Trump Ship Migrants to Unfamiliar Countries With Almost No Warning",
+      "poll_question": "Should deportees get more time to contest removal to a third country?",
+      "poll_option1_label": "Speed Removals",
+      "poll_option1_desc": "Final removal orders should be carried out quickly without endless court delays.",
+      "poll_option2_label": "Guarantee Hearings",
+      "poll_option2_desc": "Migrants need real notice and a chance to raise torture fears.",
+      "pexels_search_terms": "Supreme Court immigration deportation flight",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A pending Supreme Court case on deportation policy and judicial power, with clear right and left framings."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Election Integrity or Voter Suppression? Supreme Court Hears Arizona's Proof-of-Citizenship Case",
+      "slug": "supreme-court-arizona-proof-of-citizenship-voter-rolls",
+      "category": "elections-redistricting",
+      "topic_id": "proof-of-citizenship-voter-registration",
+      "topic_keywords": [
+        "proof of citizenship",
+        "voter rolls",
+        "NVRA",
+        "Arizona",
+        "RNC v. Mi Familia Vota"
+      ],
+      "what_happened": "RNC v. Mi Familia Vota was argued on Dec. 8, testing two 2022 Arizona laws that demand citizenship documents on state registration forms and allow removing suspected noncitizens within 90 days of an election. Reports from the courtroom describe a divided bench.",
+      "policy_stakes": "A win for the RNC could let states nationwide require citizenship papers to register and purge rolls close to Election Day.",
+      "right_coverage": "Fox News and The Federalist frame the case as states' ability to keep noncitizens from voting.",
+      "left_coverage": "Mother Jones and Democracy Docket warn of discriminatory documentation rules and last-minute purges that could remove eligible citizens.",
+      "exclusion_check": "This is a Supreme Court dispute over federal voter-registration law with a clear security-versus-access split.",
+      "evidence_urls": [
+        "https://www.foxnews.com/politics/supreme-court-showdown-upend-states-ability-prevent-noncitizen-voting-expert-warns",
+        "https://thefederalist.com/2026/12/09/in-high-stakes-hearing-scotus-tangos-with-arizonas-proof-of-citizenship-laws/",
+        "https://www.motherjones.com/politics/2026/12/supreme-court-republican-national-committee-mi-familia-vota-national-voter-registration-act-proof-of-citizenship-purges/",
+        "https://www.votebeat.org/arizona/2026/12/08/supreme-court-rnc-mi-familia-vota-voter-registration-citizenship-nvra/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 9,
+        "freshness": 7,
+        "reader_stakes": 7,
+        "total": 31
+      },
+      "conservative_headline": "Supreme Court Weighs Whether States Can Stop Noncitizens From Registering to Vote",
+      "liberal_headline": "Supreme Court Could Greenlight Voter Purges and Paperwork Barriers Nationwide",
+      "poll_question": "Should states require documents proving citizenship to register to vote?",
+      "poll_option1_label": "Require Proof",
+      "poll_option1_desc": "Only citizens vote, so states should verify citizenship up front.",
+      "poll_option2_label": "Protect Access",
+      "poll_option2_desc": "Document mandates block eligible citizens and invite wrongful purges.",
+      "pexels_search_terms": "voter registration ballot box Arizona",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court case on voter-registration law, with a real election-integrity versus access disagreement and heavy coverage on both sides."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Cooling Off or Still Too High? November Inflation Holds at 3.7% a Day After the Fed Hike",
+      "slug": "november-cpi-inflation-holds-at-3-7-percent",
+      "category": "economy-jobs",
+      "topic_id": "november-cpi-cost-of-living",
+      "topic_keywords": [
+        "CPI",
+        "inflation",
+        "cost of living",
+        "gas prices",
+        "affordability"
+      ],
+      "what_happened": "The Labor Department's Dec. 10 report put November consumer prices 3.7% above a year earlier, while the monthly index slipped 0.1% as energy costs fell. Core inflation rose to a 2.9% annual rate.",
+      "policy_stakes": "The reading shapes the affordability agenda that voters rank first for the incoming Congress.",
+      "right_coverage": "Administration-friendly framing points to falling gas prices and the monthly drop, though no right-outlet article was retrieved in this search.",
+      "left_coverage": "NPR's morning brief previewed the report as showing prices still climbing, and Democrats tie costs to Trump's policies.",
+      "exclusion_check": "This is an official economic data release driving a real policy debate, though editors should note it sits close to the rank 1 Fed story.",
+      "evidence_urls": [
+        "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+        "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate",
+        "https://www.nhpr.org/2026-12-10/morning-news-brief"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 5,
+        "freshness": 10,
+        "reader_stakes": 10,
+        "total": 30
+      },
+      "conservative_headline": "Prices Fall in November as Gas Costs Tumble",
+      "liberal_headline": "Inflation Stuck at 3.7% as Families Keep Paying More",
+      "poll_question": "Who or what deserves most blame for inflation staying near 4%?",
+      "poll_option1_label": "Easing Now",
+      "poll_option1_desc": "Monthly prices are falling; stay the course on energy and growth.",
+      "poll_option2_label": "Policy Failure",
+      "poll_option2_desc": "War and tariffs keep prices high; change course to cut costs.",
+      "pexels_search_terms": "grocery prices gas pump inflation",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "This is mainly a data release rather than a policy decision, no right-leaning coverage was found, and it overlaps with the Fed story."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Real Reform or Cosmetic Fix? House Passes Stock-Buying Ban Covering Congress, President and Justices",
+      "slug": "house-passes-stock-buying-ban-all-three-branches",
+      "category": "other",
+      "topic_id": "government-stock-trading-ban",
+      "topic_keywords": [
+        "stock trading ban",
+        "Stop Insider Trading Act",
+        "congressional ethics",
+        "divestment",
+        "Steil"
+      ],
+      "what_happened": "By a 296-126 margin on Dec. 9, the House approved the Stop Insider Trading Act, which stops lawmakers, the president, the vice president and Supreme Court justices from buying individual stocks but lets them keep what they own. A broader bill from Rep. Luna fell short of the two-thirds it needed, 242-177.",
+      "policy_stakes": "The fight is over whether officials must only stop buying stocks or fully divest, and whether the Senate acts before the new Congress.",
+      "right_coverage": "Breitbart highlights sponsor Steil's claim of landmark ethics reform that now reaches the president and the Supreme Court.",
+      "left_coverage": "MS NOW and the Washington Post air Democratic complaints that the bill has loopholes and should mandate divestment.",
+      "exclusion_check": "This is a passed bill with a real fork between a purchase ban and mandatory divestment, not a scandal story about one person.",
+      "evidence_urls": [
+        "https://www.breitbart.com/politics/2026/12/09/house-passes-stock-buying-ban-covering-the-president-and-supreme-court/",
+        "https://www.ms.now/news/house-stock-trading-ban-congress",
+        "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
+        "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 27
+      },
+      "conservative_headline": "House GOP Delivers Historic Stock Ban for Congress, White House and Supreme Court",
+      "liberal_headline": "Republicans Pass Loophole-Ridden Stock Bill That Lets Officials Keep Their Portfolios",
+      "poll_question": "Is banning new stock purchases enough, or should officials have to divest?",
+      "poll_option1_label": "Ban Purchases",
+      "poll_option1_desc": "Stopping new buys ends conflicts without forcing officials to sell.",
+      "poll_option2_label": "Force Divestment",
+      "poll_option2_desc": "Officials should sell individual stocks entirely while in office.",
+      "pexels_search_terms": "Capitol stock market trading screen",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A House-passed bill with a genuine dispute over a purchase ban versus mandatory divestment, covered from both sides."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Strategic Alliance or Arms-Race Risk? Senate Lets Trump's Saudi Nuclear Deal Stand by One Vote",
+      "slug": "senate-fails-to-block-saudi-nuclear-deal",
+      "category": "foreign-policy-war",
+      "topic_id": "us-saudi-123-nuclear-agreement",
+      "topic_keywords": [
+        "Saudi Arabia",
+        "123 agreement",
+        "nuclear cooperation",
+        "nonproliferation",
+        "Senate vote"
+      ],
+      "what_happened": "A Democratic bid to take up a resolution disapproving the U.S.-Saudi civilian nuclear pact failed 49-50 on Dec. 8, with Republicans Collins, Kennedy and Paul crossing over. That clears the 30-year agreement to take effect within days.",
+      "policy_stakes": "The deal sets nonproliferation terms for a Gulf ally without the stricter inspection protocol used in most recent nuclear pacts.",
+      "right_coverage": "Republican backers such as Sen. Risch argue the pact keeps Riyadh under U.S. oversight instead of China's, though no right-outlet article was retrieved.",
+      "left_coverage": "PBS and NBC lead with Democratic warnings about weak safeguards and a possible Middle East nuclear arms race.",
+      "exclusion_check": "This is a near party-line Senate vote on a binding international agreement, separate from the Iran war funding fight.",
+      "evidence_urls": [
+        "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+        "https://www.nbcnews.com/politics/congress/senate-rejects-effort-block-trump-saudi-arabia-nuclear-deal-rcna613616",
+        "https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/",
+        "https://thedefensepost.com/2026/12/09/us-senate-saudi-nuclear-deal/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "Senate Backs Trump's Saudi Nuclear Deal, Keeping Riyadh Out of China's Orbit",
+      "liberal_headline": "Senate GOP Waves Through Saudi Nuclear Pact Lacking Key Weapons Safeguards",
+      "poll_question": "Should the U.S. share civilian nuclear technology with Saudi Arabia on these terms?",
+      "poll_option1_label": "Approve Deal",
+      "poll_option1_desc": "Better Riyadh partners with America under U.S. rules than with China.",
+      "poll_option2_label": "Demand Safeguards",
+      "poll_option2_desc": "No deal without the strictest inspections and an enrichment ban.",
+      "pexels_search_terms": "nuclear power plant Saudi Arabia",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No right-leaning coverage was retrieved, so heavy coverage from both sides is not shown."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Reining In Overreach or Punishing a Blue State? Trump Administration Halts Funds to California's Coastal Agencies",
+      "slug": "noaa-suspends-funding-california-coastal-commission",
+      "category": "energy-environment",
+      "topic_id": "california-coastal-commission-funding",
+      "topic_keywords": [
+        "California Coastal Commission",
+        "NOAA",
+        "offshore drilling",
+        "Coastal Zone Management Act",
+        "SpaceX"
+      ],
+      "what_happened": "NOAA finalized a review on Dec. 8 declaring California's coastal program out of compliance with federal law, and the administration then suspended new federal money, about $3.2 million a year, for three state coastal agencies. Gov. Newsom has pledged to fight the move, and NOAA listed about 20 corrective steps due from January.",
+      "policy_stakes": "California's authority to review offshore drilling, rocket launches and other federal projects on its coast could be stripped.",
+      "right_coverage": "The administration's case is that the commission blocked development and showed political bias against SpaceX and oil firms, though no right-outlet article was retrieved.",
+      "left_coverage": "Streetsblog California and state Democrats call it an attempt to gut coastal protections for oil and SpaceX interests.",
+      "exclusion_check": "This is a formal federal finding and funding action in a federal-versus-state fight over energy and land use.",
+      "evidence_urls": [
+        "https://cal.streetsblog.org/2026/12/09/trump-administration-cuts-off-funding-to-california-coastal-agencies",
+        "https://www.benzinga.com/news/politics/26/12/64026269/we-will-not-back-down-gavin-newsom-slams-trumps-california-coastal-funding-freeze-adam-schiff-says-musks-spacex-big-oil-could-benefit",
+        "https://particle.news/story/noaa-finds-california-coastal-program-out-of-compliance-and-suspends-new-federal-funding",
+        "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "Feds Cut Off California Coastal Commission After Review Finds Bias Against Energy and SpaceX",
+      "liberal_headline": "Trump Holds California's Coast Hostage to Force Open Offshore Drilling",
+      "poll_question": "Should Washington be able to override a state's coastal development rules?",
+      "poll_option1_label": "Federal Priority",
+      "poll_option1_desc": "States cannot block national energy, defense and space projects.",
+      "poll_option2_label": "State Control",
+      "poll_option2_desc": "Californians should decide how their coastline is protected.",
+      "pexels_search_terms": "California coastline offshore oil platform",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No right-leaning coverage was retrieved, and the left-leaning coverage is niche, so heavy two-sided coverage is not established."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Compact Districts or Diluted Votes? Mississippi House Passes GOP Map Eliminating Three Black-Majority Seats",
+      "slug": "mississippi-house-passes-mid-decade-redistricting-map",
+      "category": "elections-redistricting",
+      "topic_id": "mississippi-legislative-redistricting",
+      "topic_keywords": [
+        "Mississippi",
+        "redistricting",
+        "Voting Rights Act",
+        "gerrymandering",
+        "special session"
+      ],
+      "what_happened": "Meeting in a special session called by Gov. Reeves, Mississippi's Republican-led House approved a new legislative map on Dec. 9 that reportedly removes three Black-majority districts. Senate Democrats used a procedural objection to delay the companion vote.",
+      "policy_stakes": "The session is an early test of how far states will redraw maps after the Supreme Court limited the use of race in districting.",
+      "right_coverage": "SuperTalk Mississippi relays sponsors' emphasis on record compactness and far fewer split counties and precincts.",
+      "left_coverage": "Mississippi Today labels the plan a GOP gerrymander and cites advocates who say it weakens Black voting power.",
+      "exclusion_check": "This is a state legislative vote with national stakes after a Supreme Court voting-rights ruling, not local human interest.",
+      "evidence_urls": [
+        "https://mississippitoday.org/2026/12/09/house-redistricting-mississippi-republicans/",
+        "https://www.supertalk.fm/mississippi-house-of-representatives-advances-legislative-redistricting-proposal/",
+        "https://bytewire.news/mississippi-house-passes-redistricting-map-eliminating-three-black-majority-districts/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 3,
+        "total": 23
+      },
+      "conservative_headline": "Mississippi House Adopts Race-Neutral Map With Record Compactness After Supreme Court Ruling",
+      "liberal_headline": "Mississippi Republicans Erase Black-Majority Districts in Mid-Decade Power Grab",
+      "poll_question": "Should states redraw maps mid-decade without considering race?",
+      "poll_option1_label": "Race-Neutral Maps",
+      "poll_option1_desc": "Districts should follow counties and compactness, not racial targets.",
+      "poll_option2_label": "Protect Representation",
+      "poll_option2_desc": "Dismantling Black-majority districts silences minority voters.",
+      "pexels_search_terms": "Mississippi state capitol district map",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Coverage is mostly local Mississippi outlets, with no heavy national coverage from both sides."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Transparency or Doxxing? Judge Halts Further Release of Unredacted USAID Files",
+      "slug": "judge-blocks-release-of-more-usaid-files",
+      "category": "agency-power",
+      "topic_id": "usaid-files-release-tro",
+      "topic_keywords": [
+        "USAID files",
+        "Judge Mehta",
+        "restraining order",
+        "federal employees",
+        "privacy"
+      ],
+      "what_happened": "Judge Amit Mehta issued a temporary restraining order on Dec. 6 that stops the administration from posting more unredacted internal USAID records until at least Dec. 20. Reporting through Dec. 9 shows the administration vowing to keep fighting and employee groups citing exposed personal data.",
+      "policy_stakes": "The case tests how far an administration can go in publishing a shuttered agency's internal records that name career staff.",
+      "right_coverage": "Fox News and the Daily Signal stress that an Obama-appointed judge acted before the administration was heard and blocked transparency.",
+      "left_coverage": "Mainstream outlets such as The Hill and Nextgov foreground unions' claims that hundreds of workers' personal details were exposed.",
+      "exclusion_check": "This is a court order on federal records and privacy rules, though the ruling is four days old and scores low on freshness.",
+      "evidence_urls": [
+        "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
+        "https://www.dailysignal.com/2026/12/07/federal-judge-blocks-further-release-of-usaid-files-without-notice-to-trump-admin/",
+        "https://www.nextgov.com/people/2026/12/judge-blocks-release-more-usaid-files/417662/",
+        "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/"
+      ],
+      "scores": {
+        "policy_impact": 4,
+        "bipartisan_heat": 7,
+        "freshness": 5,
+        "reader_stakes": 3,
+        "total": 19
+      },
+      "conservative_headline": "Obama Judge Blocks Release of USAID Files Without Hearing From Trump Administration",
+      "liberal_headline": "Court Stops Trump Team From Exposing Former Aid Workers' Personal Information",
+      "poll_question": "Should the government publish unredacted internal USAID records?",
+      "poll_option1_label": "Release Files",
+      "poll_option1_desc": "Taxpayers deserve to see how the agency spent their money.",
+      "poll_option2_label": "Protect Workers",
+      "poll_option2_desc": "Publishing staff names and data endangers people and breaks privacy rules.",
+      "pexels_search_terms": "government documents redacted files",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Coverage is a narrow court-order story with no clearly left-leaning outlets, so heavy two-sided coverage is not shown."
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Warrior Clarity or Costly Rebrand? Congress Drops 'Department of War' From Final Defense Bill",
+      "slug": "congress-drops-department-of-war-rename-from-ndaa",
+      "category": "agency-power",
+      "topic_id": "department-of-war-rename-ndaa",
+      "topic_keywords": [
+        "Department of War",
+        "NDAA",
+        "Pentagon",
+        "Hegseth",
+        "executive order"
+      ],
+      "what_happened": "Defense bill texts released late on Dec. 8 by both chambers leave out language making 'Department of War' the Pentagon's legal name, even though Republicans had voted it into earlier drafts. The House could vote on the bill as soon as Dec. 10.",
+      "policy_stakes": "Without a statute, the rebrand rests only on a 2025 executive order that a future president could reverse.",
+      "right_coverage": "The Pentagon and GOP supporters defend the name as a statement of clarity and purpose, though no right-outlet article was retrieved.",
+      "left_coverage": "MS NOW's MaddowBlog calls the rebrand misguided and says Congress rejected it.",
+      "exclusion_check": "This is a concrete statutory choice about codifying an executive order, but it is largely symbolic and editors may judge it too minor.",
+      "evidence_urls": [
+        "https://abcnews.com/Politics/congress-rejects-trumps-department-war-change/story?id=138799969",
+        "https://thehill.com/homenews/house/6267631-gop-defense-bill-war-department-renaming",
+        "https://stripes.com/theaters/us/2026-12-09/war-department-name-change-ndaa-23708260.html",
+        "https://www.ms.now/rachel-maddow-show/maddowblog/department-defense-war-name-change-congress-ndaa"
+      ],
+      "scores": {
+        "policy_impact": 3,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 2,
+        "total": 18
+      },
+      "conservative_headline": "Congress Balks at Making Trump's Department of War Name Permanent",
+      "liberal_headline": "Congress Rejects Trump and Hegseth's Department of War Rebranding",
+      "poll_question": "Should Congress make 'Department of War' the Pentagon's legal name?",
+      "poll_option1_label": "Make It Law",
+      "poll_option1_desc": "The name honestly states the military's mission and restores warrior ethos.",
+      "poll_option2_label": "Keep Defense",
+      "poll_option2_desc": "The rebrand wastes money and signals aggression over deterrence.",
+      "pexels_search_terms": "Pentagon building military headquarters",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The dispute is largely symbolic, and no right-leaning coverage was retrieved."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 245.9,
+    "input_tokens": 494670,
+    "output_tokens": 25018
+  }
+}
