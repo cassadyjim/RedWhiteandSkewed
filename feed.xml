@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:20:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:07:35 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Inflation Fighter or Growth Killer? Warsh's Fed Hikes Rates Again Over Trump's Objections</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-11-fed-hikes-rates-again-over-trump-objections.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-11-fed-hikes-rates-again-over-trump-objections.html</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The Federal Reserve under Chair Kevin Warsh voted 12-0 to raise its benchmark rate to a range of 4% to 4.25%, its second hike of the year, as President Trump accused the board of undermining the econo | Right: Trump Blasts Fed Board for Another Rate Hike That Threatens a Booming Economy | Left: Fed Defies Trump's Pressure Campaign as Inflation Forces Another Rate Hike</description>
+    <enclosure url="https://images.pexels.com/photos/6534073/pexels-photo-6534073.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Election Integrity or Voter Suppression? Supreme Court Weighs Arizona's Proof-of-Citizenship Rule and Pre-Election Roll Purges</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-09-scotus-arizona-proof-of-citizenship-voter-purges.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Thu, 28 May 2026 12:00:00 +0000</pubDate>
     <description>Senate Parliamentarian blocks $1 billion in taxpayer funding for White House security upgrades tied to Trump's ballroom project, sparking partisan clash over security versus spending. | Right: Democrats Block Critical White House Security Funding After Assassination Attempts | Left: Senate Parliamentarian Stops Trump's $1 Billion Taxpayer-Funded Ballroom Scheme</description>
     <enclosure url="https://images.pexels.com/photos/7017147/pexels-photo-7017147.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Voting Rights Protection or Unconstitutional Racial Gerrymandering? Supreme Court Ruling Threatens 19 Black Lawmakers</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-27-supreme-court-voting-rights-act-black-representation.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-27-supreme-court-voting-rights-act-black-representation.html</guid>
-    <pubDate>Wed, 27 May 2026 12:00:00 +0000</pubDate>
-    <description>Supreme Court ruling in Louisiana v. Callais strikes down race-based redistricting, potentially affecting up to 19 Congressional Black Caucus seats nationwide | Right: Supreme Court Restores Colorblind Redistricting, Ending Decades of Race-Based Gerrymandering | Left: Supreme Court Guts Voting Rights Act in Ruling That Could Eliminate 19 Black Congressional Seats</description>
-    <enclosure url="https://images.pexels.com/photos/7103191/pexels-photo-7103191.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
