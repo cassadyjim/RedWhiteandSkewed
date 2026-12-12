@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:07:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:47:17 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Border Security or Due Process? Supreme Court Weighs Trump's Third-Country Deportations</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-12-supreme-court-third-country-deportations-dvd.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-12-supreme-court-third-country-deportations-dvd.html</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The Supreme Court heard arguments over the Trump administration's policy of deporting migrants to third countries with as little as 24 hours' notice, and the justices split over how much process the m | Right: Justices Question Whether One Judge Can Derail Deportations of Criminal Migrants | Left: Supreme Court Presses Trump Team on Deporting Migrants to Countries Where They Could Face Torture</description>
+    <enclosure url="https://images.pexels.com/photos/36623409/pexels-photo-36623409.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Inflation Fighter or Growth Killer? Warsh's Fed Hikes Rates Again Over Trump's Objections</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-11-fed-hikes-rates-again-over-trump-objections.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
     <description>Louisiana legislature passes new congressional map eliminating one of two majority-Black districts following Supreme Court ruling that weakened the Voting Rights Act | Right: Louisiana GOP Passes Fair Congressional Map Following Supreme Court Ruling | Left: Louisiana Republicans Eliminate Majority-Black District to Grab House Seat</description>
     <enclosure url="https://images.pexels.com/photos/7103199/pexels-photo-7103199.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Security Necessity or Taxpayer-Funded Palace? Trump's $1 Billion White House Ballroom Battle</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-05-28-white-house-ballroom-secret-service-funding.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-05-28-white-house-ballroom-secret-service-funding.html</guid>
-    <pubDate>Thu, 28 May 2026 12:00:00 +0000</pubDate>
-    <description>Senate Parliamentarian blocks $1 billion in taxpayer funding for White House security upgrades tied to Trump's ballroom project, sparking partisan clash over security versus spending. | Right: Democrats Block Critical White House Security Funding After Assassination Attempts | Left: Senate Parliamentarian Stops Trump's $1 Billion Taxpayer-Funded Ballroom Scheme</description>
-    <enclosure url="https://images.pexels.com/photos/7017147/pexels-photo-7017147.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>

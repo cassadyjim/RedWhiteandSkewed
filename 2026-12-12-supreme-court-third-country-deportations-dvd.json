@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-12",
+  "title": "Border Security or Due Process? Supreme Court Weighs Trump's Third-Country Deportations",
+  "subtitle": "The Supreme Court heard arguments over the Trump administration's policy of deporting migrants to third countries with as little as 24 hours' notice, and the justices split over how much process the migrants are owed and whether lower courts can block the policy.",
+  "image": {
+    "url": "https://images.pexels.com/photos/36623409/pexels-photo-36623409.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Photo: Quang Vuong / Pexels",
+    "alt": "Border Security or Due Process? Supreme Court Weighs Trump's Third-Country Deportations",
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/united-states-supreme-court-building-in-black-and-white-36623409/",
+    "license": "Pexels License"
+  },
+  "poll": {
+    "question": "Should migrants get more time to contest deportation to a third country?",
+    "options": [
+      {
+        "label": "Enforce Removals",
+        "description": "Final removal orders should be carried out quickly without endless litigation."
+      },
+      {
+        "label": "Guarantee Hearings",
+        "description": "Deportees deserve real notice and a chance to raise persecution fears."
+      }
+    ]
+  },
+  "conservative": {
+    "headline": "Justices Question Whether One Judge Can Derail Deportations of Criminal Migrants",
+    "byline": "As seen on Fox News, Washington Examiner, The Washington Times",
+    "paragraphs": [
+      "<strong>For conservatives, Wednesday's Supreme Court argument came down to one question: can a single federal judge stop the executive branch from removing illegal aliens whose own countries won't take them back?</strong>",
+      "The <a href=\"https://www.washingtonexaminer.com/opinion/editorials/4829529/supreme-court-lower-courts-meddling-deportations/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Washington Examiner editorial board</a> argued that the justices can settle how much notice each illegal immigrant is owed under the Fifth Amendment \"without giving a <a href=\"https://www.washingtonexaminer.com/opinion/editorials/4829529/supreme-court-lower-courts-meddling-deportations/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">lone and rogue district judge</a> the power to halt all removals.\"",
+      "Justice Samuel Alito warned that if the challengers win, third-country deportation fights <a href=\"https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">could go on forever</a>, as Fox News highlighted in its coverage of the hearing.",
+      "Alito also pushed back on how the people affected are being described. He said the case involves \"<a href=\"https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">a large group of dangerous people</a>, of hardened criminals.\"",
+      "Solicitor General D. John Sauer told the Court the policy covers illegal aliens who cannot be sent back to their home countries, \"a group that includes <a href=\"https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">some of the worst criminal aliens</a> for whom third countries are the last realistic option for removal.\"",
+      "Pressed on the 24-hour notice window, Sauer did not back down. \"<a href=\"https://www.washingtontimes.com/news/2026/dec/9/donald-trumps-third-country-deportations-policy-gets-tough-reception/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Twenty-four hours is enough</a>,\" he said, arguing that the government must act quickly or lose its chance to carry out a removal.",
+      "Conservatives also note that the Court has already sided with the administration. As the Washington Examiner reported, the justices <a href=\"https://www.washingtonexaminer.com/news/supreme-court/4827988/supreme-court-open-affirm-trump-third-country-deportations/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">allowed the policy to remain in place</a> twice on the emergency docket in 2025, and did so again earlier this year.",
+      "<strong>For the right, the message is simple: immigration enforcement belongs to the elected executive. If the justices rule for the government, they will rein in a lower court that conservatives say has overstepped its authority.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "Washington Examiner \u2014 Supreme Court seems tired of lower courts meddling in deportations (editorial)",
+        "url": "https://www.washingtonexaminer.com/opinion/editorials/4829529/supreme-court-lower-courts-meddling-deportations/"
+      },
+      {
+        "text": "Fox News \u2014 Alito warns deportation battles could go on forever if challengers prevail",
+        "url": "https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail"
+      },
+      {
+        "text": "Reuters (via Hawaii Tribune-Herald) \u2014 Supreme Court seems inclined to allow Trump third-country deportations but may set limits",
+        "url": "https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/"
+      },
+      {
+        "text": "The Washington Times \u2014 Trump's third-country deportations policy gets tough reception",
+        "url": "https://www.washingtontimes.com/news/2026/dec/9/donald-trumps-third-country-deportations-policy-gets-tough-reception/"
+      },
+      {
+        "text": "Washington Examiner \u2014 Supreme Court open to affirming Trump third-country deportations",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4827988/supreme-court-open-affirm-trump-third-country-deportations/"
+      }
+    ]
+  },
+  "liberal": {
+    "headline": "Supreme Court Presses Trump Team on Deporting Migrants to Countries Where They Could Face Torture",
+    "byline": "As seen on Mother Jones, The New Republic, CBS News",
+    "paragraphs": [
+      "<strong>For progressives, the Supreme Court argument showed how hard the Trump administration's third-country deportation policy is to defend. It sends people to countries they have no ties to, on as little as a day's notice, with almost no chance to object.</strong>",
+      "Mother Jones reporter Pema Levy summed up the hearing bluntly: after preliminarily allowing the deportations, \"<a href=\"https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">the justices struggle to justify them</a>.\"",
+      "Levy explained how the timing works in practice: \"In other words, the government <a href=\"https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">tacks the third country on at the last minute</a> so immigrants can't contest their destination.\"",
+      "Justice Sonia Sotomayor disputed the administration's \"worst of the worst\" framing. \"The <a href=\"https://www.cbsnews.com/news/supreme-court-third-country-deportations/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">vast majority have not been hardened criminals</a>. They've been people, including people who have been here for years,\" she said. Mother Jones noted that many of those swept up don't fit the <a href=\"https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">Fox News-style stereotype</a> of a \"hardened criminal\" immigrant.",
+      "Sotomayor described the challengers' request as modest. They \"are <a href=\"https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">only asking for the right to notice</a> \u2014 to know what country you are removing them to \u2014 and an opportunity to raise a fear based on either persecution or torture,\" she told Sauer.",
+      "Justice Elena Kagan questioned whether the system works even on its own terms, The New Republic reported. She cited \"mounting factual material suggesting that as many as <a href=\"https://newrepublic.com/article/218834/third-country-removals-supreme-court\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">a third or 40 percent of people</a> have wound up in the places where they are not supposed to wind up.\"",
+      "Kagan also confronted Sauer with his own office's brief, which argued that no source of law requires action on \"chain\" removals, so that \"<a href=\"https://newrepublic.com/article/218834/third-country-removals-supreme-court\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">you're off the hook, essentially</a>.\"",
+      "<strong>For the left, the case is a test of whether the Constitution's due process guarantee still protects people facing deportation to a country where they could be tortured, or whether a 24-hour window is all the government owes them.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "Mother Jones \u2014 After allowing third-country removals, the justices struggle to justify them",
+        "url": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
+      },
+      {
+        "text": "CBS News \u2014 Supreme Court hears arguments on third-country deportations",
+        "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+      },
+      {
+        "text": "Reuters (via Hawaii Tribune-Herald) \u2014 Supreme Court seems inclined to allow Trump third-country deportations but may set limits",
+        "url": "https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/"
+      },
+      {
+        "text": "The New Republic \u2014 Supreme Court weighs third-country removals",
+        "url": "https://newrepublic.com/article/218834/third-country-removals-supreme-court"
+      }
+    ]
+  },
+  "factcheck": {
+    "headline": "Separating Fact from Spin",
+    "paragraphs": [
+      "<strong>Both sides are presenting selective versions of events. Here is what we actually know.</strong>",
+      "<p class=\"text-xl font-bold text-purple-900\">THE UNDISPUTED FACTS:</p>",
+      "\u2713 <strong>Scale of the policy:</strong> According to NBC News, the policy has sent <a href=\"https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">almost 30,000 immigrants</a> to \"third countries\" they have little or no connection to.",
+      "\u2713 <strong>The narrow legal question:</strong> The issue is <a href=\"https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">not whether third-country deportations can occur</a>. It is how much chance affected immigrants must get to raise fears of torture, persecution or death before removal.",
+      "\u2713 <strong>Still in effect:</strong> The Court is expected to rule by the <a href=\"https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">decision by the end of June</a> deadline, and the program remains in effect until then. The justices have <a href=\"https://www.washingtonexaminer.com/news/supreme-court/4827988/supreme-court-open-affirm-trump-third-country-deportations/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">allowed the policy to remain in place</a> on several earlier occasions.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">CONSERVATIVE SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> The policy mainly targets \"hardened criminals.\" Alito and Sauer said so, but Sotomayor disputed it directly in court. No breakdown of deportees' criminal records was presented in the coverage reviewed here, so neither side's description has been independently verified.",
+      "\u26a0\ufe0f <strong>Claim:</strong> The justices are firmly behind the administration. Fox News itself reported that <a href=\"https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">At least seven justices questioned</a> the 24-hour notice rule. Trump appointee Neil Gorsuch called it <a href=\"https://www.washingtontimes.com/news/2026/dec/9/donald-trumps-third-country-deportations-policy-gets-tough-reception/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">bare-bones notice</a>.",
+      "\u2713 <strong>Fair Point:</strong> Conservatives are right that the Court's power to act is a live question. ABC News reported that the justices <a href=\"https://abcnews.com/Politics/justices-divided-trump-policy-rapid-deportations-3rd-countries/story?id=138793697\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">divided sharply over how much authority</a> courts have to address the issue at all.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">LIBERAL SPIN VS. REALITY:</p>",
+      "\u26a0\ufe0f <strong>Claim:</strong> The justices can't justify the policy. Skeptical questions are not a ruling. The Court has repeatedly let the policy continue, and it remains in effect while the case is pending.",
+      "\u26a0\ufe0f <strong>Claim:</strong> Up to 40% of deportees end up in the wrong place. Kagan cited \"mounting factual material\" suggesting this. It was a question from the bench, not a finding by the Court, and the figure has not been independently confirmed.",
+      "\u2713 <strong>Fair Point:</strong> Concern about the 24-hour window crossed ideological lines. It was not limited to the liberal justices.",
+      "<p class=\"text-xl font-bold text-purple-900 mt-6\">THE BIGGER PICTURE:</p>",
+      "Both sides blur two separate questions. The first is whether a single district court can block a policy nationwide for a whole class of migrants. The second is how much notice the Constitution requires before someone is sent to a third country. The Court could side with the administration on the first and still require more process on the second.",
+      "<strong>The Bottom Line: The Court did not seem ready to end third-country deportations, but a majority appeared uneasy with how they are carried out. The likeliest outcome is a split decision that limits lower courts while requiring more notice, which means neither side is likely to get everything it wants.</strong>"
+    ],
+    "sources": [
+      {
+        "text": "NBC News \u2014 Supreme Court scrutinizes Trump's policy of deporting people to third countries",
+        "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+      },
+      {
+        "text": "ABC News \u2014 Justices divided over Trump policy of rapid deportations to third countries",
+        "url": "https://abcnews.com/Politics/justices-divided-trump-policy-rapid-deportations-3rd-countries/story?id=138793697"
+      },
+      {
+        "text": "Fox News \u2014 Supreme Court appears divided over deportations of noncitizens to third countries",
+        "url": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries"
+      },
+      {
+        "text": "The Washington Times \u2014 Trump's third-country deportations policy gets tough reception",
+        "url": "https://www.washingtontimes.com/news/2026/dec/9/donald-trumps-third-country-deportations-policy-gets-tough-reception/"
+      },
+      {
+        "text": "Washington Examiner \u2014 Supreme Court open to affirming Trump third-country deportations",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4827988/supreme-court-open-affirm-trump-third-country-deportations/"
+      }
+    ]
+  }
+}
