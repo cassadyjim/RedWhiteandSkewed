@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-12",
+  "email_sent_at": "2026-12-12T16:47:07.015060",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Reining In a President or Undercutting the Troops? House Votes Again to End the Iran War",
+      "slug": "house-iran-war-powers-vote-213-208",
+      "category": "foreign-policy-war",
+      "topic_id": "iran-war-powers",
+      "topic_keywords": [
+        "Iran war",
+        "War Powers Resolution",
+        "House vote",
+        "Article II",
+        "Massie"
+      ],
+      "what_happened": "On Dec. 10 the House passed, 213-208, a resolution directing U.S. forces out of hostilities with Iran unless Congress authorizes them, with four Republicans joining Democrats. It is the fourth such House passage since the war began in February, and it sets no deadline and cuts no funding.",
+      "policy_stakes": "Whether Congress or the president decides if the nine-month Iran war continues, with funding fights ahead once Democrats take both chambers on Jan. 3.",
+      "right_coverage": "The White House line, backed by most House Republicans and covered by the New York Post, is that the measure undercuts Article II commander-in-chief powers and puts troops at risk.",
+      "left_coverage": "The Guardian and CBS News present it as a fourth rebuke of an unauthorized war that Democrats have vowed to end.",
+      "exclusion_check": "This is a recorded floor vote on constitutional war powers, not a personal attack or gaffe.",
+      "evidence_urls": [
+        "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
+        "https://qz.com/house-passes-iran-war-powers-resolution-trump-121126",
+        "https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150",
+        "https://wcnc.com/article/news/nation-world/house-iran-war-resolution-vote-republican-democrat/507-b55a033a-e12c-45da-bf83-3e7ceda1b458"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 10,
+        "freshness": 9,
+        "reader_stakes": 9,
+        "total": 36
+      },
+      "conservative_headline": "House Democrats and Four Republicans Pass Symbolic Measure to Tie Trump's Hands on Iran",
+      "liberal_headline": "House Rebukes Trump for Fourth Time Over Unauthorized Iran War",
+      "poll_question": "Should Congress force an end to the Iran war unless it votes to authorize it?",
+      "poll_option1_label": "Commander Decides",
+      "poll_option1_desc": "The president must be free to finish the fight without congressional interference.",
+      "poll_option2_label": "Congress Decides",
+      "poll_option2_desc": "Only Congress can authorize war, so unauthorized hostilities must end.",
+      "pexels_search_terms": "US Capitol military war vote",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A recorded House war-powers vote on the Iran war with clear right/left framing differences and real disagreement."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Work Incentive or Coverage Trap? States Split on Enforcing Medicaid Work Rules Jan. 1",
+      "slug": "medicaid-work-requirements-states-split",
+      "category": "healthcare",
+      "topic_id": "medicaid-work-requirements",
+      "topic_keywords": [
+        "Medicaid",
+        "work requirements",
+        "One Big Beautiful Bill",
+        "CMS hold harmless",
+        "state enforcement"
+      ],
+      "what_happened": "By the Dec. 11 deadline to notify CMS, 31 states including D.C. chose to delay enforcing the new federal Medicaid work requirements through June 30, 2027, according to KFF. Twelve states, which AP describes as Republican-led, have begun or will begin enforcement on Jan. 1.",
+      "policy_stakes": "Coverage for up to 18.5 million adults and about $326 billion in projected ten-year federal savings, per CBO figures cited by CNBC.",
+      "right_coverage": "The administration calls the rules an incentive to work, and GOP-led states say delay adds cost and confusion (AP, CNBC); I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "NBC News and Stateline stress fears that eligible people will lose coverage to paperwork, and more than 100 Democrats are demanding repeal.",
+      "exclusion_check": "This is the rollout of a federal law with a dated state decision point, not a personality story.",
+      "evidence_urls": [
+        "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/",
+        "https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513",
+        "https://www.wsls.com/news/2026/12/12/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay/",
+        "https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 9,
+        "total": 35
+      },
+      "conservative_headline": "Red States Move Ahead With Medicaid Work Rules as Blue States Stall",
+      "liberal_headline": "Millions Risk Losing Health Coverage as 12 GOP States Rush Medicaid Work Rules",
+      "poll_question": "Should states enforce Medicaid work requirements on Jan. 1 or delay?",
+      "poll_option1_label": "Enforce Now",
+      "poll_option1_desc": "Able-bodied adults should work, train or volunteer to keep taxpayer-funded coverage.",
+      "poll_option2_label": "Delay or Repeal",
+      "poll_option2_desc": "Paperwork hurdles will strip coverage from eligible people who already work.",
+      "pexels_search_terms": "hospital patient insurance paperwork",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Medicaid work-requirement rollout is a major national policy with contrasting framings, though right-leaning coverage was not confirmed."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Responsible Governing or a Blank Check? Senate Averts Shutdown With No Limits on Iran War Money",
+      "slug": "senate-stopgap-averts-shutdown-march-19",
+      "category": "taxes-budget",
+      "topic_id": "stopgap-funding-march-19",
+      "topic_keywords": [
+        "government shutdown",
+        "continuing resolution",
+        "Senate vote",
+        "March 19 deadline",
+        "appropriations"
+      ],
+      "what_happened": "The Senate voted 82-14 late on Dec. 11 to pass the House-approved stopgap funding the government through March 19, hours before the midnight deadline. The bill, which the House passed 344-77 on Dec. 9, went to President Trump without restrictions on the Iran war.",
+      "policy_stakes": "Three more months of flat funding, with the defense bill, farm bill and surveillance renewal unfinished and the next deadline falling under a Democratic Congress.",
+      "right_coverage": "Trump and Republican leaders cast it as keeping government open before Christmas without side issues (per political.org); I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "The New York Times stresses that the bill puts no limits on the Iran war, dashing Democrats' hopes of using the deadline to cut off funding.",
+      "exclusion_check": "This is an enacted spending vote with a real fork over using the power of the purse, not a gaffe or feud.",
+      "evidence_urls": [
+        "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+        "https://political.org/2026/12/11/senate-passes-stopgap-bill-82-14-hours-before-deadline-averting-christmas-shutdown-after-daylight-saving-time-standoff/",
+        "https://www.c-span.org/congress/?chamber=senate&date=2026-12-11",
+        "https://www.15minutenews.com/headlines/2026/12/12"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 10,
+        "reader_stakes": 9,
+        "total": 34
+      },
+      "conservative_headline": "Senate Keeps Government Open, Rejects Democrats' Bid to Defund the Iran Campaign",
+      "liberal_headline": "Congress Punts Again, Handing Trump Three More Months of Unchecked War Funding",
+      "poll_question": "Should must-pass funding bills be used to restrict war spending?",
+      "poll_option1_label": "Keep It Clean",
+      "poll_option1_desc": "Fund the government without policy riders or shutdown threats.",
+      "poll_option2_label": "Use the Purse",
+      "poll_option2_desc": "Spending bills are Congress's best lever to check an unauthorized war.",
+      "pexels_search_terms": "US Senate Capitol night budget",
+      "review": {
+        "verdict": "PASS",
+        "reason": "An enacted government funding vote with a real dispute over limits on war spending and clear left/right framing."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Temporary Means Temporary or Courts Shut Out? Supreme Court Freezes Ruling Restoring Venezuelan TPS",
+      "slug": "supreme-court-stay-venezuelan-tps",
+      "category": "immigration",
+      "topic_id": "venezuela-tps-termination",
+      "topic_keywords": [
+        "Temporary Protected Status",
+        "Venezuelans",
+        "Supreme Court stay",
+        "Ninth Circuit",
+        "DHS"
+      ],
+      "what_happened": "On Dec. 11 Justice Kagan issued an administrative stay of a Ninth Circuit ruling that would have restored Temporary Protected Status for hundreds of thousands of Venezuelans. The migrants' response is due Dec. 18, and this is the administration's fourth emergency trip to the Court on the case.",
+      "policy_stakes": "Deportation protection and work permits for roughly 600,000 Venezuelans, and whether courts can review how TPS designations are ended.",
+      "right_coverage": "The Justice Department's 'enough is enough' filing, reported by The Hill, accuses appeals judges of defying the Supreme Court; I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "CNN and CBS News present it as the Court again letting Trump strip protections while the legal fight continues, and advocates cite detention and family separation.",
+      "exclusion_check": "This is a separate program and legal question from the third-country deportation case, and it concerns a court order rather than a person.",
+      "evidence_urls": [
+        "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597",
+        "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
+        "https://www.courthousenews.com/supreme-court-keeps-protected-status-for-venezuelan-migrants-on-ice/",
+        "https://thehill.com/regulation/court-battles/6273317-temporary-protected-status-venezuela-supreme-court/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 31
+      },
+      "conservative_headline": "Supreme Court Halts Ninth Circuit's Latest Attempt to Revive Biden-Era Venezuelan Protections",
+      "liberal_headline": "Supreme Court Leaves 600,000 Venezuelans Exposed to Deportation, Without Explanation",
+      "poll_question": "Should courts be able to block the ending of Temporary Protected Status?",
+      "poll_option1_label": "Executive's Call",
+      "poll_option1_desc": "TPS is temporary and the administration decides when it ends.",
+      "poll_option2_label": "Courts Review",
+      "poll_option2_desc": "Judges must check unlawful terminations that upend settled families.",
+      "pexels_search_terms": "Supreme Court building immigration families",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court action on Venezuelan TPS is a significant immigration policy and legal dispute that reasonable people disagree on."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Fair Politics or Diluting Black Votes? Mississippi GOP Redraws Legislative Maps Mid-Decade",
+      "slug": "mississippi-legislative-redistricting-callais",
+      "category": "elections-redistricting",
+      "topic_id": "mississippi-mid-decade-redistricting",
+      "topic_keywords": [
+        "redistricting",
+        "Mississippi Legislature",
+        "Voting Rights Act",
+        "Louisiana v. Callais",
+        "gerrymandering"
+      ],
+      "what_happened": "On Dec. 11 Mississippi lawmakers gave final approval to new state House and Senate maps in a special session called by Gov. Tate Reeves. AP reports they could net Republicans six Senate and five House seats in 2027, and The Hill says three majority-Black districts are expected to disappear.",
+      "policy_stakes": "How far states can redraw maps for partisan gain after the Supreme Court raised the bar for Voting Rights Act claims.",
+      "right_coverage": "The Washington Examiner describes Republicans as emboldened by the Callais ruling, and the House speaker says the maps comply with the law.",
+      "left_coverage": "Mississippi Today calls the maps GOP-gerrymandered, and AP relays Black Democrats' warnings about lost voting power.",
+      "exclusion_check": "This is an enacted map with a national voting-rights dimension, not a local human-interest or personality item.",
+      "evidence_urls": [
+        "https://mississippitoday.org/2026/12/11/mississippi-redistricting-legislature-republicans/",
+        "https://www.washingtonexaminer.com/news/campaigns/state/4831403/mississippi-republicans-pass-new-district-map/",
+        "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/",
+        "https://www.usnews.com/news/us/articles/2026-12-11/mississippi-approves-new-house-and-senate-maps-to-boost-republican-seats"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 5,
+        "total": 29
+      },
+      "conservative_headline": "Mississippi Republicans Pass Lawful New Maps After Supreme Court Reins In Race-Based Districts",
+      "liberal_headline": "Mississippi GOP Erases Majority-Black Districts in Post-Callais Power Grab",
+      "poll_question": "Should legislatures redraw maps mid-decade for partisan advantage?",
+      "poll_option1_label": "Legal Politics",
+      "poll_option1_desc": "Partisan mapmaking is lawful, and race should not dictate district lines.",
+      "poll_option2_label": "Protect Voters",
+      "poll_option2_desc": "Mid-decade redraws dilute Black voting power and entrench incumbents.",
+      "pexels_search_terms": "voting map ballot Mississippi capitol",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A mid-decade redistricting with national voting-rights implications is covered by both sides with different framings."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Military Discipline or Free Speech? Appeals Court Blocks Pentagon From Punishing a Retired Officer-Senator",
+      "slug": "dc-circuit-pentagon-retiree-speech-ruling",
+      "category": "courts",
+      "topic_id": "military-retiree-speech-kelly-v-hegseth",
+      "topic_keywords": [
+        "First Amendment",
+        "military retirees",
+        "DC Circuit",
+        "Pentagon discipline",
+        "illegal orders video"
+      ],
+      "what_happened": "On Dec. 11 a divided D.C. Circuit panel ruled 2-1 that the Pentagon cannot punish Sen. Mark Kelly, a retired Navy captain, over a video telling troops they can refuse illegal orders. Defense Secretary Hegseth said he will appeal to the Supreme Court.",
+      "policy_stakes": "Whether roughly two million military retirees can be disciplined, including cuts to rank and retirement pay, for political speech.",
+      "right_coverage": "Fox News coverage has carried Hegseth's sedition charge and the Pentagon's argument that retirees remain subject to good order and discipline.",
+      "left_coverage": "The Washington Post and NBC News present the ruling as a First Amendment defeat for government retaliation against a critic.",
+      "exclusion_check": "The story is an appellate ruling on Pentagon authority over retirees' speech, not anyone's character, though it grew out of a political clash.",
+      "evidence_urls": [
+        "https://www.washingtonpost.com/politics/2026/12/11/pentagon-senator-hegseth/f2dca63c-f578-11f1-86fa-1c77a3d526b5_story.html",
+        "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
+        "https://www.stripes.com/theaters/us/2026-12-11/court-ruling-pentagon-mark-kelly-video-23731373.html",
+        "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 9,
+        "freshness": 10,
+        "reader_stakes": 4,
+        "total": 28
+      },
+      "conservative_headline": "Split Appeals Panel Shields Democrat Who Urged Troops to Defy Orders; Hegseth Vows Supreme Court Fight",
+      "liberal_headline": "Appeals Court: Pentagon's Retaliation Against Kelly Violates the First Amendment",
+      "poll_question": "Can the Pentagon discipline military retirees for political speech aimed at troops?",
+      "poll_option1_label": "Order First",
+      "poll_option1_desc": "Retirees stay subject to military discipline when speech undermines the chain of command.",
+      "poll_option2_label": "Speech First",
+      "poll_option2_desc": "Retired veterans keep full First Amendment rights to criticize the government.",
+      "pexels_search_terms": "courthouse gavel military uniform",
+      "review": {
+        "verdict": "PASS",
+        "reason": "An appellate ruling on Pentagon authority over retirees' speech, with both Fox and mainstream outlets covering it with different framings."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Vital Spy Tool or Warrantless Snooping? House Revolt Stalls FISA Renewal and the Defense Bill",
+      "slug": "house-rule-fails-fisa-702-ndaa",
+      "category": "other",
+      "topic_id": "fisa-702-renewal",
+      "topic_keywords": [
+        "FISA Section 702",
+        "surveillance",
+        "NDAA",
+        "House rule vote",
+        "privacy"
+      ],
+      "what_happened": "On Dec. 10 the House rejected, 197-224, the rule to debate the $1.15 trillion defense policy bill and a Section 702 surveillance renewal, with 14 Republicans joining 210 Democrats. Reuters reports the surveillance renewal is now unlikely before this Congress adjourns.",
+      "policy_stakes": "Whether a foreign-intelligence surveillance power is renewed without new privacy protections, and whether the annual defense bill passes for a 66th straight year.",
+      "right_coverage": "The administration and GOP leaders urge renewal as a security necessity, while some Republicans object on constitutional grounds (Reuters, legis1); I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "Democrats objected to the lack of privacy amendments and of limits on Trump's Iran war authority, according to Politico and Inside Defense as summarized by legis1.",
+      "exclusion_check": "This is a failed floor vote on surveillance law and defense policy, though the split runs partly within each party.",
+      "evidence_urls": [
+        "https://www.usnews.com/news/politics/articles/2026-12-10/defense-policy-surveillance-bills-stall-in-us-house",
+        "https://qz.com/house-blocks-rule-defense-policy-bill-fisa-renewal-121026",
+        "https://legis1.com/news/house-rule-vote-fails-and-stalls-defense-and"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 6,
+        "total": 27
+      },
+      "conservative_headline": "Democrats and GOP Holdouts Block Defense Bill, Putting Key Terror-Tracking Tool at Risk",
+      "liberal_headline": "House Refuses to Rubber-Stamp Warrantless Surveillance Tucked Into Pentagon Bill",
+      "poll_question": "Should Section 702 surveillance be renewed without new privacy protections?",
+      "poll_option1_label": "Renew It",
+      "poll_option1_desc": "Intelligence agencies need the tool intact to track foreign threats.",
+      "poll_option2_label": "Add Safeguards",
+      "poll_option2_desc": "Americans' communications need stronger privacy protections before any renewal.",
+      "pexels_search_terms": "surveillance data server privacy",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The split runs mostly within parties and right-leaning coverage is unconfirmed, so it is not a clean left/right framing divide."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Closing a Back Door or Taxing a Neighbor? U.S. Clears the Way for New Tariffs on Mexico",
+      "slug": "ustr-section-301-mexico-excess-capacity",
+      "category": "trade-tariffs",
+      "topic_id": "mexico-section-301-tariffs",
+      "topic_keywords": [
+        "tariffs",
+        "Mexico",
+        "Section 301",
+        "USTR Greer",
+        "excess capacity"
+      ],
+      "what_happened": "On Dec. 11 U.S. Trade Representative Jamieson Greer found Mexico's manufacturing policies unreasonable and actionable under Section 301, the legal step before tariffs. No duties were announced, and Mexico had earlier been spared the levies of up to 40% applied to other exporters.",
+      "policy_stakes": "Possible new duties on the largest U.S. trading partner and the fate of an interim deal that Mexico conditions on immunity from further tariffs.",
+      "right_coverage": "USTR argues Mexico channels non-market inputs into the U.S. while enjoying generous market access; I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "Bloomberg reportedly flags rising tension before the G20, and AFP ties tariffs to higher inflation; I did not confirm left-leaning outlet coverage.",
+      "exclusion_check": "This is a formal trade determination with tariff consequences, not a remark or feud, though I could not verify coverage on both sides.",
+      "evidence_urls": [
+        "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-calls-mexico-s-manufacturing-practices-unreasonable",
+        "https://thebostonreport.com/2026/12/12/ustr-mexico-section-301-excess-capacity-determination"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 4,
+        "freshness": 10,
+        "reader_stakes": 5,
+        "total": 26
+      },
+      "conservative_headline": "Trump Trade Chief Targets Mexico's Factory Policies as Back Door for China",
+      "liberal_headline": "New Tariff Threat Against Mexico Risks Higher Prices and a Wider Trade War",
+      "poll_question": "Should the U.S. impose new tariffs on Mexican manufactured goods?",
+      "poll_option1_label": "Tariff Leverage",
+      "poll_option1_desc": "Tariffs protect American factories from subsidized, China-linked production.",
+      "poll_option2_label": "Keep Trade Open",
+      "poll_option2_desc": "New duties on our top partner raise prices and disrupt supply chains.",
+      "pexels_search_terms": "border trucks factory shipping containers",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Coverage on both sides is unconfirmed and no tariffs were announced, so heavy bilateral coverage is not established."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Citizens First or Families Evicted? Judge Blocks HUD Rule Ending Aid for Mixed-Status Households",
+      "slug": "judge-blocks-hud-mixed-status-housing-rule",
+      "category": "housing",
+      "topic_id": "hud-mixed-status-housing-rule",
+      "topic_keywords": [
+        "HUD",
+        "housing subsidies",
+        "mixed-status families",
+        "federal judge",
+        "immigration status"
+      ],
+      "what_happened": "On Dec. 11 U.S. District Judge Brian Murphy in Boston blocked a HUD rule, due to take effect Dec. 14, that would end housing subsidies for families with mixed immigration status. HUD estimated nearly 80,000 people in such households would be affected.",
+      "policy_stakes": "Whether federal housing aid can go to households that include members without eligible immigration status, as practiced for more than three decades.",
+      "right_coverage": "The administration argues the rule reserves HUD-funded housing for citizens and eligible non-citizens (Reuters); I did not confirm right-leaning outlet coverage.",
+      "left_coverage": "Tenant and immigrant-rights groups, quoted by Reuters, warn of evictions and homelessness for families with citizen children; I did not confirm left-leaning outlet coverage.",
+      "exclusion_check": "This is a housing-benefits rule and court order, separate from the deportation case before the same judge, though both URLs carry one Reuters report.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/us/articles/us-judge-blocks-trump-rule-004909259.html",
+        "https://wtvbam.com/2026/12/11/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 5,
+        "freshness": 10,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "Boston Judge Blocks Trump Rule Reserving Taxpayer Housing for Citizens and Legal Residents",
+      "liberal_headline": "Judge Stops Trump Rule That Would Have Evicted Thousands of Children From Their Homes",
+      "poll_question": "Should mixed-immigration-status families remain eligible for federal housing aid?",
+      "poll_option1_label": "Citizens First",
+      "poll_option1_desc": "Scarce housing aid should go only to citizens and eligible residents.",
+      "poll_option2_label": "Keep Families Housed",
+      "poll_option2_desc": "Ending prorated aid would evict citizen children along with their parents.",
+      "pexels_search_terms": "apartment building family housing",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Coverage appears single-sourced to Reuters, with neither right nor left outlet coverage confirmed."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 225.2,
+    "input_tokens": 505622,
+    "output_tokens": 23452
+  }
+}
