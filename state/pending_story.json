@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-13",
+  "email_sent_at": "2026-12-13T15:51:50.262677",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Peace Through Engagement or Rewarding the Aggressor? Trump Seats Putin at Miami G20 and Leaves Zelensky Out",
+      "slug": "g20-miami-putin-video-zelensky-excluded",
+      "category": "foreign-policy-war",
+      "topic_id": "ukraine-g20-putin-zelensky",
+      "topic_keywords": [
+        "G20 Miami",
+        "Putin",
+        "Zelensky",
+        "Ukraine ceasefire",
+        "Russia diplomacy"
+      ],
+      "what_happened": "Miami's Dec. 14-15 G20 will feature Putin by video link and no seat for Zelensky, per Trump's Dec. 12 announcement. Two short holiday truces, Dec. 31-Jan. 2 and Jan. 6-8, are what Trump says his Friday call with Putin produced.",
+      "policy_stakes": "Whether U.S. strategy for ending the Ukraine war runs through re-engaging Moscow or through keeping Russia isolated and Kyiv at the table.",
+      "right_coverage": "Fox News foregrounds Trump's ceasefire push, giving NATO Ambassador Whitaker airtime on the holiday truces.",
+      "left_coverage": "The Guardian and Al Jazeera center Zelensky's objection to Kyiv being shut out while Russia is welcomed.",
+      "exclusion_check": "The story is a diplomatic strategy decision and ceasefire terms, not a remark, gaffe or personal feud.",
+      "evidence_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+        "https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/",
+        "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+        "https://fox59.com/news/ap-top-headlines/ap-zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 9,
+        "freshness": 10,
+        "reader_stakes": 7,
+        "total": 34
+      },
+      "conservative_headline": "Trump Delivers Holiday Ceasefires and Brings Putin to the Table Ahead of Miami G20",
+      "liberal_headline": "Trump Rolls Out the Welcome Mat for Putin While Shutting Ukraine Out of G20",
+      "poll_question": "Should the U.S. bring Russia back into summits to end the Ukraine war?",
+      "poll_option1_label": "Engage Russia",
+      "poll_option1_desc": "Talking directly to Putin is the fastest route to a ceasefire.",
+      "poll_option2_label": "Back Ukraine",
+      "poll_option2_desc": "No deals about Ukraine without Ukraine; isolating the aggressor keeps leverage.",
+      "pexels_search_terms": "summit diplomacy flags leaders",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A U.S. strategy decision on Ukraine and the G20 that Fox and the Guardian/Al Jazeera frame very differently, and reasonable people disagree."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Accountability or Coverage Cliff? Most States Hit Pause on Medicaid Work Requirements as GOP States Push Ahead",
+      "slug": "medicaid-work-requirements-states-delay-enforcement",
+      "category": "healthcare",
+      "topic_id": "medicaid-work-requirements-2027",
+      "topic_keywords": [
+        "Medicaid",
+        "work requirements",
+        "hold harmless",
+        "CMS",
+        "One Big Beautiful Bill"
+      ],
+      "what_happened": "Friday's Dec. 11 opt-in deadline closed with roughly 30 states plus D.C. pausing Medicaid work-rule cutoffs through June 30, 2027 (outlet tallies vary). Enforcement on Jan. 1 goes ahead in a dozen Republican-led states that turned the pause down.",
+      "policy_stakes": "Roughly $317 billion in projected federal savings and coverage for 5.3 million people hang on the mandate, by CBO's count.",
+      "right_coverage": "No dedicated Fox or WSJ piece surfaced in my searches; the conservative case appears through states such as Arkansas, Oklahoma, Idaho and Montana refusing the delay.",
+      "left_coverage": "NBC News and Stateline dwell on unready state systems and looming coverage losses, with repeal a stated Democratic goal for 2027.",
+      "exclusion_check": "This is a statutory eligibility rule and its enforcement timeline, with a genuine cost-versus-coverage split.",
+      "evidence_urls": [
+        "https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513",
+        "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
+        "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/",
+        "https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 9,
+        "total": 31
+      },
+      "conservative_headline": "Blue States Stall Medicaid Work Rules While Red States Enforce the Law on Day One",
+      "liberal_headline": "Majority of States Delay Medicaid Work Requirements That Threaten Coverage for Millions",
+      "poll_question": "Should able-bodied adults have to work 80 hours a month to keep Medicaid?",
+      "poll_option1_label": "Require Work",
+      "poll_option1_desc": "Benefits for able-bodied adults should come with work, school or volunteering.",
+      "poll_option2_label": "Protect Coverage",
+      "poll_option2_desc": "Paperwork rules strip eligible people of care and should be repealed.",
+      "pexels_search_terms": "hospital clinic paperwork insurance",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The policy is substantive, but the entry admits it found no right-leaning outlet coverage, so heavy coverage from both sides is unverified."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Responsible Stopgap or Punted Fight? Congress Funds Government to March 19 and Leaves the Big Decisions for the Next Congress",
+      "slug": "stopgap-funding-march-19-shutdown-averted",
+      "category": "taxes-budget",
+      "topic_id": "fy2027-stopgap-funding",
+      "topic_keywords": [
+        "continuing resolution",
+        "government shutdown",
+        "appropriations",
+        "Thune",
+        "March 19 deadline"
+      ],
+      "what_happened": "A stopgap running through March 19 became law Saturday, Dec. 12, one night after clearing the Senate 82-14. The skinny bill was the fallback once a 45-50 procedural vote sank Senate leaders' broader vehicle on Dec. 9.",
+      "policy_stakes": "The March 19 cliff hands full-year spending decisions to a Congress whose House flips to Democrats in January.",
+      "right_coverage": "On the Senate floor, a Republican faulted Democrats for rejecting add-ons like farm programs and price transparency; no dedicated right-outlet piece surfaced in my searches.",
+      "left_coverage": "Democratic dissent totaled ten no votes in the Senate; I did not find a dedicated left-outlet piece either.",
+      "exclusion_check": "It is an enacted spending law with a new deadline, though the lopsided final vote makes the partisan split thinner than on other entries.",
+      "evidence_urls": [
+        "https://usnewsamerica.com/the-morning-briefing-december-13-2026/",
+        "https://political.org/2026/12/11/senate-set-for-friday-vote-on-house-passed-stopgap-spending-bill-to-avert-government-shutdown/",
+        "https://www.c-span.org/congress/?chamber=senate&date=2026-12-11",
+        "https://governmentshutdowntracker.com/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 9,
+        "total": 30
+      },
+      "conservative_headline": "Democrats Block Farm and Health Price Bills, Force Bare-Bones Funding Patch",
+      "liberal_headline": "Lame-Duck GOP Congress Punts Again, Leaving Full-Year Budget to the Incoming Democratic House",
+      "poll_question": "Was a bare-bones stopgap the right call, or should Congress have passed a full package?",
+      "poll_option1_label": "Bigger Package",
+      "poll_option1_desc": "The lame-duck majority should have locked in farm, defense and health bills now.",
+      "poll_option2_label": "Clean Stopgap",
+      "poll_option2_desc": "Keep government open and let the newly elected Congress decide.",
+      "pexels_search_terms": "US Capitol night budget",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The lopsided 82-14 vote makes the partisan divide thin, and no dedicated coverage from either side was found."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "National Security Tool or Warrantless Spying? House Revolt Stalls Section 702 Renewal and the Defense Bill",
+      "slug": "fisa-section-702-ndaa-house-rule-fails",
+      "category": "other",
+      "topic_id": "fisa-702-reauthorization",
+      "topic_keywords": [
+        "FISA",
+        "Section 702",
+        "NDAA",
+        "warrant requirement",
+        "surveillance"
+      ],
+      "what_happened": "A 197-224 defeat on Dec. 10 sank the House rule pairing the defense bill with a three-year Section 702 renewal, the 224 made up of 210 Democrats and 14 Republicans. Leadership's second try lands at the Rules Committee on Dec. 14 as a two-year renewal with no warrant requirement.",
+      "policy_stakes": "Whether agencies may keep searching Americans' communications swept up under Section 702 without first getting a warrant.",
+      "right_coverage": "The Daily Caller casts leadership as using the must-pass NDAA to push through warrantless spying, while hawks such as Rep. Rick Crawford defend 702 as indispensable.",
+      "left_coverage": "The Verge treats the failed vote as a setback for surveillance advocates and highlights cross-party demands for warrant reforms.",
+      "exclusion_check": "This is a live statutory fight over security versus liberty that splits both parties internally, not a personality story.",
+      "evidence_urls": [
+        "https://qz.com/house-blocks-rule-defense-policy-bill-fisa-renewal-121026",
+        "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/",
+        "https://mustreadalaska.com/14-republicans-join-democrats-to-block-renewal-of-warrantless-searches-of-americans-data/",
+        "https://news.apps.myallies.com/article/651171/congress-fails-to-reauthorize-fisa-section-702-via-national-defense"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 8,
+        "total": 29
+      },
+      "conservative_headline": "Conservatives Join Democrats to Stall Spy Powers Renewal, Putting the Troops' Defense Bill at Risk",
+      "liberal_headline": "Bipartisan Revolt Blocks Bid to Sneak Warrantless Surveillance Into Must-Pass Defense Bill",
+      "poll_question": "Should the government need a warrant to search Americans' data collected under Section 702?",
+      "poll_option1_label": "Renew As Is",
+      "poll_option1_desc": "A warrant mandate would cripple a tool that stops terrorists and spies.",
+      "poll_option2_label": "Require Warrants",
+      "poll_option2_desc": "The Fourth Amendment requires a judge before searching Americans' messages.",
+      "pexels_search_terms": "surveillance data servers security",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A live Section 702 warrant fight with distinct framings from right and left outlets and a real security-versus-liberty disagreement."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Rehabilitation or Accountability? Subway Killing Puts New York's Juvenile Justice Laws on Trial Nationwide",
+      "slug": "jacky-liang-juvenile-justice-raise-the-age",
+      "category": "crime-guns",
+      "topic_id": "ny-juvenile-justice-raise-the-age",
+      "topic_keywords": [
+        "juvenile justice",
+        "Raise the Age",
+        "New York subway",
+        "Hochul",
+        "Jacky Liang"
+      ],
+      "what_happened": "Juvenile sentencing law became the target of Dec. 12 demonstrations spanning 70-plus cities over the fatal subway beating of Brooklyn chef Jacky Liang. An 18-month cap on the youngest suspect's detention, since he was 12 at the time, is driving demands from Trump and Rep. Malliotakis for tougher statutes.",
+      "policy_stakes": "New York's age-13 floor for adult prosecution and its 2017 Raise the Age law are both on the table.",
+      "right_coverage": "National Review and Newsmax argue New York's laws are too lax and want judges able to hold violent young offenders.",
+      "left_coverage": "Gothamist, the WNYC public-radio site, frames the case as a test of the limits of youth-justice reforms, and PBS NewsHour covered the protests' calls for justice and safer subways.",
+      "exclusion_check": "The entry concerns sentencing statutes and proposed changes rather than the individuals, though it began as a local crime story.",
+      "evidence_urls": [
+        "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death",
+        "https://gothamist.com/news/brooklyn-subway-killing-reignites-debate-over-how-ny-treats-young-offenders",
+        "https://www.nationalreview.com/article/new-york-needs-to-keep-repeat-offenders-behind-bars",
+        "https://www.newsnationnow.com/crime/jacky-liang-protests-nyc-nationwide-subway-killing/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Soft-on-Crime Laws Mean 18 Months for a Killer as Thousands March for Jacky Liang",
+      "liberal_headline": "After Subway Tragedy, Advocates Warn Against Gutting Youth Justice Reforms That Cut Juvenile Arrests",
+      "poll_question": "Should children under 13 accused of murder be eligible for adult court?",
+      "poll_option1_label": "Tougher Laws",
+      "poll_option1_desc": "Judges need discretion to hold violent young offenders far longer.",
+      "poll_option2_label": "Keep Reforms",
+      "poll_option2_desc": "Children are not adults; fix prevention, not the age thresholds.",
+      "pexels_search_terms": "New York subway platform courthouse",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Juvenile sentencing law is the policy focus, with national protests, presidential involvement, and differing right and left framings."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Taxpayers First or Families Together? Judge Blocks HUD Rule Ending Housing Aid for Mixed-Status Households",
+      "slug": "hud-mixed-status-housing-rule-blocked",
+      "category": "housing",
+      "topic_id": "hud-mixed-status-housing-rule",
+      "topic_keywords": [
+        "HUD",
+        "mixed-status families",
+        "housing subsidies",
+        "Scott Turner",
+        "injunction"
+      ],
+      "what_happened": "Nearly 80,000 people in mixed-status households keep their housing subsidies for now under a Dec. 11 nationwide order out of Boston federal court. An appeal is coming, HUD Secretary Scott Turner signaled.",
+      "policy_stakes": "The fight turns on a 1980 statute: can aid flow to a home where some members lack eligible status?",
+      "right_coverage": "The Washington Times tags Judge Murphy as a Biden pick who routinely blocks Trump, alongside HUD's line that aid belongs to eligible Americans.",
+      "left_coverage": "Reuters wire reports carry tenant groups' argument that thousands of people, including children, risk eviction; I did not find a dedicated left-outlet piece.",
+      "exclusion_check": "This is a federal regulation and a court ruling on statutory authority, with a real split over who public benefits should serve.",
+      "evidence_urls": [
+        "https://www.washingtontimes.com/news/2026/dec/12/judge-blocks-trump-halting-housing-assistance-families-illegal/",
+        "https://www.westhawaiitoday.com/2026/12/12/nation-world-news/judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families/",
+        "https://yournews.com/2026/12/12/7305358/federal-judge-blocks-trump-administration-rule-ending-housing-subsidies-for/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 27
+      },
+      "conservative_headline": "Biden Judge Forces Taxpayers to Keep Funding Housing for Homes With Illegal Immigrants",
+      "liberal_headline": "Court Halts Trump Rule That Would Have Evicted Tens of Thousands, Including Citizen Children",
+      "poll_question": "Should households with any ineligible immigrant lose federal housing aid?",
+      "poll_option1_label": "Eligible Only",
+      "poll_option1_desc": "Scarce housing aid should go only to fully eligible households.",
+      "poll_option2_label": "Keep Families",
+      "poll_option2_desc": "Citizen children should not be evicted over a relative's status.",
+      "pexels_search_terms": "apartment building family housing",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A court ruling on a federal HUD rule with clear policy stakes and contrasting right and left framings, though the left-outlet coverage is thin."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Ending a Temporary Program or Stranding 600,000? Supreme Court Pauses Revival of Venezuelan TPS",
+      "slug": "supreme-court-stay-venezuelan-tps",
+      "category": "immigration",
+      "topic_id": "venezuela-tps-termination",
+      "topic_keywords": [
+        "TPS",
+        "Venezuela",
+        "Supreme Court",
+        "Ninth Circuit",
+        "administrative stay"
+      ],
+      "what_happened": "Roughly 600,000 Venezuelans stay without TPS for now under a Dec. 11 administrative stay signed by Justice Kagan. Dec. 18 is the challengers' deadline to answer the administration's bid to keep the Ninth Circuit's ruling on hold.",
+      "policy_stakes": "Work permits and deportation shields for hundreds of thousands ride on whether a DHS secretary may cancel a prior TPS extension.",
+      "right_coverage": "No right-outlet piece surfaced in my searches; the administration's filing calls reviving TPS after a 19-month hiatus enormously disruptive.",
+      "left_coverage": "ABC News leads with the lower-court finding of illegality, and plaintiffs' counsel warn of irreversible harm.",
+      "exclusion_check": "It is a Supreme Court order on a statutory immigration program, separate from the third-country deportation case already covered.",
+      "evidence_urls": [
+        "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597",
+        "https://spectrumlocalnews.com/us/snplus/politics/2026/12/11/supreme-court-halt-tps-venezuelans",
+        "https://www.law360.com/articles/2566284/supreme-court-stays-block-on-venezuela-tps-termination",
+        "https://www.washingtonsun.com/legal/supreme-court-protections-venezuelans"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 27
+      },
+      "conservative_headline": "Supreme Court Stops Ninth Circuit From Reviving Expired Protections for 600,000 Venezuelans",
+      "liberal_headline": "Justices Leave 600,000 Venezuelans Exposed to Deportation After Court Found Trump Broke the Law",
+      "poll_question": "Should the administration be able to end Venezuelan TPS while courts review it?",
+      "poll_option1_label": "End TPS",
+      "poll_option1_desc": "Temporary status was never meant to be permanent; the executive decides.",
+      "poll_option2_label": "Restore TPS",
+      "poll_option2_desc": "An unlawful termination should not stand while families face deportation.",
+      "pexels_search_terms": "Supreme Court building immigration",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The policy is real, but no right-outlet coverage was found, so two-sided heavy coverage is unconfirmed."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Executive Flexibility or Senate End-Run? Supreme Court Takes Up Trump's Acting U.S. Attorney Appointments",
+      "slug": "supreme-court-acting-us-attorneys-vacancies-act",
+      "category": "courts",
+      "topic_id": "acting-us-attorney-appointments",
+      "topic_keywords": [
+        "Vacancies Act",
+        "acting U.S. attorneys",
+        "Supreme Court",
+        "Senate confirmation",
+        "Justice Department"
+      ],
+      "what_happened": "Trump's workaround for installing unconfirmed U.S. attorneys gets a Supreme Court hearing after a Dec. 11 grant covering New York's John Sarcone and Nevada's Sigal Chattah. A June deadline now hangs over the practice, which lower courts have held unlawful.",
+      "policy_stakes": "The Vacancies Act question is whether any president may run prosecutors' offices through acting chiefs who never face the Senate.",
+      "right_coverage": "No right-outlet piece surfaced in my searches; the Solicitor General's filing defends the appointments as longstanding executive practice.",
+      "left_coverage": "Coverage at CBS News and the New York Times treats the case as a check on installing loyalists outside Senate review.",
+      "exclusion_check": "The question is a separation-of-powers rule binding future presidents of both parties, not the conduct of the two prosecutors.",
+      "evidence_urls": [
+        "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+        "https://www.yahoo.com/news/politics/articles/supreme-court-agrees-look-trumps-212951139.html",
+        "https://tldrdailynews.com/news/nation/politics/supreme-court-to-hear-cases-on-trumps-acting-us-attorney-appointments-93enf3jjyq"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 26
+      },
+      "conservative_headline": "Supreme Court to Decide Whether Activist Judges Can Oust the President's Prosecutors",
+      "liberal_headline": "Justices to Weigh Trump's Scheme to Install Loyalist Prosecutors Without Senate Approval",
+      "poll_question": "Should presidents be able to keep acting U.S. attorneys in place without Senate confirmation?",
+      "poll_option1_label": "President's Call",
+      "poll_option1_desc": "The executive must be able to staff its own prosecutors' offices.",
+      "poll_option2_label": "Senate Consent",
+      "poll_option2_desc": "Top prosecutors need confirmation; loopholes erode checks and balances.",
+      "pexels_search_terms": "Supreme Court gavel justice",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The separation-of-powers question is substantive, but no right-outlet coverage was found, so the claim of heavy coverage from both sides is unsupported."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Lawful Redraw or Diluting Black Votes? Mississippi Finalizes Mid-Decade Legislative Maps After Callais",
+      "slug": "mississippi-mid-decade-legislative-redistricting-callais",
+      "category": "elections-redistricting",
+      "topic_id": "mississippi-legislative-redistricting",
+      "topic_keywords": [
+        "Mississippi",
+        "redistricting",
+        "Callais",
+        "Voting Rights Act",
+        "Tate Reeves"
+      ],
+      "what_happened": "Mississippi's mid-decade redraw is final as of Dec. 11, with projections of six more Republican Senate seats and five in the House for 2027. Callais, the Supreme Court's Voting Rights Act ruling, is named in the bill as the guide for boosting Republican-performing districts; Gov. Reeves and Sen.-elect Scott Colom clashed over it through Dec. 12.",
+      "policy_stakes": "Mid-decade partisan redraws face fewer legal limits now that Voting Rights Act claims are harder to prove.",
+      "right_coverage": "Republican leaders justify the redraw by pointing to Callais and pending NAACP and ACLU lawsuits; no national right-outlet piece surfaced in my searches.",
+      "left_coverage": "Mississippi Today labels the plan a GOP gerrymander and relays voting-rights advocates' warning that Black voting power will shrink.",
+      "exclusion_check": "This is enacted map legislation with openly stated partisan aims and a real dispute over race, representation and state power.",
+      "evidence_urls": [
+        "https://mississippitoday.org/2026/12/09/house-redistricting-mississippi-republicans/",
+        "https://electionlawblog.org/2026/reeves-tells-colom-he-is-exactly-wrong-as-mississippis-new-legislative-maps-become-final/",
+        "https://bytewire.news/mississippi-lawmakers-approve-maps-that-could-net-republicans-more-seats/",
+        "https://www.yahoo.com/news/politics/articles/mississippi-senate-approves-redistricting-map-200157921.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 25
+      },
+      "conservative_headline": "Mississippi Follows Supreme Court's Lead, Ends Race-Based Districts in New Legislative Maps",
+      "liberal_headline": "Mississippi GOP Rams Through Gerrymander That Erases Black-Majority Seats After Court Guts Voting Rights Act",
+      "poll_question": "Should states redraw legislative maps mid-decade for partisan advantage?",
+      "poll_option1_label": "States Decide",
+      "poll_option1_desc": "Legislatures may redraw lawfully whenever they choose; race should not dictate lines.",
+      "poll_option2_label": "Wait for Census",
+      "poll_option2_desc": "Mid-decade partisan redraws dilute minority votes and entrench incumbents.",
+      "pexels_search_terms": "voting map ballot statehouse",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The story is state-level and no national right-outlet coverage was found, so heavy coverage from both sides is unverified."
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Innovation First or Safety First? Newsom Orders AI Shut-Off Groundwork as Washington Pushes One National Rulebook",
+      "slug": "newsom-ai-emergency-shutoff-executive-order",
+      "category": "tech-ai",
+      "topic_id": "california-ai-shutoff-order",
+      "topic_keywords": [
+        "AI regulation",
+        "Newsom",
+        "kill switch",
+        "federal preemption",
+        "California"
+      ],
+      "what_happened": "Groundwork for an AI kill switch began in California on Dec. 11, when Newsom's latest order set agencies drafting shut-off guidance and self-improvement disclosure metrics. Gov.-elect Xavier Becerra inherits the question on Jan. 4; nothing in the directive is binding on private labs.",
+      "policy_stakes": "A December 2025 White House order aimed at limiting state AI laws sets up the clash: state safety mandates versus one national framework.",
+      "right_coverage": "No right-outlet piece surfaced in my searches; the opposing position is the White House's push for a single national AI framework over state rules.",
+      "left_coverage": "NBC News and the Washington Post have relayed Newsom's argument that states must act because federal oversight is missing.",
+      "exclusion_check": "The entry concerns an executive order and pending legislation, but two-sided coverage is unverified, so it ranks last.",
+      "evidence_urls": [
+        "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+        "https://mlq.ai/news/newsom-orders-california-to-prep-ai-shutdown-rules-and-drop-weak-encryption/",
+        "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 4,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 24
+      },
+      "conservative_headline": "Lame-Duck Newsom Piles More Red Tape on AI as America Races China",
+      "liberal_headline": "With Washington Missing in Action, California Moves to Build an AI Emergency Brake",
+      "poll_question": "Should states be allowed to set their own AI safety rules?",
+      "poll_option1_label": "One Rulebook",
+      "poll_option1_desc": "A patchwork of state mandates will slow innovation and help China.",
+      "poll_option2_label": "States Can Act",
+      "poll_option2_desc": "Without federal guardrails, states must protect the public from AI risks.",
+      "pexels_search_terms": "artificial intelligence data center technology",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The entry itself says two-sided coverage is unverified, and the directive is non-binding."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 366.6,
+    "input_tokens": 384338,
+    "output_tokens": 39780
+  }
+}
