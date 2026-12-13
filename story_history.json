@@ -2,11 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-11-28",
-      "slug": "epa-power-plant-emissions-rollback-takes-effect",
-      "topic": "EPA rollback power plant emissions Lee Zeldin coal plants greenhouse gas rules"
-    },
-    {
       "date": "2026-12-02",
       "slug": "jensen-huang-nvidia-congress-china-chips-testimony",
       "topic": "Nvidia Jensen Huang AI chips export controls China"
@@ -79,6 +74,21 @@
         "DHS v. D.V.D.",
         "due process",
         "Judge Murphy"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "house-iran-war-powers-vote-213-208",
+      "topic": "Iran war War Powers Resolution House vote Article II Massie",
+      "title": "Reining In a President or Undercutting the Troops? House Votes Again to End the Iran War",
+      "topic_id": "iran-war-powers",
+      "category": "foreign-policy-war",
+      "keywords": [
+        "Iran war",
+        "War Powers Resolution",
+        "House vote",
+        "Article II",
+        "Massie"
       ]
     }
   ]

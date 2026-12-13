@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:47:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:35:33 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Reining In a President or Undercutting the Troops? House Votes Again to End the Iran War</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-13-house-iran-war-powers-vote-213-208.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-13-house-iran-war-powers-vote-213-208.html</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The House this week passed its fourth resolution seeking to end U.S. military operations against Iran, with four Republicans joining Democrats, though the measure's legal force is disputed and it does | Right: House Democrats and Four Republicans Pass Symbolic Measure to Tie Trump's Hands on Iran | Left: House Rebukes Trump for Fourth Time Over Unauthorized Iran War</description>
+    <enclosure url="https://images.pexels.com/photos/32386662/pexels-photo-32386662.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Border Security or Due Process? Supreme Court Weighs Trump's Third-Country Deportations</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-12-supreme-court-third-country-deportations-dvd.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Tue, 02 Jun 2026 12:00:00 +0000</pubDate>
     <description>President Trump sent a tentative Iran peace agreement back for revisions on May 31, seeking tougher language on nuclear programs and the Strait of Hormuz as negotiations enter their fourth month. | Right: Trump Masterfully Negotiates From Strength as Iran Begs for Deal | Left: Trump's Chaotic Iran Policy Leaves Allies Confused and America at Risk</description>
     <enclosure url="https://images.pexels.com/photos/6814536/pexels-photo-6814536.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Voting Rights Victory or Racial Gerrymandering? Louisiana's New Congressional Map</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-01-louisiana-congressional-map-redistricting-voting-rights.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-01-louisiana-congressional-map-redistricting-voting-rights.html</guid>
-    <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
-    <description>Louisiana legislature passes new congressional map eliminating one of two majority-Black districts following Supreme Court ruling that weakened the Voting Rights Act | Right: Louisiana GOP Passes Fair Congressional Map Following Supreme Court Ruling | Left: Louisiana Republicans Eliminate Majority-Black District to Grab House Seat</description>
-    <enclosure url="https://images.pexels.com/photos/7103199/pexels-photo-7103199.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
