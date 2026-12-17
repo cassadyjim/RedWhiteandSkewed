@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-17",
+  "email_sent_at": "2026-12-17T08:20:23.817289",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Enforcing Federal Law or Commandeering City Police? Justice Department Sues Houston Over ICE Limits",
+      "slug": "doj-sues-houston-ice-cooperation-limits",
+      "category": "immigration",
+      "topic_id": "houston-sanctuary-lawsuit",
+      "topic_keywords": [
+        "Houston",
+        "sanctuary policy",
+        "ICE cooperation",
+        "Justice Department lawsuit",
+        "Whitmire"
+      ],
+      "what_happened": "Houston became a federal defendant on Dec. 16 in a suit targeting Mayor John Whitmire's order curbing police cooperation with immigration agents. The mayor's Nov. 6 directive leaves ICE calls for jail-bound arrestees facing separate charges or warrants.",
+      "policy_stakes": "Sanctuary litigation now spans more than 20 states and localities, testing how far Washington can dictate local police conduct.",
+      "right_coverage": "Fox News foregrounds the federal-supremacy argument against the mayor's order.",
+      "left_coverage": "NPR-affiliated Texas Newsroom and Axios give room to Whitmire's defense that policing immigration belongs to Washington, plus his public-safety rationale.",
+      "exclusion_check": "The story is a federal lawsuit over a city policing policy, not an attack on the mayor's character.",
+      "evidence_urls": [
+        "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+        "https://www.houstonpublicmedia.org/articles/court/2026/12/16/569339/trump-administration-sues-houston-over-ice-restrictions-puts-other-texas-cities-on-notice/",
+        "https://www.axios.com/local/houston/2026/12/16/doj-sues-houston-ice-cooperation-whitmire-stands-firm",
+        "https://www.chron.com/news/article/us-justice-department-sues-houston-ice-22584653.php"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 7,
+        "total": 32
+      },
+      "conservative_headline": "Trump DOJ Sues Houston Over Order Shielding Illegal Immigrants From ICE",
+      "liberal_headline": "Trump Administration Sues Houston for Refusing to Turn Its Police Into ICE Agents",
+      "poll_question": "Should cities be allowed to limit when their police contact ICE?",
+      "poll_option1_label": "Require Cooperation",
+      "poll_option1_desc": "Local police should not be barred from alerting federal immigration authorities.",
+      "poll_option2_label": "Local Control",
+      "poll_option2_desc": "Cities should set police priorities and leave immigration enforcement to Washington.",
+      "pexels_search_terms": "Houston skyline police courthouse",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A federal sanctuary-policy lawsuit with clear right/left framing differences and legitimate disagreement over federal versus local authority."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Vital Spy Tool or Warrantless Snooping? House Renews FISA 702 and Hands the Fight to the Senate",
+      "slug": "fisa-702-six-month-renewal-senate-fight",
+      "category": "other",
+      "topic_id": "fisa-702-reauthorization",
+      "topic_keywords": [
+        "FISA",
+        "Section 702",
+        "warrant requirement",
+        "surveillance",
+        "Senate"
+      ],
+      "what_happened": "A Section 702 renewal running to June 17, 2027 cleared the lower chamber 333-88 late Dec. 16 and now awaits senators. No warrant amendment reached the floor, and a Senate blockade over that omission remains possible.",
+      "policy_stakes": "Warrantless querying of Americans' messages swept into foreign surveillance hangs on whether Congress adds a judicial check.",
+      "right_coverage": "The Daily Caller and The Federalist cast the deal as continued warrantless spying on citizens, amplifying Freedom Caucus objections.",
+      "left_coverage": "Progressive group Free Press Action labels the authority a sweeping spying power, while Democratic votes carried the six-month version; no CNN or NPR piece surfaced in my search.",
+      "exclusion_check": "This is a live statutory fight over surveillance powers that splits both parties, not a personal controversy.",
+      "evidence_urls": [
+        "https://www.washingtontimes.com/news/2026/dec/16/house-renews-fisa-section-702-spy-tool-june-fate-senate/",
+        "https://dailycaller.com/2026/12/16/house-extends-section-702-warrantless-spying/",
+        "https://www.nextgov.com/policy/2026/12/major-telecoms-have-been-willing-provide-data-amid-fisa-uncertainty-warner-says/417835/",
+        "https://thefederalist.com/2026/12/15/fisa-vote-delayed-after-freedom-caucus-blasts-intel-cabal-for-spying-on-americans/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 31
+      },
+      "conservative_headline": "House Keeps Key Anti-Terror Tool Alive as Conservatives Demand Warrants",
+      "liberal_headline": "House Extends Warrantless Surveillance of Americans With No New Privacy Check",
+      "poll_question": "Should agents need a warrant to search Americans' messages collected under Section 702?",
+      "poll_option1_label": "Keep It Flexible",
+      "poll_option1_desc": "Warrants would slow investigators tracking terrorists, spies and cartels.",
+      "poll_option2_label": "Require Warrants",
+      "poll_option2_desc": "Searching Americans' communications should need a judge's approval.",
+      "pexels_search_terms": "surveillance data server Capitol",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The fight is mostly intra-party and the left-leaning coverage is thin (only an advocacy group), so it lacks heavy coverage from both sides."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Protecting Families or Dodging Reform? Senate Moves Farm Bill That Delays SNAP Cuts",
+      "slug": "farm-bill-snap-cut-delay-senate-vote",
+      "category": "taxes-budget",
+      "topic_id": "farm-bill-snap-delay",
+      "topic_keywords": [
+        "farm bill",
+        "SNAP",
+        "state cost-sharing",
+        "E15",
+        "Senate cloture"
+      ],
+      "what_happened": "Senators' Dec. 17 calendar put a cloture motion on the House-passed farm bill at roughly 11 a.m. The five-year package, with its two-year postponement of SNAP cuts, drew just six opposing votes at the Dec. 14 procedural stage.",
+      "policy_stakes": "Roughly $9 billion in 2027 food-aid costs would shift onto states and counties absent the delay, by one Democratic lawmaker's estimate.",
+      "right_coverage": "Gateway Pundit showcases a House conservative's sell-out charge against GOP leaders over the SNAP freeze.",
+      "left_coverage": "Democratic leaders, quoted via ABC News, pitch the bill as rescuing food aid for nearly 30 million people.",
+      "exclusion_check": "It is a spending and benefits vote, though the lopsided bipartisan margins mean the sharpest fight is inside the GOP.",
+      "evidence_urls": [
+        "https://www.abc4.com/news/hill-politics/senate-advances-farm-bill-that-delays-snap-cuts/",
+        "https://deseret.com/the-west/2026/12/16/western-lawmakers-split-on-farm-bill",
+        "https://thegatewaypundit.com/2026/12/exclusive-rep-tim-burchett-nukes-sell-gop-leadership",
+        "https://www.dailypress.senate.gov/thursday-december-17-2026/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 9,
+        "total": 30
+      },
+      "conservative_headline": "GOP Leaders Cave to Democrats, Freeze Food Stamp Reforms in Farm Bill",
+      "liberal_headline": "Farm Bill Shields Millions From Looming SNAP Cuts",
+      "poll_question": "Should Congress delay the SNAP cost shift to states?",
+      "poll_option1_label": "Keep the Reforms",
+      "poll_option1_desc": "States with high error rates should start sharing SNAP costs on schedule.",
+      "poll_option2_label": "Delay the Cuts",
+      "poll_option2_desc": "Shifting costs now would squeeze state budgets and families' food aid.",
+      "pexels_search_terms": "farm field grocery food assistance",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The bill has lopsided bipartisan support and the main dispute is inside the GOP, with coverage evidence only from fringe or thin sources, so the left-right divide is weak."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Second Amendment Right or Public Safety Tool? Supreme Court Takes Up Large-Capacity Magazine Bans",
+      "slug": "supreme-court-large-capacity-magazine-bans",
+      "category": "crime-guns",
+      "topic_id": "scotus-magazine-ban",
+      "topic_keywords": [
+        "Supreme Court",
+        "large-capacity magazines",
+        "Second Amendment",
+        "New Jersey",
+        "Davenport v. ANJRPC"
+      ],
+      "what_happened": "New Jersey's magazine-capacity limit landed on the justices' merits docket on Dec. 16 through Davenport v. ANJRPC. July's 10-5 Third Circuit outcome favored the law's gun-rights challengers.",
+      "policy_stakes": "Capacity limits on the books in fifteen states and D.C. ride on the outcome.",
+      "right_coverage": "Bearing Arms flags the risk of a split result that shields rifles yet leaves magazine limits standing.",
+      "left_coverage": "Mainstream write-ups relay Everytown and Giffords warnings tying these magazines to mass-shooting deaths; no NPR piece surfaced in my search.",
+      "exclusion_check": "The story is a constitutional case over state gun laws, with no personal or tabloid angle.",
+      "evidence_urls": [
+        "https://www.fox16.com/hill-politics/supreme-court-to-decide-constitutionality-of-high-capacity-magazines-ban/",
+        "https://bearingarms.com/camedwards/2026/12/16/supreme-court-grants-cert-to-new-jersey-gun-and-magazine-ban-lawsuit-n1234837",
+        "https://www.news2a.com/new-jersey/supreme-court-agrees-to-hear-magazine-capacity-ban-case-arising-out-of-new-jersey/",
+        "https://www.archyde.com/u-s-supreme-court-agrees-to-review-large-capacity-magazine-bans/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Supreme Court to Decide Whether Blue States Can Ban Standard Magazines",
+      "liberal_headline": "Supreme Court Puts Mass-Shooting Safeguards in 15 States at Risk",
+      "poll_question": "Should states be allowed to ban magazines holding more than 10 rounds?",
+      "poll_option1_label": "Strike the Bans",
+      "poll_option1_desc": "Commonly owned magazines are protected by the Second Amendment.",
+      "poll_option2_label": "Uphold the Bans",
+      "poll_option2_desc": "States may limit magazine size to reduce mass-shooting casualties.",
+      "pexels_search_terms": "Supreme Court building gun law",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court gun-rights case on magazine bans, with strong ideological framing differences and real room for reasonable disagreement."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Fraud Checks or Coverage Barriers? ACA Deadline Extended as Verification Snarls Sign-Ups",
+      "slug": "aca-enrollment-extension-verification-premiums",
+      "category": "healthcare",
+      "topic_id": "aca-enrollment-verification",
+      "topic_keywords": [
+        "ACA",
+        "open enrollment",
+        "identity verification",
+        "premiums",
+        "CMS"
+      ],
+      "what_happened": "Shoppers on HealthCare.gov gained an extra week, until Dec. 22, to lock in Jan. 1 coverage under a CMS decision announced Dec. 15. Brokers, consumers and lawmakers had spent weeks protesting delays tied to new identity checks.",
+      "policy_stakes": "A 13% average jump in benchmark premiums for 2027, after 26% the year before, raises the cost of every eligibility hurdle and subsidy decision.",
+      "right_coverage": "Local Fox 5 DC ran a straight explainer on 2027 rate hikes; conservative commentary defending the identity checks did not surface in my search.",
+      "left_coverage": "NPR member stations WUSF, KERA and KJZZ foreground paperwork barriers and the lapsed enhanced subsidies.",
+      "exclusion_check": "It concerns federal enrollment rules and insurance costs, not any individual.",
+      "evidence_urls": [
+        "https://wusf.org/health-news-florida/2026-12-16/aca-enrollment-deadline-extended-dec-22-coverage-beginning-jan-1",
+        "https://kera.org/2026/12/16/healthcare-gov-affordable-care-act-aca-deadline-extended-cms-centers-for-medicare-medicaid-services-united-way-dallas-every-texan",
+        "https://kffhealthnews.org/morning-briefing/wednesday-december-16-2026/",
+        "https://www.fox5dc.com/news/what-know-about-2027-health-insurance-rate-hikes"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 8,
+        "total": 27
+      },
+      "conservative_headline": "Obamacare Deadline Pushed Back as New Anti-Fraud Checks Take Hold",
+      "liberal_headline": "Red Tape and Soaring Premiums Force Emergency ACA Deadline Extension",
+      "poll_question": "Are stricter ACA identity checks worth the enrollment delays?",
+      "poll_option1_label": "Verify First",
+      "poll_option1_desc": "Tougher identity checks protect taxpayers from improper enrollment.",
+      "poll_option2_label": "Ease Access",
+      "poll_option2_desc": "Paperwork hurdles keep eligible families from getting covered.",
+      "pexels_search_terms": "health insurance paperwork enrollment laptop",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Right-leaning coverage is missing, with only a neutral local explainer, so there is no evidence both sides are covering it heavily."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "State Authority or Voting Rights Retreat? Supreme Court Wipes Out Ruling Against Alabama's Map",
+      "slug": "supreme-court-vacates-alabama-map-ruling",
+      "category": "elections-redistricting",
+      "topic_id": "alabama-congressional-map-vra",
+      "topic_keywords": [
+        "Alabama",
+        "congressional map",
+        "Voting Rights Act",
+        "Supreme Court",
+        "Justice Jackson"
+      ],
+      "what_happened": "Alabama's long-running map fight lost its 2026 injunction on Dec. 16, when the justices deemed the dispute moot. A written dissent from Justice Jackson faulted the order as a show of distrust toward the lower court.",
+      "policy_stakes": "District lines for 2028 and later still await a final trial-court judgment on the Voting Rights Act claim.",
+      "right_coverage": "Conservative 2A Blog framed the earlier May order as release from a court-imposed racial gerrymander; fresh right-leaning takes on the Dec. 16 order did not surface in my search.",
+      "left_coverage": "Alabama Reflector leads with the dissent and a plaintiffs' advocate's charge that voting rights lack an ally on the bench.",
+      "exclusion_check": "This is a court order in a redistricting case, though it is procedural and leaves the merits undecided.",
+      "evidence_urls": [
+        "https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/",
+        "https://alabamareflector.com/2026/12/16/supreme-court-vacates-lower-court-ruling-against-2023-alabama-congressional-map/",
+        "https://www.rocketcitynow.com/article/news/nation-world/supreme-court-nullifies-ruling-on-alabama-congressional-map-calling-it-moot/525-b9cc03bb-c16e-42ad-b8a7-5d9826263248"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 24
+      },
+      "conservative_headline": "Supreme Court Tosses Order That Forced Court-Drawn Map on Alabama",
+      "liberal_headline": "Supreme Court Erases Ruling That Found Alabama's Map Discriminated Against Black Voters",
+      "poll_question": "Should courts be able to order race-conscious congressional districts?",
+      "poll_option1_label": "Legislatures Decide",
+      "poll_option1_desc": "Elected lawmakers, not judges, should draw districts without racial targets.",
+      "poll_option2_label": "Protect Minority Voters",
+      "poll_option2_desc": "Courts must step in when maps dilute Black voting power.",
+      "pexels_search_terms": "voting booth Alabama capitol map",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The order is procedural and mootness-based, with no fresh right-leaning coverage of it, so heavy coverage from both sides is not shown."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Winning Back an Ally or Rewarding a Risk? Trump Pledges F-35s to Turkey",
+      "slug": "trump-turkey-f35-s400-pledge",
+      "category": "foreign-policy-war",
+      "topic_id": "turkey-f35-return",
+      "topic_keywords": [
+        "Turkey",
+        "F-35",
+        "S-400",
+        "Erdogan",
+        "arms sale certification"
+      ],
+      "what_happened": "Turkey's path back to the F-35 reopened on Dec. 15 with a presidential pledge of quick delivery at the G20. A possible S-400 handoff to Indonesia surfaced in Erdogan's remarks a day later.",
+      "policy_stakes": "Federal law still demands a certification to Congress that the Russian S-400s are gone ahead of any jet transfer.",
+      "right_coverage": "The Yahoo-carried report plays up the prospect of loosening Ankara's ties to Russia; no Fox or Daily Wire segment surfaced in my search.",
+      "left_coverage": "Al Jazeera and The Hill dwell on the unmet congressional certification; no distinct NPR or MSNBC framing surfaced in my search.",
+      "exclusion_check": "This is an arms-sale decision bound by sanctions law, separate from the Putin-Zelensky G20 story already covered.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/politics/articles/trump-welcomes-turkey-back-fighter-194500304.html",
+        "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme",
+        "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 4,
+        "freshness": 8,
+        "reader_stakes": 4,
+        "total": 22
+      },
+      "conservative_headline": "Trump Pulls Turkey Away From Russia With F-35 Deal",
+      "liberal_headline": "Trump Promises Stealth Jets to Erdogan Before Legal Conditions Are Met",
+      "poll_question": "Should the U.S. sell F-35s to Turkey once it gives up Russian S-400s?",
+      "poll_option1_label": "Make the Deal",
+      "poll_option1_desc": "Selling jets pulls a NATO ally away from Moscow.",
+      "poll_option2_label": "Hold Off",
+      "poll_option2_desc": "Congress should verify compliance and weigh allies' security concerns first.",
+      "pexels_search_terms": "fighter jet military airfield",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Coverage is thin, with no distinct right or left outlet framing found, and the story rests largely on a pledge rather than a settled policy action."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 386.0,
+    "input_tokens": 406639,
+    "output_tokens": 43593
+  }
+}
