@@ -2,11 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-02",
-      "slug": "jensen-huang-nvidia-congress-china-chips-testimony",
-      "topic": "Nvidia Jensen Huang AI chips export controls China"
-    },
-    {
       "date": "2026-12-04",
       "slug": "november-layoffs-spike-inflation-fed-rate-hike",
       "topic": "layoffs inflation Federal Reserve rate hike jobs report"
@@ -104,6 +99,21 @@
         "Zelensky",
         "Ukraine ceasefire",
         "Russia diplomacy"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "doj-sues-houston-ice-cooperation-limits",
+      "topic": "Houston sanctuary policy ICE cooperation Justice Department lawsuit Whitmire",
+      "title": "Enforcing Federal Law or Commandeering City Police? Justice Department Sues Houston Over ICE Limits",
+      "topic_id": "houston-sanctuary-lawsuit",
+      "category": "immigration",
+      "keywords": [
+        "Houston",
+        "sanctuary policy",
+        "ICE cooperation",
+        "Justice Department lawsuit",
+        "Whitmire"
       ]
     }
   ]
