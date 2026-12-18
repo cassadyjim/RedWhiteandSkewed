@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-18",
+  "email_sent_at": "2026-12-18T08:01:29.529535",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Common-Sense Limit or Ban on Common Arms? Supreme Court Takes Up Magazine-Capacity Laws",
+      "slug": "supreme-court-large-capacity-magazine-bans",
+      "category": "crime-guns",
+      "topic_id": "scotus-magazine-capacity-bans",
+      "topic_keywords": [
+        "Supreme Court",
+        "large-capacity magazines",
+        "Second Amendment",
+        "New Jersey",
+        "gun laws"
+      ],
+      "what_happened": "New Jersey's cap on magazine capacity landed on the justices' merits docket on Dec. 16, with review confined to whether such limits survive the Second and Fourteenth Amendments. Both the state's assault-weapon and magazine bans had fallen at the Third Circuit on July 17.",
+      "policy_stakes": "Magazine limits nationwide, not just those inside the Third Circuit, could hinge on the outcome.",
+      "right_coverage": "Gun-rights site guns.com brands the law an arbitrary ban on commonly owned magazines, while Bearing Arms frets about a split ruling that spares magazine limits.",
+      "left_coverage": "Gun-safety groups Giffords and Everytown, the latter quoted by the Los Angeles Times, defend capacity limits as constitutional, life-saving checks on mass shooters.",
+      "exclusion_check": "This is a constitutional test of state gun law with organized advocates on both sides, not a personal or tabloid story.",
+      "evidence_urls": [
+        "https://bearingarms.com/camedwards/2026/12/16/supreme-court-grants-cert-to-new-jersey-gun-and-magazine-ban-lawsuit-n1234837",
+        "https://www.guns.com/news/2026/12/17/supreme-court-agrees-to-hear-challenge-to-magazine-capacity-bans",
+        "https://giffords.org/press-release/2026/12/giffords-law-center-urges-supreme-court-to-uphold-large-capacity-magazine-bans/",
+        "https://www.yahoo.com/news/politics/articles/scotus-focus-magazines-jerseys-gun-194500055.html"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 8,
+        "freshness": 8,
+        "reader_stakes": 7,
+        "total": 31
+      },
+      "conservative_headline": "Supreme Court Finally Poised to Strike Down Blue-State Magazine Bans",
+      "liberal_headline": "Supreme Court Could Gut Magazine Limits That Curb Mass-Shooting Deaths",
+      "poll_question": "Should states be allowed to ban magazines holding more than 10 rounds?",
+      "poll_option1_label": "Protect Gun Rights",
+      "poll_option1_desc": "Standard magazines are common arms the Second Amendment protects.",
+      "poll_option2_label": "Keep the Limits",
+      "poll_option2_desc": "Capacity limits save lives and states may impose them.",
+      "pexels_search_terms": "supreme court building gun rights",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court case on state magazine-capacity limits is a major policy and legal dispute that gun-rights and gun-safety outlets both cover with opposing framings."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Bipartisan Breakthrough or Budget Punt? Farm Bill Nears Passage With SNAP Cost Shift Delayed",
+      "slug": "farm-bill-snap-cost-shift-delay-senate",
+      "category": "other",
+      "topic_id": "farm-bill-snap-delay",
+      "topic_keywords": [
+        "farm bill",
+        "SNAP",
+        "Senate",
+        "E15",
+        "state cost-sharing"
+      ],
+      "what_happened": "A 92-7 tally on Dec. 17 moved the five-year farm bill past its last Senate procedural step, leaving only a passage vote. SNAP's shift of benefit costs onto states would begin Oct. 1, 2029 rather than Oct. 1, 2027, and E15 gasoline could be sold year-round.",
+      "policy_stakes": "No five-year farm law has cleared Congress since 2018, so farm supports, food aid and state budgets all ride on it.",
+      "right_coverage": "Objections come from conservative lawmakers and some trade groups, though my searches found no named right-leaning outlet's take.",
+      "left_coverage": "A one-year SNAP pause was not enough for Senate Democrats, whose August blockade ended only when it grew to two, and PBS NewsHour ran an explainer on the bill.",
+      "exclusion_check": "It is major legislation with a real dispute over who pays for food aid, though the vote margins show the fight is narrower than most.",
+      "evidence_urls": [
+        "https://www.usnews.com/news/politics/articles/2026-12-17/us-senate-clears-final-hurdle-before-moving-to-farm-bill-passage-vote",
+        "https://www.agri-pulse.com/articles/25683-farm-bill-advances-to-final-senate-vote-after-92-7-tally",
+        "https://thehill.com/homenews/senate/6279522-senate-farm-bill-snap-cuts-e15-gasoline-ethanol/"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 4,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 30
+      },
+      "conservative_headline": "Farm Bill Hands Democrats a Two-Year Delay on SNAP Reforms",
+      "liberal_headline": "Farm Bill Shields Food Aid From GOP Cost Shift, For Now",
+      "poll_question": "Should states start paying a share of SNAP benefits on the original schedule?",
+      "poll_option1_label": "Enforce Reforms",
+      "poll_option1_desc": "States should share SNAP costs now to curb waste and spending.",
+      "poll_option2_label": "Delay the Shift",
+      "poll_option2_desc": "Pushing costs onto states risks cutting food aid for families.",
+      "pexels_search_terms": "farm field tractor grocery",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The 92-7 vote shows the divide is narrow, and the candidate itself found no named right-leaning outlet covering it heavily."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Smart Dealmaking or Arming a Rival? Washington Splits Over Selling More Chips to China",
+      "slug": "china-chip-export-controls-trump-xi",
+      "category": "tech-ai",
+      "topic_id": "china-ai-chip-export-controls",
+      "topic_keywords": [
+        "export controls",
+        "AI chips",
+        "China",
+        "Nvidia",
+        "Commerce Department"
+      ],
+      "what_happened": "Beijing's readout of the Dec. 15 Trump-Xi dinner has Washington offering to ship more chips to China, while the U.S. reply, relayed through ABC News, was that export rules stand as before. Senate Banking's Dec. 17 hearing put Commerce Secretary Lutnick on the defensive over Nvidia chip sales.",
+      "policy_stakes": "Three bipartisan export-control bills sit stalled in Congress as the White House weighs selling lower-tier chips.",
+      "right_coverage": "A document demand from Republican Sen. Tim Scott now hangs over Commerce, and analyst Dan Blumenthal on PBS rated Biden's record mixed while urging tougher laws; no Fox or WSJ piece surfaced in my searches.",
+      "left_coverage": "PBS NewsHour aired former Commerce Secretary Raimondo's charge that Lutnick unwound Biden-era controls, and ABC stressed the lack of any White House readout.",
+      "exclusion_check": "The selection rests on export-control policy and pending bills, not the personal allegations surrounding the Nvidia probe.",
+      "evidence_urls": [
+        "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+        "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+        "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+        "https://thefacts.com/news-roundup-for-dec-18-2026/article_a399abcd-e823-41df-bd5c-646b67ae227b.html"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 30
+      },
+      "conservative_headline": "Trump Keeps Elite Chips Home While Opening Markets for American Tech",
+      "liberal_headline": "Trump Floats More Chip Sales to Beijing as Congress Demands Tighter Controls",
+      "poll_question": "Should the U.S. allow more sales of lower-tier chips to China?",
+      "poll_option1_label": "Sell Smartly",
+      "poll_option1_desc": "Selling older chips boosts U.S. firms and keeps leverage over China.",
+      "poll_option2_label": "Tighten Controls",
+      "poll_option2_desc": "Any chip sales risk fueling China's military and AI ambitions.",
+      "pexels_search_terms": "semiconductor chip circuit board",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The core story rests on conflicting readouts of a dinner and the dispute is largely bipartisan, with no confirmed heavy right-leaning coverage."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Leverage That Works or a Tax on Car Buyers? 50% Canada Auto Tariff Looms for Jan. 1",
+      "slug": "canada-auto-tariffs-january-deadline",
+      "category": "trade-tariffs",
+      "topic_id": "canada-auto-tariffs-50-percent",
+      "topic_keywords": [
+        "tariffs",
+        "Canada",
+        "autos",
+        "Carney",
+        "trade deal"
+      ],
+      "what_happened": "A possible reprieve from the Jan. 1 jump to 50% tariffs on Canadian vehicles surfaced Dec. 17, when Ambassador Pete Hoekstra tied any delay to progress in talks. Canada's prime minister keeps refusing a bad deal just to dodge the increase.",
+      "policy_stakes": "The duty on Canadian cars, trucks and auto parts would reach 50% under the threat, twice today's 25% rate.",
+      "right_coverage": "The administration's case, voiced by Trump and Hoekstra, is that Canada takes advantage of the U.S. and must treat the threat as real; I found no named conservative outlet's take.",
+      "left_coverage": "Alternet portrays Carney as standing firm against pressure tactics at the president's own resort.",
+      "exclusion_check": "This is a dated tariff decision with direct price and jobs effects, not a personality feud.",
+      "evidence_urls": [
+        "https://www.chron.com/news/world/article/trump-could-delay-50-tariffs-on-canadian-22586513.php",
+        "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/",
+        "https://www.alternet.org/carney-trump-g20/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 28
+      },
+      "conservative_headline": "Trump Holds Firm on Canada: Fair Deal or 50% Auto Tariffs",
+      "liberal_headline": "Trump's Tariff Threat Risks Higher Car Prices as Canada Refuses to Fold",
+      "poll_question": "Should the U.S. double auto tariffs on Canada if no deal is reached?",
+      "poll_option1_label": "Use the Leverage",
+      "poll_option1_desc": "Tariff pressure is how America wins fairer trade terms.",
+      "poll_option2_label": "Drop the Threat",
+      "poll_option2_desc": "Higher tariffs raise car prices and hurt American autoworkers.",
+      "pexels_search_terms": "car factory border trucks",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Right-side coverage is unverified, with only an Alternet piece on the left, so the story is not shown to be covered heavily by both sides."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Inflation Fighter or Growth Killer? Warsh's Fed Keeps Hiking as White House Demands Cuts",
+      "slug": "fed-rate-hikes-warsh-white-house-pressure",
+      "category": "fed-rates",
+      "topic_id": "fed-rate-hikes-independence",
+      "topic_keywords": [
+        "Federal Reserve",
+        "interest rates",
+        "Kevin Warsh",
+        "mortgage rates",
+        "inflation"
+      ],
+      "what_happened": "Presidential frustration with the Fed's rate increases resurfaced on Dec. 17, this time aimed at Chair Kevin Warsh by name. The federal funds range had climbed to 4.00%-4.25% on Dec. 9 by a 12-0 vote, and Freddie Mac's weekly survey put the 30-year mortgage average at 7.15%.",
+      "policy_stakes": "Borrowing costs and Fed independence are both in play, with markets betting on two more quarter-point hikes in 2027.",
+      "right_coverage": "Fox Business headlined the complaint that Warsh will not take on his board, and populist site Dissenter says Main Street pays for the hikes.",
+      "left_coverage": "An op-ed carried by The Korea Times credits Warsh for raising rates despite White House demands; I did not verify CNN or NPR coverage.",
+      "exclusion_check": "The story is the rate path and central-bank independence, anchored in a formal Fed vote, though the newest hook is a presidential remark.",
+      "evidence_urls": [
+        "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
+        "https://premarketdaily.com/2026/12/12/fed-holds-the-wheel-at-4-25-as-the-jobs-market-cracks-beneath-it/",
+        "https://dissenter.com/economy/trump-calls-out-feds-warsh-after-rate-hike-disappointed",
+        "https://koreatimes.co.kr/opinion/20261217/credit-fed-chair-kevin-warsh-for-defying-donald-trumps-interest-rate-bluster"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 6,
+        "reader_stakes": 8,
+        "total": 28
+      },
+      "conservative_headline": "Fed Hikes Again While Homebuyers Are Squeezed by 7% Mortgages",
+      "liberal_headline": "Fed Holds the Line on Inflation Despite White House Pressure Campaign",
+      "poll_question": "Should the Fed keep raising rates while inflation runs above target?",
+      "poll_option1_label": "Cut Rates",
+      "poll_option1_desc": "High rates are choking housing and growth.",
+      "poll_option2_label": "Stay Independent",
+      "poll_option2_desc": "The Fed must fight inflation free of political pressure.",
+      "pexels_search_terms": "federal reserve building mortgage",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "A 12-0 Fed vote and thin, unverified left coverage (a Korea Times op-ed) suggest the story is mostly a presidential complaint rather than a broadly covered two-sided divide."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Accountability or Political Prosecution? Minnesota Charges a Federal Agent With Murder",
+      "slug": "minnesota-charges-border-patrol-agent-federal-immunity",
+      "category": "agency-power",
+      "topic_id": "state-prosecution-federal-agents",
+      "topic_keywords": [
+        "Supremacy Clause",
+        "Border Patrol",
+        "Minnesota",
+        "federal immunity",
+        "Hennepin County"
+      ],
+      "what_happened": "Two second-degree murder counts filed Dec. 15 in Hennepin County target the Border Patrol agent accused of shooting Alex Pretti, and the summons was still unanswered in later reports. A promise to fight such local prosecutions came from the acting deputy attorney general.",
+      "policy_stakes": "The case tests whether a state can try a federal officer for on-duty conduct once removal to federal court and immunity claims come into play.",
+      "right_coverage": "Fox News brought on Jonathan Turley to weigh the legal implications, and former Border Patrol official Greg Bovino praised the agent as a hero.",
+      "left_coverage": "MS NOW foregrounded Attorney General Keith Ellison's blame of the president and his obstruction claim, and PBS NewsHour interviewed the charging prosecutor.",
+      "exclusion_check": "The item concerns state power to prosecute federal officers, a structural legal fight separate from the Houston sanctuary lawsuit, though the charges are three days old.",
+      "evidence_urls": [
+        "https://www.startribune.com/pretti-murder-charges/601945185",
+        "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
+        "https://www.ms.now/news/minnesota-federal-agent-murder-charge-alex-pretti",
+        "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 9,
+        "freshness": 6,
+        "reader_stakes": 5,
+        "total": 27
+      },
+      "conservative_headline": "Minnesota Prosecutor Targets Federal Agent for Doing His Job",
+      "liberal_headline": "Minnesota Seeks Justice After Federal Agent Shot Disarmed Nurse",
+      "poll_question": "Should states be able to prosecute federal agents for on-duty shootings?",
+      "poll_option1_label": "Federal Jurisdiction",
+      "poll_option1_desc": "Local prosecutors should not second-guess federal officers enforcing federal law.",
+      "poll_option2_label": "State Accountability",
+      "poll_option2_desc": "No officer is above state criminal law when someone is killed.",
+      "pexels_search_terms": "courthouse gavel law enforcement",
+      "review": {
+        "verdict": "PASS",
+        "reason": "State prosecution of a federal agent raises a major federalism and immunity question, with Fox and MS NOW both covering it from opposing angles."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Clearing the Backlog or Cutting Due Process? Judge Halts Faster Deportation Appeals",
+      "slug": "judge-blocks-deportation-appeals-overhaul",
+      "category": "immigration",
+      "topic_id": "bia-deportation-appeals-rule",
+      "topic_keywords": [
+        "Board of Immigration Appeals",
+        "deportation",
+        "due process",
+        "Judge Moss",
+        "Justice Department"
+      ],
+      "what_happened": "Most of the Justice Department's deportation-appeals overhaul was frozen late Dec. 16, a day before its effective date, by Judge Randolph Moss. The 10-day filing deadline failed arbitrary-and-capricious review, leaving the 30-day window in place.",
+      "policy_stakes": "How quickly removal orders become final, and how much appellate review immigrants receive, depends on the rule.",
+      "right_coverage": "No conservative write-up surfaced in my searches; the administration's stated goal is speeding up deportation appeals.",
+      "left_coverage": "Advocacy groups HIAS and Democracy Forward hail the order as a shield against wrongful deportation.",
+      "exclusion_check": "This is a court ruling on a federal regulation with a genuine speed-versus-due-process split, but right-side coverage is unverified.",
+      "evidence_urls": [
+        "https://news.bloomberglaw.com/daily-labor-report/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge",
+        "https://www.socialnews.xyz/2026/12/17/us-court-blocks-trumps-immigration-appeal-curbs/",
+        "https://hias.org/statements/federal-court-blocks-trump-rule-would-fast-track-deportations/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 26
+      },
+      "conservative_headline": "Obama-Appointed Judge Blocks Plan to Speed Up Deportation Appeals",
+      "liberal_headline": "Court Stops Rule That Would Have Gutted Immigrants' Right to Appeal",
+      "poll_question": "Should deportation appeal deadlines be cut from 30 days to 10?",
+      "poll_option1_label": "Speed It Up",
+      "poll_option1_desc": "Faster appeals clear backlogs and stop endless delay tactics.",
+      "poll_option2_label": "Protect Appeals",
+      "poll_option2_desc": "Ten days is too short for a fair hearing.",
+      "pexels_search_terms": "immigration court judge documents",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No conservative coverage was found, so the claim of heavy coverage from both sides is unconfirmed."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Ending Racial Line-Drawing or Erasing Black Voters' Win? Justices Toss Alabama Map Ruling",
+      "slug": "supreme-court-vacates-alabama-map-ruling",
+      "category": "elections-redistricting",
+      "topic_id": "alabama-congressional-map-vra",
+      "topic_keywords": [
+        "Alabama",
+        "redistricting",
+        "Voting Rights Act",
+        "Supreme Court",
+        "Callais"
+      ],
+      "what_happened": "Alabama no longer faces a standing federal ruling that its congressional map intentionally discriminates against Black voters, after a Dec. 16 Supreme Court order. The unexplained order carried one noted dissent, from Justice Jackson, and lower courts get the fight back next.",
+      "policy_stakes": "The dispute shows how much room remains for race-based map challenges after April's ruling weakening the Voting Rights Act.",
+      "right_coverage": "The Washington Times carried the AP account, and site The Intelligent headlined the order as reining in overreach on Alabama maps.",
+      "left_coverage": "The Democratic-aligned National Redistricting Foundation pledged to keep pressing for fair representation, and Alabama Reporter led with Jackson's objection to the vacatur.",
+      "exclusion_check": "This is a Supreme Court action on election maps and voting-rights law, with no personal angle.",
+      "evidence_urls": [
+        "https://www.washingtontimes.com/news/2026/dec/16/supreme-court-tosses-lower-court-finding-alabama-map-discriminates/",
+        "https://www.alreporter.com/2026/12/17/supreme-court-tosses-ruling-against-alabamas-congressional-map-dismisses-state-appeal",
+        "https://sjvsun.com/u-s/supreme-court-tosses-ruling-against-alabama-republicans-in-redistricting-fight/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "Supreme Court Wipes Out Ruling Against Alabama's Congressional Map",
+      "liberal_headline": "Justices Erase Finding of Intentional Discrimination Without Explanation",
+      "poll_question": "Should courts require majority-Black districts to protect minority voting power?",
+      "poll_option1_label": "Race-Neutral Maps",
+      "poll_option1_desc": "Legislatures should draw districts without sorting voters by race.",
+      "poll_option2_label": "Protect Representation",
+      "poll_option2_desc": "Courts must stop maps that dilute Black voting strength.",
+      "pexels_search_terms": "voting booth ballot map",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A Supreme Court order on Alabama's congressional map and Voting Rights Act law is covered by both sides with different framings, and reasonable people disagree."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Guardrails or Innovation Tax? House Democrats Unveil an AI Bill of Rights",
+      "slug": "house-democrats-ai-bill-of-rights",
+      "category": "tech-ai",
+      "topic_id": "democrats-ai-bill-of-rights",
+      "topic_keywords": [
+        "AI regulation",
+        "Jeffries",
+        "frontier models",
+        "data centers",
+        "120th Congress"
+      ],
+      "what_happened": "House Democrats' 10-point AI Bill of Rights debuted Dec. 16 as their regulatory blueprint for the incoming majority. A floor vote on a matching resolution is promised early in the 120th Congress.",
+      "policy_stakes": "Mandatory controls on risky AI models, data-center protections for communities and child-safety rules top the agenda it sets for 2027.",
+      "right_coverage": "Breitbart ran the UPI account of the rollout, and Republican Energy and Commerce Chair Guthrie resisted a new joint AI committee.",
+      "left_coverage": "Roll Call relayed Rep. Ted Lieu's charge that the administration and House Republicans let the AI industry run wild.",
+      "exclusion_check": "It is a legislative agenda with a real regulate-versus-innovate split, though the framework itself is non-binding.",
+      "evidence_urls": [
+        "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+        "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+        "https://www.breitbart.com/news/democrats-introduce-ai-bill-of-rights-to-guide-next-congress/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 6,
+        "total": 24
+      },
+      "conservative_headline": "Democrats Plot Sweeping AI Regulations That Could Slow American Innovation",
+      "liberal_headline": "Democrats Vow to Put People Over Machines With AI Bill of Rights",
+      "poll_question": "Should Congress impose binding safety rules on advanced AI developers?",
+      "poll_option1_label": "Let Innovation Lead",
+      "poll_option1_desc": "Heavy rules would slow American AI and help China.",
+      "poll_option2_label": "Set Guardrails",
+      "poll_option2_desc": "AI needs enforceable safety, jobs and child protections now.",
+      "pexels_search_terms": "artificial intelligence congress technology",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The Democratic AI framework is non-binding and has little right-leaning coverage beyond a wire rewrite, so it is not a heavily covered two-sided fight."
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Fraud Prevention or Coverage Barrier? New ID Checks Force an Obamacare Deadline Extension",
+      "slug": "aca-enrollment-extension-identity-verification",
+      "category": "healthcare",
+      "topic_id": "aca-identity-verification-enrollment",
+      "topic_keywords": [
+        "Affordable Care Act",
+        "open enrollment",
+        "identity verification",
+        "CMS",
+        "HealthCare.gov"
+      ],
+      "what_happened": "HealthCare.gov shoppers got until Dec. 22, a week past the original Dec. 15 cutoff, to sign up for Jan. 1 coverage. Brokers, insurers and lawmakers had blamed new identity-verification steps for stalled applications.",
+      "policy_stakes": "The fight is whether tighter identity checks protect the marketplace or lock eligible people out, with enrollment already down by nearly 3 million after subsidies expired.",
+      "right_coverage": "No conservative write-up surfaced in my searches; the administration's own framing is a routine extension that CMS announced on X.",
+      "left_coverage": "KFF Health News reporting, carried by CBS and WLRN, stresses weeks of verification hurdles, and Rep. Kathy Castor claims credit for pushing the extension.",
+      "exclusion_check": "This is an administrative rule affecting coverage access with a real integrity-versus-access split, but right-side coverage is unverified.",
+      "evidence_urls": [
+        "https://cbsnews.com/news/aca-open-enrollment-deadlines-extended-id-verification",
+        "https://www.wlrn.org/health/2026-12-16/aca-enrollment-deadline-extended-to-dec-22-for-coverage-beginning-jan-1"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 4,
+        "freshness": 7,
+        "reader_stakes": 7,
+        "total": 24
+      },
+      "conservative_headline": "Administration Gives Extra Week as New Checks Guard Obamacare Against Fraud",
+      "liberal_headline": "New ID Hurdles Block Obamacare Sign-Ups, Forcing Last-Minute Extension",
+      "poll_question": "Should ACA applicants face stricter identity verification before enrolling?",
+      "poll_option1_label": "Verify First",
+      "poll_option1_desc": "Strict ID checks stop fraud and protect taxpayer subsidies.",
+      "poll_option2_label": "Ease Access",
+      "poll_option2_desc": "Extra hurdles keep eligible families from getting covered.",
+      "pexels_search_terms": "health insurance enrollment laptop",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "A routine enrollment deadline extension with no conservative coverage found is not a heavily covered two-sided dispute."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 384.9,
+    "input_tokens": 389647,
+    "output_tokens": 40622
+  }
+}
