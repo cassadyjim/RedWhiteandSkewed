@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-19",
+  "email_sent_at": "2026-12-19T07:42:02.548484",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Check on an Unauthorized War or Tying the Military's Hands? Iran Limits Stall the $1.15 Trillion Defense Bill",
+      "slug": "iran-war-limits-stall-defense-bill",
+      "category": "foreign-policy-war",
+      "topic_id": "ndaa-iran-war-restrictions",
+      "topic_keywords": [
+        "NDAA",
+        "Iran war",
+        "war powers",
+        "Duckworth amendment",
+        "defense spending"
+      ],
+      "what_happened": "After the House voted down the negotiated $1.15 trillion defense bill on Dec. 16, senators spent Dec. 18 weighing a slimmed-down version or a floor vote paired with Sen. Duckworth's limits on offensive Iran operations. Trump said the same day that the bill must let the military complete its Iran campaign, having earlier floated a veto of any restrictions.",
+      "policy_stakes": "At stake are the annual defense authorization, a 65-year streak of passing it, and whether Congress can use it to restrict an undeclared war.",
+      "right_coverage": "Fox News has tracked the House's repeated war-powers votes as bids to limit Trump's authority, while the president calls the bill essential to finishing the Iran campaign.",
+      "left_coverage": "MS NOW spotlights Democrats such as Warren and Duckworth refusing any defense bill that lacks Iran war limits.",
+      "exclusion_check": "This is a live legislative fight over war funding and constitutional war powers, not a personal attack or gaffe.",
+      "evidence_urls": [
+        "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
+        "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/",
+        "https://www.washingtonsun.com/congress/senators-eye-new-path-to-rescue-defense-bill",
+        "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 9,
+        "freshness": 8,
+        "reader_stakes": 8,
+        "total": 34
+      },
+      "conservative_headline": "Democrats Hold Troop Pay Raise Hostage to Handcuff Trump on Iran",
+      "liberal_headline": "Democrats Refuse to Write Blank Check for Trump's Unauthorized Iran War",
+      "poll_question": "Should the defense bill restrict funding for offensive operations against Iran?",
+      "poll_option1_label": "No Restrictions",
+      "poll_option1_desc": "Pass the defense bill clean and let the commander in chief finish the mission.",
+      "poll_option2_label": "Add Limits",
+      "poll_option2_desc": "No more war money unless Congress votes to authorize the conflict.",
+      "pexels_search_terms": "US Capitol military aircraft carrier",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A live fight over the defense bill and war powers, covered heavily by both Fox and MS NOW with clearly different framings."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Lawful Deportation Staging or Detention Beyond the Law? Judge Bars Holding Migrants at Guantanamo",
+      "slug": "judge-bars-guantanamo-migrant-detention",
+      "category": "immigration",
+      "topic_id": "guantanamo-migrant-detention",
+      "topic_keywords": [
+        "Guantanamo Bay",
+        "ICE detention",
+        "Immigration and Nationality Act",
+        "Judge Sooknanan",
+        "deportation"
+      ],
+      "what_happened": "U.S. District Judge Sparkle Sooknanan on Dec. 18 struck down the DHS policy of sending immigration detainees to Guantanamo Bay before deportation. Her 80-page opinion found no detention authority outside U.S. territory under immigration law and faulted DHS for never justifying the cost over domestic facilities.",
+      "policy_stakes": "The ruling decides whether the executive branch can run civil immigration detention offshore and how much courts can police the cost and reasoning behind it.",
+      "right_coverage": "Gateway Pundit is casting this week's D.C. district court immigration rulings as activist judges obstructing deportations; I did not find a right-leaning piece on the Guantanamo ruling itself.",
+      "left_coverage": "CNN and Alternet present the decision as courts reaffirming limits on executive power over an expensive, largely unused facility.",
+      "exclusion_check": "The story concerns a federal ruling on detention authority, not any individual's character.",
+      "evidence_urls": [
+        "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/",
+        "https://www.yahoo.com/news/us/articles/court-blocks-trump-administration-plan-204954117.html",
+        "https://particle.news/story/federal-judge-blocks-trump-policy-to-hold-ice-detainees-at-guantnamo-bay",
+        "https://www.alternet.org/trump-guantanamo-bay/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 7,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 30
+      },
+      "conservative_headline": "Biden-Appointed Judge Blocks Trump From Using Gitmo to Hold Illegal Immigrants Awaiting Removal",
+      "liberal_headline": "Court Rules Trump's Guantanamo Migrant Detention Scheme Illegal and Wasteful",
+      "poll_question": "Should the government be allowed to hold immigration detainees at Guantanamo Bay?",
+      "poll_option1_label": "Allow It",
+      "poll_option1_desc": "Offshore detention adds capacity and speeds removal of people already ordered deported.",
+      "poll_option2_label": "Ban It",
+      "poll_option2_desc": "Civil detainees belong in U.S. facilities with access to lawyers and courts.",
+      "pexels_search_terms": "detention fence barbed wire courthouse",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No right-leaning outlet was found covering the Guantanamo ruling itself, so the two-sided heavy coverage isn't established."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Vital Spy Tool or Warrantless Snooping on Americans? Section 702 Extension Hits a Senate Wall",
+      "slug": "fisa-702-extension-senate-standoff",
+      "category": "other",
+      "topic_id": "fisa-section-702-renewal",
+      "topic_keywords": [
+        "FISA",
+        "Section 702",
+        "warrant requirement",
+        "surveillance",
+        "Mike Lee"
+      ],
+      "what_happened": "The House voted 333-88 on Dec. 16 for a six-month Section 702 renewal through June 17, 2027, without a warrant requirement. Senate leaders then filed cloture, but Sen. Mike Lee is refusing a time agreement, leaving passage before the holiday break uncertain.",
+      "policy_stakes": "Congress is deciding whether intelligence agencies may keep searching Americans' communications collected under foreign surveillance without first getting a warrant.",
+      "right_coverage": "Daily Caller and Washington Times highlight conservative anger at a late-night 'uniparty' deal with no warrant protections for Americans.",
+      "left_coverage": "Democracy Now calls it a renewal of mass surveillance, while Democrats such as Himes and Raskin defend a short extension as a bridge to reform.",
+      "exclusion_check": "This is a statutory fight over security versus privacy with votes on record, not a personality dispute.",
+      "evidence_urls": [
+        "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+        "https://www.washingtontimes.com/news/2026/dec/16/house-renews-fisa-section-702-spy-tool-june-fate-senate/",
+        "https://dailycaller.com/2026/12/17/swampy-night-congress-sends-controversial-spy-tool-fisa-702-senate/",
+        "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 8,
+        "total": 30
+      },
+      "conservative_headline": "Swamp Extends FISA Spy Powers in Dead of Night With No Warrant Protection for Americans",
+      "liberal_headline": "Congress Poised to Hand Trump Administration Six More Months of Warrantless Surveillance",
+      "poll_question": "Should Section 702 be renewed without a warrant requirement for searching Americans' data?",
+      "poll_option1_label": "Renew As Is",
+      "poll_option1_desc": "Intelligence agencies need fast access to foreign intercepts to stop threats.",
+      "poll_option2_label": "Require Warrants",
+      "poll_option2_desc": "Searching Americans' messages should require a judge's approval first.",
+      "pexels_search_terms": "surveillance server data privacy",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A major Section 702 surveillance vote with both right- and left-leaning outlets covering it and reasonable disagreement over security versus privacy."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Relief for Truckers or Rollback on Clean Air? EPA Finalizes Looser Heavy-Truck Emissions Rule",
+      "slug": "epa-eases-heavy-truck-emissions-rule",
+      "category": "energy-environment",
+      "topic_id": "epa-heavy-truck-nox-rule",
+      "topic_keywords": [
+        "EPA",
+        "Zeldin",
+        "heavy-duty trucks",
+        "NOx emissions",
+        "diesel engines"
+      ],
+      "what_happened": "EPA Administrator Lee Zeldin on Dec. 18 finalized revisions to the 2023 heavy-duty truck emissions rule, cutting extended warranty mandates and delaying longer useful-life requirements to model year 2031. The agency projects $18 billion in savings, up to $6,000 per truck, while saying it keeps nearly 90% of the planned NOx reductions.",
+      "policy_stakes": "The rule resets what truck makers and fleets must spend on pollution controls and how much smog-forming NOx trucks emit through 2055.",
+      "right_coverage": "Zeldin and industry-friendly outlets such as America's News Desk and CCJ lead with the $18 billion in savings and relief for truckers and farmers.",
+      "left_coverage": "The Hill headlines it as loosened pollution rules, and environmental groups warn of higher emissions and public health harm.",
+      "exclusion_check": "This is a final federal regulation with measurable cost and pollution effects, not a manufactured controversy.",
+      "evidence_urls": [
+        "https://finance.yahoo.com/news/us-epa-finalizes-rules-easing-195817134.html",
+        "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
+        "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/",
+        "https://americasnewsdesk.com/trump-epa-finalizes-overhaul-of-biden-era-truck-rules-says-truckers-will-save-18-billion/politics/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 10,
+        "reader_stakes": 7,
+        "total": 30
+      },
+      "conservative_headline": "Trump EPA Scraps Unworkable Biden Truck Mandates, Saving Truckers $18 Billion",
+      "liberal_headline": "Trump EPA Weakens Truck Pollution Rules, Putting Clean Air and Public Health at Risk",
+      "poll_question": "Should the EPA ease Biden-era emissions requirements for heavy trucks?",
+      "poll_option1_label": "Ease Rules",
+      "poll_option1_desc": "Lower truck costs help freight, farmers and consumer prices.",
+      "poll_option2_label": "Keep Rules",
+      "poll_option2_desc": "Strict standards and long warranties protect communities from diesel pollution.",
+      "pexels_search_terms": "semi truck highway exhaust",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A final EPA rule with national cost and health consequences, framed as trucker relief on the right and rollback on the left."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Fraud Crackdown or Political Payback? California Sues Over $2.3 Billion Medicaid Home-Care Freeze",
+      "slug": "california-sues-medicaid-home-care-freeze",
+      "category": "healthcare",
+      "topic_id": "cms-medicaid-deferrals-california",
+      "topic_keywords": [
+        "Medicaid",
+        "CMS",
+        "California",
+        "in-home care",
+        "funding freeze"
+      ],
+      "what_happened": "California Attorney General Rob Bonta sued CMS on Dec. 17 over roughly $2.26 billion in deferred Medicaid payments tied to the state's in-home care program. The suit calls the freeze political retribution, while CMS cites the program's rapid growth as a sign of possible fraud.",
+      "policy_stakes": "Funding for home care serving about 900,000 Californians is on the line, along with how far an administration can withhold money Congress approved.",
+      "right_coverage": "CMS chief Mehmet Oz and the administration frame the deferrals as an anti-fraud crackdown, pointing to 24% spending growth in two years; I did not find coverage from a named right-leaning outlet.",
+      "left_coverage": "KFF Health News' roundup and the Washington Sun foreground the retribution claim against Democratic-led states and the risk to seniors' home care.",
+      "exclusion_check": "The dispute is about federal spending authority and program integrity, not a personal scandal.",
+      "evidence_urls": [
+        "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
+        "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/",
+        "https://washingtonsun.com/legal/california-sues-trump-administration-medicaid-funds",
+        "https://www.modernhealthcare.com/politics-regulation/mh-california-cms-medicaid-funding-lawsuit/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 7,
+        "freshness": 8,
+        "reader_stakes": 7,
+        "total": 29
+      },
+      "conservative_headline": "California Sues to Unlock Billions as Dr. Oz Probes Ballooning Medicaid Home-Care Spending",
+      "liberal_headline": "Trump Administration Holds Seniors' Home Care Hostage to Punish California, Lawsuit Says",
+      "poll_question": "Should CMS be able to freeze a state's Medicaid funds while it investigates suspected fraud?",
+      "poll_option1_label": "Freeze First",
+      "poll_option1_desc": "Taxpayer money should stop flowing until states prove spending is legitimate.",
+      "poll_option2_label": "Pay First",
+      "poll_option2_desc": "Withholding approved funds without proof endangers vulnerable patients and breaks the law.",
+      "pexels_search_terms": "home caregiver elderly patient",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "No named right-leaning outlet coverage was found, and the story rests mainly on administration statements, so the two-sided coverage isn't established."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Fair Burden-Sharing or Gambling With an Alliance? Trump Ties U.S. Troops in Korea to the Trade Gap",
+      "slug": "trump-ties-korea-troops-to-trade-gap",
+      "category": "trade-tariffs",
+      "topic_id": "south-korea-trade-troop-costs",
+      "topic_keywords": [
+        "South Korea",
+        "trade deficit",
+        "troop withdrawal",
+        "cost-sharing",
+        "Lee Jae Myung"
+      ],
+      "what_happened": "At a Dec. 18 Mar-a-Lago summit, Trump pressed President Lee Jae Myung over a $90 billion trade deficit and suggested U.S. troops could leave unless Seoul pays more. No cost-sharing deal emerged, and both governments agreed to keep consulting.",
+      "policy_stakes": "The talks put the roughly 28,500 U.S. troops in Korea, alliance cost-sharing and trade terms with a major partner on the same bargaining table.",
+      "right_coverage": "Fox News headlines the troop-withdrawal threat as leverage over trade and military costs.",
+      "left_coverage": "Democrats such as Sen. Andy Kim call linking troops to trade reckless, and other reports note Trump overstated troop numbers.",
+      "exclusion_check": "The story is the strategic demand made at a summit and its alliance consequences, not an offhand remark.",
+      "evidence_urls": [
+        "https://theprint.in/world/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit/3131010/",
+        "https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258",
+        "https://particle.news/story/trump-tells-south-korea-he-may-withdraw-us-troops-over-trade-and-payment-disputes",
+        "https://urgent.news/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Trump Tells Seoul: Pay Your Fair Share and Fix the $90 Billion Trade Gap",
+      "liberal_headline": "Trump Threatens to Abandon Key Ally, Using U.S. Troops as a Trade Bargaining Chip",
+      "poll_question": "Should the U.S. tie its troop presence in South Korea to trade and cost-sharing concessions?",
+      "poll_option1_label": "Use Leverage",
+      "poll_option1_desc": "Wealthy allies should pay more and trade fairly for American protection.",
+      "poll_option2_label": "Keep Separate",
+      "poll_option2_desc": "Security commitments deter adversaries and should not be traded for economic gains.",
+      "pexels_search_terms": "South Korea US flags soldiers",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A strategic alliance and trade bargaining decision with national consequences, covered by Fox and criticized by Democrats."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Clearing the Backlog or Cutting Off Due Process? Judge Blocks Faster Deportation-Appeal Rules",
+      "slug": "judge-blocks-fast-track-deportation-appeals",
+      "category": "immigration",
+      "topic_id": "bia-appeals-rule",
+      "topic_keywords": [
+        "Board of Immigration Appeals",
+        "deportation appeals",
+        "Judge Moss",
+        "due process",
+        "immigration courts"
+      ],
+      "what_happened": "Judge Randolph Moss late on Dec. 16 blocked core parts of a Justice Department rule that would have cut the deadline for immigration appeals from 30 days to 10 and made summary dismissal the default. The provisions had been due to take effect Dec. 17.",
+      "policy_stakes": "The rule governs how quickly deportation orders become final at a board that received 169,538 appeals in fiscal 2026 and completed 46,374.",
+      "right_coverage": "Gateway Pundit and Just the News portray an Obama-appointed judge again derailing a fix for the appeals backlog.",
+      "left_coverage": "Democracy Now relays Sen. Durbin's charge that immigration courts are being turned into deportation machines that deny people their day in court.",
+      "exclusion_check": "This is a ruling on a federal regulation with a real speed-versus-fairness trade-off, not an attack on a person.",
+      "evidence_urls": [
+        "https://tennesseestar.com/justice/judge-blocks-rules-making-it-harder-for-immigrants-to-appeal-orders-including-deportation/jtnews/2026/12/18/",
+        "https://yournews.com/2026/12/18/7313606/federal-judge-blocks-trump-administrations-effort-to-accelerate-deportation-appeals/",
+        "https://www.thegatewaypundit.com/2026/12/here-we-go-again-obama-appointed-judge-blocks/",
+        "https://democracynow.org/2026/12/17/headlines"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "Obama Judge Blocks Trump Plan to Clear Massive Deportation Appeals Backlog",
+      "liberal_headline": "Judge Halts Trump Rule That Would Have Gutted Immigrants' Right to Appeal",
+      "poll_question": "Should deportation appeals face a 10-day deadline and default dismissal to cut the backlog?",
+      "poll_option1_label": "Speed Up",
+      "poll_option1_desc": "Endless appeals delay removals; tighter deadlines restore a working system.",
+      "poll_option2_label": "Protect Appeals",
+      "poll_option2_desc": "Ten days and automatic dismissal deny a meaningful chance at review.",
+      "pexels_search_terms": "immigration court gavel documents",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A ruling on a federal immigration appeals rule, with right outlets and left outlets framing the speed-versus-due-process trade-off differently."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Consumer Protection or Censoring Pro-Life Speech? California Judge Bars 'Abortion Pill Reversal' Claims",
+      "slug": "california-ruling-abortion-pill-reversal-claims",
+      "category": "abortion-social",
+      "topic_id": "abortion-pill-reversal-speech",
+      "topic_keywords": [
+        "abortion pill reversal",
+        "pregnancy centers",
+        "First Amendment",
+        "Rob Bonta",
+        "mifepristone"
+      ],
+      "what_happened": "An Alameda County judge issued a tentative ruling this week finding two anti-abortion pregnancy center groups made false and misleading claims about abortion pill reversal, with a roughly $1 million fine and limits on the term. Their lawyers said they will appeal once the ruling becomes final in 15 days.",
+      "policy_stakes": "The case tests whether states can regulate nonprofit pregnancy centers' medical claims as commercial speech, a question on which a federal appeals court has gone the other way.",
+      "right_coverage": "Breitbart and Jonathan Turley call the ruling government censorship of pro-life charities and a major free-speech case.",
+      "left_coverage": "AP reporting carried by ABC News leads with the court's finding that reversal claims are false and misleading; I did not check a named left-leaning outlet.",
+      "exclusion_check": "The dispute is a court ruling on speech and medical-advertising law, not a smear of any individual.",
+      "evidence_urls": [
+        "https://abcnews.com/Politics/wireStory/california-judge-rules-anti-abortion-centers-claims-abortion-138981365",
+        "https://www.breitbart.com/politics/2026/12/17/california-judge-to-fine-christian-pro-life-charities-1m-bar-them-from-using-term-abortion-pill-reversal/",
+        "https://jonathanturley.org/2026/12/18/california-judge-fines-pro-life-groups-and-bars-use-of-the-term-abortion-pill-reversals/",
+        "https://www.lifenews.com/2026/12/18/they-say-theyre-pro-choice-but-deny-women-abortion-pill-reversal/"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 8,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "California Judge Fines Christian Charities $1 Million for Telling Women About Abortion Pill Reversal",
+      "liberal_headline": "Court Finds Anti-Abortion Centers Misled Women With Unproven 'Reversal' Claims",
+      "poll_question": "Should states be able to bar pregnancy centers from advertising abortion pill reversal?",
+      "poll_option1_label": "Protected Speech",
+      "poll_option1_desc": "Nonprofits offering a lawful treatment have a First Amendment right to describe it.",
+      "poll_option2_label": "False Advertising",
+      "poll_option2_desc": "States may stop unproven medical claims that mislead patients.",
+      "pexels_search_terms": "courtroom gavel medicine pills",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "A tentative state trial-court ruling, with no verified left-leaning outlet coverage and little evidence of heavy two-sided national coverage."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Race-Neutral Mapmaking Vindicated or Voting Rights Erased? Supreme Court Wipes Out Ruling Against Alabama's Map",
+      "slug": "supreme-court-vacates-alabama-map-ruling",
+      "category": "elections-redistricting",
+      "topic_id": "alabama-congressional-map-vra",
+      "topic_keywords": [
+        "Alabama",
+        "congressional map",
+        "Voting Rights Act",
+        "Callais",
+        "Justice Jackson"
+      ],
+      "what_happened": "The Supreme Court on Dec. 16 vacated a lower-court ruling that had found Alabama's 2023 congressional map racially discriminatory and sent a companion case to the 11th Circuit. Justice Jackson dissented, arguing an expired injunction did not need to be erased.",
+      "policy_stakes": "The order shapes how much force Section 2 of the Voting Rights Act retains after Callais and which maps Alabama can use in future elections.",
+      "right_coverage": "Alabama officials argue Callais confirms the state need not subordinate nonracial priorities to race; I did not check a named right-leaning outlet.",
+      "left_coverage": "Alabama Political Reporter highlights the plaintiffs' mootness argument and Jackson's dissent calling the vacatur unnecessary; I did not check a named left-leaning outlet.",
+      "exclusion_check": "This is a Supreme Court action on redistricting law with a real race-versus-neutrality dispute, not a tabloid item.",
+      "evidence_urls": [
+        "https://www.alreporter.com/2026/12/17/supreme-court-tosses-ruling-against-alabamas-congressional-map-dismisses-state-appeal",
+        "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 5,
+        "reader_stakes": 6,
+        "total": 23
+      },
+      "conservative_headline": "Supreme Court Tosses Ruling That Branded Alabama's Congressional Map Discriminatory",
+      "liberal_headline": "Over Jackson's Dissent, Supreme Court Erases Finding That Alabama Diluted Black Votes",
+      "poll_question": "Should courts require states to consider race to protect minority voting strength in maps?",
+      "poll_option1_label": "Race-Neutral Maps",
+      "poll_option1_desc": "States should draw districts on traditional criteria without racial targets.",
+      "poll_option2_label": "Protect Representation",
+      "poll_option2_desc": "Maps that dilute minority voting power should still be struck down.",
+      "pexels_search_terms": "Supreme Court building voting map",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Neither the right nor the left outlet coverage was verified, so heavy two-sided coverage isn't established."
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Federal Prerogative or End-Run Around the Law? D.C. Sues to Stop a New Year's Eve Vote on Trump's Capital Projects",
+      "slug": "dc-sues-over-new-years-eve-planning-vote",
+      "category": "agency-power",
+      "topic_id": "ncpc-dc-construction-approvals",
+      "topic_keywords": [
+        "National Capital Planning Commission",
+        "District of Columbia",
+        "Brian Schwalb",
+        "federal planning",
+        "construction approvals"
+      ],
+      "what_happened": "D.C. Attorney General Brian Schwalb sued on Dec. 17 to stop a Dec. 31 National Capital Planning Commission meeting set to approve three Trump-backed construction projects. The suit says the commission is skipping legally required review before Democrats gain two seats in January.",
+      "policy_stakes": "The case tests federal versus District control over the capital's development and whether statutory review can be compressed before a change in congressional control.",
+      "right_coverage": "Breitbart reports it as D.C.'s attorney general again taking the administration to court just before the vote on the president's projects.",
+      "left_coverage": "ABC News leads with D.C.'s claim of an unprecedented last-minute push timed before Democrats take over Congress; I did not check a named left-leaning outlet.",
+      "exclusion_check": "The story is about planning law and agency process rather than the president's taste or personality.",
+      "evidence_urls": [
+        "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+        "https://www.breitbart.com/politics/2026/12/18/d-c-attorney-general-sues-trump-administration-over-plan-to-vote-on-construction-projects/",
+        "https://www.fox5dc.com/news/dc-sues-stop-trumps-east-potomac-park-golf-course-plan-other-beautification-projects",
+        "https://spectrumlocalnews.com/us/snplus/politics/2026/12/18/washington-dc-lawsuit-trump-construction"
+      ],
+      "scores": {
+        "policy_impact": 4,
+        "bipartisan_heat": 6,
+        "freshness": 8,
+        "reader_stakes": 3,
+        "total": 21
+      },
+      "conservative_headline": "D.C. Attorney General Sues to Block Trump's Plans to Beautify the Nation's Capital",
+      "liberal_headline": "Trump Tries to Ram Through Capital Makeover on New Year's Eve Before Democrats Take Power",
+      "poll_question": "Should the planning commission vote on the projects before its membership changes in January?",
+      "poll_option1_label": "Vote Now",
+      "poll_option1_desc": "The sitting commission has authority to approve federal projects on its timeline.",
+      "poll_option2_label": "Full Review",
+      "poll_option2_desc": "Major changes to the capital require the normal review and public input.",
+      "pexels_search_terms": "Washington DC monument construction skyline",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "A narrow D.C. planning-process lawsuit with thin, unverified two-sided coverage and limited national policy weight."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 227.1,
+    "input_tokens": 373653,
+    "output_tokens": 24534
+  }
+}
