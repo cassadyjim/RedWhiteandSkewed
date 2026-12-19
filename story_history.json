@@ -2,11 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-04",
-      "slug": "november-layoffs-spike-inflation-fed-rate-hike",
-      "topic": "layoffs inflation Federal Reserve rate hike jobs report"
-    },
-    {
       "date": "2026-12-06",
       "slug": "house-passes-baaja-permitting-reform-bill",
       "topic": "permitting reform BAAJA energy data centers environmental review"
@@ -129,6 +124,21 @@
         "Second Amendment",
         "New Jersey",
         "gun laws"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "iran-war-limits-stall-defense-bill",
+      "topic": "NDAA Iran war war powers Duckworth amendment defense spending",
+      "title": "Check on an Unauthorized War or Tying the Military's Hands? Iran Limits Stall the $1.15 Trillion Defense Bill",
+      "topic_id": "ndaa-iran-war-restrictions",
+      "category": "foreign-policy-war",
+      "keywords": [
+        "NDAA",
+        "Iran war",
+        "war powers",
+        "Duckworth amendment",
+        "defense spending"
       ]
     }
   ]
