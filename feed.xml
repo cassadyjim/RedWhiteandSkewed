@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:12:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:03:05 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Arming an Ally or Dodging Oversight? $7.8 Billion Weapons Package Hits Congress on the Eve of Recess</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-20-israel-arms-sale-congress-review.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-20-israel-arms-sale-congress-review.html</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The State Department notified Congress of nearly $7.8 billion in arms sales to four countries, including billions in heavy bombs and warheads for Israel. The move overrode holds from top Democrats, an | Right: Trump Delivers Bombs to Israel as Democrats Fume Over Lost Veto Power | Left: White House Slips $7 Billion in Bombs Past Congress Before Democrats Take Over</description>
+    <enclosure url="https://images.pexels.com/photos/7016960/pexels-photo-7016960.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Check on an Unauthorized War or Tying the Military's Hands? Iran Limits Stall the $1.15 Trillion Defense Bill</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-19-iran-war-limits-stall-defense-bill.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Tue, 09 Jun 2026 12:00:00 +0000</pubDate>
     <description>President Trump's proposed 250-foot triumphal arch between the Lincoln Memorial and Arlington National Cemetery has received approval from the Commission of Fine Arts, sparking fierce debate over whet | Right: Trump's Magnificent Triumphal Arch Will Honor America's 250th Anniversary in Grand Style | Left: Trump's Massive Vanity Project Threatens Historic Views and Disrespects Arlington National Cemetery</description>
     <enclosure url="https://images.pexels.com/photos/7017151/pexels-photo-7017151.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Fed Independence or Presidential Authority? Trump Pressures Rates Amid Economic Uncertainty</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-08-trump-federal-reserve-interest-rates-independence.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-08-trump-federal-reserve-interest-rates-independence.html</guid>
-    <pubDate>Mon, 08 Jun 2026 12:00:00 +0000</pubDate>
-    <description>President Trump publicly pressures newly sworn-in Federal Reserve Chair Kevin Warsh on interest rates as the central bank prepares for its June policy meeting amid 3.8% inflation. | Right: Trump Right to Oppose Rate Hikes: Strong Economy Doesn't Need Fed Interference | Left: Trump Threatens Fed Independence Again, Pressures New Chair on Interest Rates</description>
-    <enclosure url="https://images.pexels.com/photos/16370876/pexels-photo-16370876.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
