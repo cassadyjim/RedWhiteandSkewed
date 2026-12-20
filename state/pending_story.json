@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-20",
+  "email_sent_at": "2026-12-20T07:54:24.220515",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Arming an Ally or Dodging Oversight? $7.8 Billion Weapons Package Hits Congress on the Eve of Recess",
+      "slug": "israel-arms-sale-congress-review",
+      "category": "foreign-policy-war",
+      "topic_id": "israel-arms-sale-review",
+      "topic_keywords": [
+        "Israel arms sale",
+        "Arms Export Control Act",
+        "congressional review",
+        "State Department",
+        "Meeks Shaheen holds"
+      ],
+      "what_happened": "Israel stands to receive about $6 billion of a 13-case, $7.775 billion weapons package that reached Capitol Hill on Dec. 18. The calendar puts the whole 15-day blocking window ahead of the Jan. 3 Democratic takeover of both chambers.",
+      "policy_stakes": "Forty thousand heavy bombs and the informal committee hold that lets senior lawmakers stall a transfer both hang on the outcome.",
+      "right_coverage": "New York Post coverage, as relayed by Express Gazette, dwells on how little time Democrats have to respond, and the State Department's defense rests on partner self-defense and prior consultation with lawmakers.",
+      "left_coverage": "Coverage in The New York Times and Al Jazeera treats the notification as an end-run around the customary committee sign-off.",
+      "exclusion_check": "This is a formal arms-transfer notification under a review statute, not a personal attack, and it is separate from the Iran-limits defense bill fight.",
+      "evidence_urls": [
+        "https://gvwire.com/2026/12/19/trump-administration-skips-congress-to-advance-7-billion-in-arms-to-israel/",
+        "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+        "https://www.express-gazette.com/us-politics/senior-democrats-denounce-7-7-billion-israel-arms-package-pushed-through-before-recess-298515",
+        "https://www.garoweonline.com/en/news/world/north-america/trump-white-house-accused-of-bypassing-congress-on-7bn-israel-arms-sale"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 6,
+        "total": 32
+      },
+      "conservative_headline": "Trump Delivers Bombs to Israel as Democrats Fume Over Lost Veto Power",
+      "liberal_headline": "White House Slips $7 Billion in Bombs Past Congress Before Democrats Take Over",
+      "poll_question": "Should a president be able to move major arms sales over committee holds?",
+      "poll_option1_label": "Back the Sale",
+      "poll_option1_desc": "Allies at war need weapons fast; the law gives Congress 15 days.",
+      "poll_option2_label": "Restore Review",
+      "poll_option2_desc": "Congress must be able to vet and condition offensive weapons transfers.",
+      "pexels_search_terms": "capitol building military munitions",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A formal arms-transfer notification and congressional review fight with coverage from both sides and genuine disagreement over oversight and aid to Israel."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Security Safeguard or Collective Punishment? State Department Opens the Door to Deporting Somali Refugees",
+      "slug": "somali-refugees-removal-determination",
+      "category": "immigration",
+      "topic_id": "somali-refugee-removals",
+      "topic_keywords": [
+        "Somali refugees",
+        "Rubio determination",
+        "removal proceedings",
+        "Immigration and Nationality Act",
+        "green card backlog"
+      ],
+      "what_happened": "More than 4,400 Somali nationals holding refugee status but no green card became exposed to removal proceedings under a Dec. 18 State Department determination. The legal hook is an Immigration and Nationality Act clause on adverse foreign-policy consequences.",
+      "policy_stakes": "The test is whether one foreign-policy finding can put an entire nationality of admitted refugees into deportation court.",
+      "right_coverage": "Washington Examiner coverage underlines that no one's status ends automatically and DHS merely gains grounds to file cases; the department's stated grounds are terrorism risk and benefits fraud.",
+      "left_coverage": "Trump's history of attacks on Somali Minnesotans anchors the PBS and CBS accounts, and advocates quoted by Reuters call the affected refugees law-abiding victims of green-card backlogs.",
+      "exclusion_check": "The story is a formal legal determination affecting thousands, not a remark or feud, and it is distinct from the Houston sanctuary lawsuit.",
+      "evidence_urls": [
+        "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+        "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+        "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+        "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 5,
+        "total": 30
+      },
+      "conservative_headline": "Rubio Clears DHS to Remove Somali Refugees Who Never Became Permanent Residents",
+      "liberal_headline": "Administration Targets Vetted Somali Refugees Stuck in Its Own Green-Card Backlog",
+      "poll_question": "Should refugees without green cards be removable on foreign-policy grounds?",
+      "poll_option1_label": "Enforce Removal",
+      "poll_option1_desc": "Refugee status is conditional; security and fraud concerns justify removal cases.",
+      "poll_option2_label": "Protect Refugees",
+      "poll_option2_desc": "Vetted refugees should not be deported by nationality without individual cause.",
+      "pexels_search_terms": "immigration court refugees documents",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A concrete State Department legal determination on deporting refugees, with both sides covering it and reasonable disagreement over security versus fairness."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Vital Spy Tool or Warrantless Snooping? Section 702 Renewal Stalls in the Senate's Final Days",
+      "slug": "fisa-section-702-senate-extension",
+      "category": "other",
+      "topic_id": "fisa-702-renewal",
+      "topic_keywords": [
+        "FISA Section 702",
+        "warrant requirement",
+        "surveillance",
+        "Mike Lee",
+        "Senate cloture"
+      ],
+      "what_happened": "Sixty Senate votes and a pledged blockade from Utah Republican Mike Lee stand between the House's six-month Section 702 renewal and the president's desk. No FISA roll call came during the Dec. 19 Saturday session, where nine other items held earlier places in the floor queue.",
+      "policy_stakes": "June 17, 2027 would become the new sunset for a spy power whose critics want a warrant before agents search Americans' data.",
+      "right_coverage": "Fox News plays up the reversal from Trump's 2024 call to kill FISA, the Biggs-Jayapal warrant coalition and Tom Cotton's plea for a longer renewal.",
+      "left_coverage": "CBS News tracks the 43 Democrats who voted no, while a 2028 horizon for warrantless collection is the Brennan Center's worry.",
+      "exclusion_check": "A live statutory renewal with a genuine security-versus-privacy split, though the divide cuts across both parties rather than cleanly left-right.",
+      "evidence_urls": [
+        "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+        "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+        "https://www.washingtontimes.com/news/2026/dec/16/house-renews-fisa-section-702-spy-tool-june-fate-senate/",
+        "https://www.latintimes.com/senate-confirms-texas-judge-saturday-session-while-fisa-extension-hits-60-vote-wall-603137"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 6,
+        "freshness": 8,
+        "reader_stakes": 8,
+        "total": 30
+      },
+      "conservative_headline": "Trump Team Fights to Save Spy Law He Once Vowed to Kill as Lee Digs In",
+      "liberal_headline": "Senate Races to Extend Warrantless Surveillance With No New Privacy Protections",
+      "poll_question": "Should Section 702 be renewed without a warrant requirement?",
+      "poll_option1_label": "Renew Now",
+      "poll_option1_desc": "Intelligence agencies need uninterrupted foreign surveillance to stop threats.",
+      "poll_option2_label": "Require Warrants",
+      "poll_option2_desc": "No searches of Americans' communications without a judge's approval.",
+      "pexels_search_terms": "surveillance data server privacy",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A live statutory renewal of Section 702 with heavy coverage from both sides and a real security-versus-privacy debate, even though the split cuts across parties."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Taming Inflation or Choking Growth? The Fed Eyes a January Hike as Payrolls Shrink",
+      "slug": "fed-january-rate-hike-warsh",
+      "category": "fed-rates",
+      "topic_id": "fed-rate-hikes-2027",
+      "topic_keywords": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "interest rates",
+        "inflation",
+        "Fed independence"
+      ],
+      "what_happened": "A January Fed increase carries about 84% odds in futures markets after the unanimous Dec. 9 quarter-point move, and the president's Dec. 17 verdict on Chair Kevin Warsh was disappointment. A 6,000-job November contraction sits beside a 4.0% jobless rate in the latest labor data.",
+      "policy_stakes": "Borrowers face a policy rate that officials' median forecast has at 4.6% by the end of 2027.",
+      "right_coverage": "Fox Business leads with Trump's argument that cheaper credit would tame prices and help housing, and a milder tone than the Powell-era attacks is the New York Post's angle.",
+      "left_coverage": "NBC News reads the 12-0 vote as a rebuke of presidential pressure, and Reuters analysis stresses that oversight gavels pass next month to the Democrats who fought Warsh's confirmation.",
+      "exclusion_check": "The item concerns the path of interest rates and central-bank independence, with the president's comment only as context.",
+      "evidence_urls": [
+        "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board",
+        "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+        "https://www.financialmarkets.com/article/trump-says-he-is-disappointed-so-far-in-warsh-a-week-after-the-feds-unanimous-hi",
+        "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-exposes-trumps-111837072.html"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 6,
+        "reader_stakes": 8,
+        "total": 29
+      },
+      "conservative_headline": "Trump: Fed Is Smothering a Booming Economy With Needless Rate Hikes",
+      "liberal_headline": "Fed Defies Trump's Pressure Campaign, Signals More Hikes to Fight Inflation",
+      "poll_question": "Should the Fed raise rates again in January?",
+      "poll_option1_label": "Hold or Cut",
+      "poll_option1_desc": "Jobs are weakening; higher rates punish homebuyers and small business.",
+      "poll_option2_label": "Keep Hiking",
+      "poll_option2_desc": "Inflation near 4% demands an independent Fed that finishes the job.",
+      "pexels_search_terms": "federal reserve building interest rates",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Fed rate policy and central-bank independence are covered heavily by both sides with different framings, and the president's remark is only context."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Protecting Kids or Overriding Parents? Ohio's High Court Upholds Ban on Transition Drugs for Minors",
+      "slug": "ohio-supreme-court-hb68-ruling",
+      "category": "abortion-social",
+      "topic_id": "ohio-hb68-youth-transition-ban",
+      "topic_keywords": [
+        "Ohio Supreme Court",
+        "House Bill 68",
+        "puberty blockers",
+        "gender-affirming care",
+        "ACLU of Ohio"
+      ],
+      "what_happened": "Ohio minors remain barred from puberty blockers and cross-sex hormones for gender transition after a 6-1 state Supreme Court decision on Dec. 19. Two families represented by the ACLU of Ohio lose the 2025 appellate victory that had found the law unconstitutional.",
+      "policy_stakes": "The majority's reasoning leaves the definition of lawful health care to the legislature, a template other states with similar bans can cite.",
+      "right_coverage": "Conservative wire SRN News ran the Reuters account under the gender-transition-drugs label, and the statute's official title is the Saving Ohio Adolescents From Experimentation Act.",
+      "left_coverage": "PBS NewsHour uses the term gender-affirming care and carries the ACLU's argument for leaving the choice to families and physicians rather than politicians.",
+      "exclusion_check": "A state supreme court ruling on a statute in a nationally contested policy area, not a personal controversy.",
+      "evidence_urls": [
+        "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+        "https://www.yahoo.com/news/politics/articles/ohio-supreme-court-upholds-ban-174021670.html",
+        "https://www.wcpo.com/news/state/state-ohio/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth",
+        "https://srnnews.com/ohio-supreme-court-upholds-ban-on-gender-transition-drugs-for-minors"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 4,
+        "total": 28
+      },
+      "conservative_headline": "Ohio Supreme Court Upholds Law Shielding Minors From Gender-Transition Drugs",
+      "liberal_headline": "Ohio Court Strips Trans Youth and Their Parents of Access to Care",
+      "poll_question": "Who should decide on transition medication for minors?",
+      "poll_option1_label": "State Limits",
+      "poll_option1_desc": "Legislatures may bar irreversible treatments for children until adulthood.",
+      "poll_option2_label": "Families Decide",
+      "poll_option2_desc": "Parents and doctors, not lawmakers, should make medical decisions.",
+      "pexels_search_terms": "courthouse gavel ohio statehouse",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A state supreme court ruling on a contested policy area, with both sides covering it and framing it differently."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Bipartisan Breakthrough or Punt on Food Aid? Farm Bill Delays the SNAP Cost Shift to States",
+      "slug": "farm-bill-snap-cost-shift-delay",
+      "category": "taxes-budget",
+      "topic_id": "farm-bill-snap-cost-share",
+      "topic_keywords": [
+        "farm bill",
+        "SNAP",
+        "state cost sharing",
+        "food assistance",
+        "One Big Beautiful Bill"
+      ],
+      "what_happened": "An 88-9 Senate tally on Dec. 18 completed passage of the first new farm bill since 2018, a week after a 376-43 House vote. States gain two extra years, until October 2029, before owing any share of SNAP benefit costs.",
+      "policy_stakes": "Who pays for food aid is deferred, not settled: nearly 6 million people projected to lose benefits under the 2025 law get no relief from this bill.",
+      "right_coverage": "The White House label is 'bipartisan victory' and year-round E15 fuel sales ride along; my searches surfaced no dedicated right-outlet piece.",
+      "left_coverage": "NPR describes the two-year delay as a major concession won by Democrats, and NBC quotes Jeffries on protecting benefits for almost 30 million people.",
+      "exclusion_check": "A real fork over federal versus state funding of food aid sits under the lopsided vote, though partisan heat is lower than for the stories above.",
+      "evidence_urls": [
+        "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+        "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+        "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature",
+        "https://www.ktvh.com/politics/congress/congress-passes-farm-bill-delaying-snap-changes-sends-legislation-to-trump"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 4,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 28
+      },
+      "conservative_headline": "Trump to Sign First Farm Bill in Eight Years, a Win for Farmers and Cheaper Fuel",
+      "liberal_headline": "Democrats Force Two-Year Delay of GOP's SNAP Cost Shift, but Cuts Remain",
+      "poll_question": "Should states have to pay part of SNAP benefit costs?",
+      "poll_option1_label": "States Share",
+      "poll_option1_desc": "Cost sharing pushes states to cut payment errors and waste.",
+      "poll_option2_label": "Federal Funding",
+      "poll_option2_desc": "Shifting costs will force states to cut eligible families from food aid.",
+      "pexels_search_terms": "farm field grocery food assistance",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The farm bill passed with large bipartisan majorities, partisan heat is low, and no right-outlet coverage was found, so heavy coverage from both sides is not established."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Fair Burden-Sharing or Alliance for Sale? Trump Ties U.S. Troops in Korea to the Trade Gap",
+      "slug": "south-korea-troops-trade-deficit",
+      "category": "trade-tariffs",
+      "topic_id": "korea-troops-trade-linkage",
+      "topic_keywords": [
+        "South Korea",
+        "trade deficit",
+        "U.S. troops",
+        "burden sharing",
+        "Lee Jae Myung"
+      ],
+      "what_happened": "A troop-withdrawal threat tied to host-nation payments and the bilateral trade imbalance preceded the Dec. 18 Mar-a-Lago summit with President Lee Jae Myung. Further consultations are the only agreed outcome in Seoul's account.",
+      "policy_stakes": "Roughly 28,500 U.S. troops and a $90 billion trade gap are now bargaining chips in one negotiation.",
+      "right_coverage": "No right-outlet article surfaced in my search; the administration's burden-sharing case rests on the 'free military' complaint.",
+      "left_coverage": "No clearly left outlet surfaced either; Reuters copy stresses the pressure on a key ally, and Korea Herald analysis sees the trade-security link as the summit's weightiest shift.",
+      "exclusion_check": "The story is a negotiating strategy linking force posture to trade, not a gaffe, but partisan-outlet coverage is unverified.",
+      "evidence_urls": [
+        "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+        "https://www.usnews.com/news/top-news/articles/2026-12-18/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+        "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "https://koreaherald.com/article/10975108"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 26
+      },
+      "conservative_headline": "Trump Tells Seoul: Pay Your Share and Fix the $90 Billion Trade Gap",
+      "liberal_headline": "Trump Threatens to Abandon Key Asian Ally Over Trade Numbers",
+      "poll_question": "Should U.S. troop commitments be tied to trade balances?",
+      "poll_option1_label": "Use Leverage",
+      "poll_option1_desc": "Wealthy allies should pay more and trade fairly for U.S. protection.",
+      "poll_option2_label": "Keep Them Separate",
+      "poll_option2_desc": "Bargaining with deterrence weakens alliances and emboldens adversaries.",
+      "pexels_search_terms": "south korea us military trade",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Partisan coverage on both sides is unverified, and the outcome is only further consultations."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "One National Standard or Fifty State Watchdogs? The AI Rules Fight Heads to a New Congress",
+      "slug": "ai-regulation-preemption-fight",
+      "category": "tech-ai",
+      "topic_id": "ai-state-preemption",
+      "topic_keywords": [
+        "AI regulation",
+        "state preemption",
+        "Schumer",
+        "state attorneys general",
+        "frontier AI lawsuit"
+      ],
+      "what_happened": "AI guardrails top the agenda that Majority Leader-elect Chuck Schumer has set for the incoming Congress, per a Dec. 18 report. A Dec. 16 lawsuit by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire seeks a court-ordered pause on new high-risk AI systems pending independent safety verification.",
+      "policy_stakes": "With 181 state AI laws passed in 40 states this year, the core question is whether a federal standard overrides them.",
+      "right_coverage": "Treasury Secretary Bessent's veto warning against 'knee-jerk' tech regulation carries the administration's innovation-first position; no right-outlet article surfaced in my search.",
+      "left_coverage": "TechCrunch suggests industry may come to prefer federal safety rules over court-imposed limits, and Democratic resistance to preemption, voiced bluntly by Rep. Ted Lieu, runs through Bloomberg Government's reporting.",
+      "exclusion_check": "A federal-versus-state regulatory fight with legislation and litigation pending, though the freshest reporting is two to four days old.",
+      "evidence_urls": [
+        "https://www.roic.ai/news/schumer-ai-guardrails-must-be-top-priority-for-new-congress-12-18-2026",
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "https://ppc.land/guthrie-and-pallone-want-a-national-ai-law-in-2027-not-a-new-committee/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 6,
+        "reader_stakes": 7,
+        "total": 25
+      },
+      "conservative_headline": "Democrats and State AGs Move to Shackle American AI as China Races Ahead",
+      "liberal_headline": "States Step In to Rein In Big Tech's AI While Washington Stalls",
+      "poll_question": "Should federal law override state AI regulations?",
+      "poll_option1_label": "One Standard",
+      "poll_option1_desc": "A light national rule keeps America competitive and avoids a patchwork.",
+      "poll_option2_label": "States Can Act",
+      "poll_option2_desc": "States should keep power to protect residents from AI harms.",
+      "pexels_search_terms": "artificial intelligence data center law",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The story is thin and mostly forward-looking, with no right-outlet coverage found and no heavy coverage from both sides."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Lawful Deterrent or Offshore Overreach? Judge Bars Immigration Detention at Guantanamo",
+      "slug": "guantanamo-immigration-detention-ruling",
+      "category": "immigration",
+      "topic_id": "guantanamo-migrant-detention",
+      "topic_keywords": [
+        "Guantanamo Bay",
+        "ICE detention",
+        "Judge Sooknanan",
+        "Immigration and Nationality Act",
+        "DHS"
+      ],
+      "what_happened": "Guantanamo Bay is off-limits for holding ICE detainees under a Dec. 18 ruling by U.S. District Judge Sparkle Sooknanan that rests on the Immigration and Nationality Act and the arbitrary-and-capricious standard. The base's immigration-detention population over June 2025 to February 2026 totaled 227, by the opinion's count.",
+      "policy_stakes": "Offshore detention authority for DHS is the legal question.",
+      "right_coverage": "DHS general counsel James Percival's charge of judicial activism supplies the conservative line; no right-outlet article surfaced in my search.",
+      "left_coverage": "The Hill highlights the judge's point about an unexplained 'astronomical cost' to taxpayers; no clearly left outlet surfaced in my search.",
+      "exclusion_check": "A federal court ruling on detention authority, separate from the Houston sanctuary case, with partisan-outlet coverage unverified.",
+      "evidence_urls": [
+        "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658",
+        "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 3,
+        "total": 24
+      },
+      "conservative_headline": "Activist Judge Shuts Down Guantanamo Holding Site for Deportees",
+      "liberal_headline": "Court Rules Trump's Guantanamo Migrant Detention Scheme Illegal",
+      "poll_question": "Should DHS be allowed to detain deportees at Guantanamo?",
+      "poll_option1_label": "Allow It",
+      "poll_option1_desc": "The executive needs flexible detention space to carry out removals.",
+      "poll_option2_label": "Bar It",
+      "poll_option2_desc": "Congress never authorized costly offshore detention of civil detainees.",
+      "pexels_search_terms": "detention fence military base",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The ruling is a real policy matter, but no right or left outlet coverage was verified, so heavy coverage from both sides is not shown."
+      }
+    },
+    {
+      "rank": 10,
+      "title": "National Security Power or Campus Vendetta? Appeals Court Tosses Bid to Revive Harvard Student Ban",
+      "slug": "harvard-foreign-student-ban-appeal-moot",
+      "category": "education",
+      "topic_id": "harvard-international-student-ban",
+      "topic_keywords": [
+        "Harvard",
+        "international students",
+        "First Circuit",
+        "presidential proclamation",
+        "student visas"
+      ],
+      "what_happened": "Mootness ended the administration's First Circuit appeal over its Harvard foreign-student entry ban on Dec. 18, a year after the proclamation's expiry. A reissued ban remains likely, by the Justice Department's own statement at argument.",
+      "policy_stakes": "The 2025 injunction shielding Harvard's international students survives for now, leaving the president's power to bar entry to one school's students untested on appeal.",
+      "right_coverage": "No right-outlet article surfaced in my search; the administration's case invokes national security and distrust of Harvard as a host for foreign students.",
+      "left_coverage": "Reuters frames the outcome as a setback for the administration's campaign against Harvard; no clearly left outlet surfaced in my search.",
+      "exclusion_check": "A court ruling on presidential entry power over a university's students, low in immediate impact and with partisan-outlet coverage unverified.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/us/articles/trump-administration-loses-appeal-over-231726584.html",
+        "https://www.nst.com.my/world/world/2026/12/1602168/court-deals-trump-setback-effort-ban-foreign-students-harvard",
+        "https://www.latintimes.com/first-circuit-dismisses-harvard-student-ban-appeal-603111"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 6,
+        "freshness": 9,
+        "reader_stakes": 3,
+        "total": 23
+      },
+      "conservative_headline": "Court Ducks Ruling on Trump's Authority to Bar Harvard's Foreign Students",
+      "liberal_headline": "Appeals Court Rebuffs Trump's Attempt to Revive Ban on Harvard's International Students",
+      "poll_question": "Should a president be able to bar foreign students from one university?",
+      "poll_option1_label": "Presidential Power",
+      "poll_option1_desc": "Entry decisions belong to the president when security concerns arise.",
+      "poll_option2_label": "Protect Campuses",
+      "poll_option2_desc": "Singling out one school is retaliation, not security policy.",
+      "pexels_search_terms": "university campus international students",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The appeal was dismissed as moot, so the impact is low and no partisan-outlet coverage was verified."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 410.2,
+    "input_tokens": 377143,
+    "output_tokens": 44167
+  }
+}
