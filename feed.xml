@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:35:33 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Closing a Vetting Gap or Punishing a Nationality? Rubio Order Opens 4,400 Somali Refugees to Deportation</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-21-rubio-somali-refugees-deportation-order.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-21-rubio-somali-refugees-deportation-order.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Secretary of State Marco Rubio issued a determination under the Immigration and Nationality Act that allows the Department of Homeland Security to pursue removal of roughly 4,400 Somali refugees who h | Right: Rubio Moves to Remove Thousands of Somali Refugees Over Terror and Fraud Concerns | Left: Rubio Brands Refugees America Invited a 'Threat,' Clearing the Way for Mass Deportation</description>
+    <enclosure url="https://images.pexels.com/photos/29248948/pexels-photo-29248948.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Arming an Ally or Dodging Oversight? $7.8 Billion Weapons Package Hits Congress on the Eve of Recess</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-20-israel-arms-sale-congress-review.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Wed, 10 Jun 2026 12:00:00 +0000</pubDate>
     <description>Congress is on track to pass the fewest bills in 50 years while President Trump has signed over 240 executive orders, sparking debate over executive power and legislative dysfunction. | Right: Trump Gets Things Done With Executive Action While Dysfunctional Congress Drags Feet | Left: Trump Bypasses Democracy as Congress Heads for Historic Low in Legislation Passed</description>
     <enclosure url="https://images.pexels.com/photos/8788264/pexels-photo-8788264.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Triumph or Travesty? Trump's 250-Foot Memorial Arch Faces Fierce Public Opposition</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-09-trump-triumphal-arch-dc-memorial-controversy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-09-trump-triumphal-arch-dc-memorial-controversy.html</guid>
-    <pubDate>Tue, 09 Jun 2026 12:00:00 +0000</pubDate>
-    <description>President Trump's proposed 250-foot triumphal arch between the Lincoln Memorial and Arlington National Cemetery has received approval from the Commission of Fine Arts, sparking fierce debate over whet | Right: Trump's Magnificent Triumphal Arch Will Honor America's 250th Anniversary in Grand Style | Left: Trump's Massive Vanity Project Threatens Historic Views and Disrespects Arlington National Cemetery</description>
-    <enclosure url="https://images.pexels.com/photos/7017151/pexels-photo-7017151.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
