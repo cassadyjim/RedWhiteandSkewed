@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:35:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:40:20 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Backing Family Choice or Draining Working Parents' Aid? HHS Moves to Pay Married Stay-at-Home Parents From the Child Care Fund</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-22-hhs-stay-at-home-parent-child-care-fund-rule.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-22-hhs-stay-at-home-parent-child-care-fund-rule.html</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>The Trump administration has proposed a rule that would let states use federal Child Care and Development Fund money to pay one married parent to stay home with their children, without adding any new  | Right: Trump Administration Lets Parents, Not Bureaucrats, Decide Who Raises Their Kids | Left: Trump Plan Diverts Scarce Child Care Aid From Single Working Mothers to Married Couples</description>
+    <enclosure url="https://images.pexels.com/photos/8923952/pexels-photo-8923952.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Closing a Vetting Gap or Punishing a Nationality? Rubio Order Opens 4,400 Somali Refugees to Deportation</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-21-rubio-somali-refugees-deportation-order.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Sat, 13 Jun 2026 12:00:00 +0000</pubDate>
     <description>Workers removed President Trump's name from the Kennedy Center early Saturday morning after a federal court ruled the renaming illegal and ordered its removal by Friday night. | Right: Activist Judge Forces Removal of Trump's Name from Kennedy Center Despite Weather Delays | Left: Courts Block Trump's Illegal Attempt to Rename Kennedy Center After Himself</description>
     <enclosure url="https://images.pexels.com/photos/18466744/pexels-photo-18466744.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Productive Congress or Executive Overreach? Capitol on Track for Fewest Bills in 50 Years</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-10-congress-fewest-bills-50-years.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-10-congress-fewest-bills-50-years.html</guid>
-    <pubDate>Wed, 10 Jun 2026 12:00:00 +0000</pubDate>
-    <description>Congress is on track to pass the fewest bills in 50 years while President Trump has signed over 240 executive orders, sparking debate over executive power and legislative dysfunction. | Right: Trump Gets Things Done With Executive Action While Dysfunctional Congress Drags Feet | Left: Trump Bypasses Democracy as Congress Heads for Historic Low in Legislation Passed</description>
-    <enclosure url="https://images.pexels.com/photos/8788264/pexels-photo-8788264.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
