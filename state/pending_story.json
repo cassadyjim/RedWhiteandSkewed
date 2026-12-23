@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-23",
+  "email_sent_at": "2026-12-23T08:37:06.241294",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play",
+      "slug": "chip-export-control-bill-trump-veto-decision",
+      "category": "trade-tariffs",
+      "topic_id": "ai-chip-export-controls-china",
+      "topic_keywords": [
+        "Export Controls Modernization Act",
+        "AI chips",
+        "China",
+        "veto",
+        "MATCH Act",
+        "Nvidia"
+      ],
+      "what_happened": "The Senate cleared the Export Controls Modernization Act unanimously on Dec. 20 and the House followed 331-0 on Dec. 21. On Dec. 22 Trump told the Wall Street Journal the bill could hammer chip stocks and would not commit to signing it.",
+      "policy_stakes": "The bill would bar licences for restricted AI chips to firms in China and give Congress notice rights, and a veto or pocket veto would push the fight to the incoming Democratic Congress.",
+      "right_coverage": "The Wall Street Journal carried Trump's warning that the curbs could hurt U.S. chipmakers and China trade, while GOP hawks such as Sen. Tom Cotton and Rep. Brian Mast champion the bill.",
+      "left_coverage": "MS NOW reported Democrats see the vote as an indictment of the administration's enforcement, and Rep. Gregory Meeks told CNN Democrats would re-pass it after any veto.",
+      "exclusion_check": "The story is a sign-or-veto decision on enacted legislation with a real security-versus-commerce split, not the Nvidia personal scandal behind it.",
+      "evidence_urls": [
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+        "https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year",
+        "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+        "https://finance.yahoo.com/technology/ai/articles/trump-cornered-over-chip-curbs-201744135.html"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 8,
+        "freshness": 10,
+        "reader_stakes": 7,
+        "total": 34
+      },
+      "conservative_headline": "Trump Weighs Chip Bill That Could Sink U.S. Tech Stocks and Tie His Hands on China",
+      "liberal_headline": "Congress Unanimously Rebukes Trump on China Chips, and He May Veto It Anyway",
+      "poll_question": "Should Trump sign the AI chip export-control bill?",
+      "poll_option1_label": "Protect Flexibility",
+      "poll_option1_desc": "Rigid curbs hurt U.S. chipmakers and weaken the president's leverage with Beijing.",
+      "poll_option2_label": "Sign It",
+      "poll_option2_desc": "Enforcement failed, so Congress must lock in limits on chips reaching China.",
+      "pexels_search_terms": "semiconductor chip circuit board",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A sign-or-veto decision on a unanimously passed export-control bill with a real security-versus-commerce dispute and coverage across the spectrum."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Pressure on Havana or Prelude to an Unauthorized War? Marines Head to Guantanamo as Democrats Demand a Vote",
+      "slug": "cuba-guantanamo-drills-congress-authorization",
+      "category": "foreign-policy-war",
+      "topic_id": "cuba-military-pressure-authorization",
+      "topic_keywords": [
+        "Cuba",
+        "Guantanamo Bay",
+        "Marines",
+        "Southern Command",
+        "Jack Reed",
+        "regime change"
+      ],
+      "what_happened": "U.S. Southern Command confirmed on Dec. 22 that forces are running maritime and amphibious exercises near Guantanamo Bay, with hundreds of Marines deploying. Incoming Senate Armed Services chair Jack Reed said on Dec. 20 that any strike on Cuba without congressional approval would be unconstitutional.",
+      "policy_stakes": "The question is whether the president can use force for regime change in Cuba without authorization from a Congress that flips to Democratic control on Jan. 3.",
+      "right_coverage": "The Wall Street Journal reported the troop movement and officials cite intelligence that Havana sought Russian attack drones; I did not verify how Fox opinion hosts are framing it.",
+      "left_coverage": "Reed made the constitutional case on ABC's This Week, and CNN reported high-level planning for a possible operation.",
+      "exclusion_check": "This concerns a military deployment and the constitutional authority to use force, not any individual's conduct or remarks.",
+      "evidence_urls": [
+        "https://thehill.com/homenews/senate/6294168-democrat-jack-reed-donald-trump-cuba-operation-pushback/",
+        "https://particle.news/story/us-holds-maritime-and-amphibious-drills-near-guantnamo-as-pressure-on-cuba-escalates",
+        "https://clashreport.com/world/articles/incoming-senate-armed-services-chair-warns-trump-must-consult-congress-on-cuba-x9qcaa4vri",
+        "https://www.10things.news/p/10-things-global-news-23rd-december"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 31
+      },
+      "conservative_headline": "U.S. Flexes Muscle Off Cuba as Regime Courts Russian Drones 90 Miles From Florida",
+      "liberal_headline": "Trump Masses Marines Near Cuba as Top Democrat Warns Attack Without Congress Is Unconstitutional",
+      "poll_question": "Must the president get Congress's approval before military action in Cuba?",
+      "poll_option1_label": "Commander's Call",
+      "poll_option1_desc": "The president needs freedom to counter a hostile regime near U.S. shores.",
+      "poll_option2_label": "Congress Decides",
+      "poll_option2_desc": "With no imminent threat, only Congress can authorize a new war.",
+      "pexels_search_terms": "navy warship caribbean marines",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A military deployment and the constitutional war-powers question are national policy, though right-side coverage was not confirmed and is thin."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Pro-Family Priorities or Politics in the Exam Room? Judge Strikes Trump's Conditions on Family-Planning Grants",
+      "slug": "title-x-grant-conditions-blocked-boardman-ruling",
+      "category": "abortion-social",
+      "topic_id": "title-x-grant-priorities",
+      "topic_keywords": [
+        "Title X",
+        "family planning",
+        "HHS",
+        "contraception",
+        "Judge Boardman",
+        "23 states"
+      ],
+      "what_happened": "U.S. District Judge Deborah Boardman ruled on Dec. 21 for a 23-state coalition, barring HHS from scoring or conditioning 2027 Title X grants on priorities favouring abstinence, marriage counselling and a two-sex definition. HHS had not said by Dec. 22 whether it will appeal before the Jan. 11 application deadline.",
+      "policy_stakes": "The ruling decides whether an administration can steer the only federal family-planning program, serving about 2.8 million low-income patients, toward its social priorities.",
+      "right_coverage": "The conservative Capitalism Institute cast it as a Biden-appointed judge halting an effort to refocus grants on marriage, abstinence and biological sex.",
+      "left_coverage": "The Washington Post ran the AP account with Massachusetts' attorney general calling it a win against political interference, and Raw Story framed it as a blocked birth-control crackdown.",
+      "exclusion_check": "It is a federal court ruling on grant rules with an appeal pending, not a personal attack or viral dispute.",
+      "evidence_urls": [
+        "https://www.washingtonpost.com/national/2026/12/22/title-x-grant-conditions-family-planning/302aa0e0-fe5f-11f1-80de-af242cb53285_story.html",
+        "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules",
+        "https://capitalisminstitute.org/maryland-judge-halts-trump-overhaul-of-title-x-family-planning-grants",
+        "https://abcnews.com/Health/wireStory/federal-judge-blocks-trump-administration-conditions-title-grant-139132909"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 30
+      },
+      "conservative_headline": "Biden Judge Blocks Trump Plan to Put Marriage and Family First in Federal Family-Planning Grants",
+      "liberal_headline": "Court Strikes Down Trump Bid to Push Abstinence Over Birth Control at Clinics",
+      "poll_question": "Should HHS be able to tie family-planning grants to its social priorities?",
+      "poll_option1_label": "Set Priorities",
+      "poll_option1_desc": "Elected administrations may direct federal grants toward marriage, parenthood and abstinence.",
+      "poll_option2_label": "Patients First",
+      "poll_option2_desc": "Clinics must offer full, neutral contraceptive care without ideological tests.",
+      "pexels_search_terms": "health clinic doctor patient",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A federal court ruling on Title X grant conditions that outlets on both sides frame differently, with a real policy disagreement."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Enough Law Already or a Regulatory Vacuum? White House Says Existing Statutes Can Police AI",
+      "slug": "white-house-ai-memo-existing-laws-no-new-rules",
+      "category": "tech-ai",
+      "topic_id": "federal-ai-regulation-approach",
+      "topic_keywords": [
+        "AI regulation",
+        "Super Intelligence Force",
+        "legal memorandum",
+        "state AI laws",
+        "FTC",
+        "Newsom"
+      ],
+      "what_happened": "The White House AI task force released a 19-page memo on Dec. 22 arguing current federal statutes already cover AI harms and telling agencies to enforce them. The document sets no new safety requirements for developers while the administration keeps fighting state AI laws.",
+      "policy_stakes": "The memo signals whether Washington will write AI-specific safety rules or rely on existing fraud, consumer-protection and cybercrime law while challenging state regulation.",
+      "right_coverage": "Supporters of the approach argue heavy rules would slow U.S. AI against China, though I did not verify specific Fox or WSJ editorial coverage.",
+      "left_coverage": "Axios stressed the memo imposes nothing new on AI companies, and critics such as EPIC say enforcement has been weak while Gov. Newsom plans state action.",
+      "exclusion_check": "It is a formal executive-branch position on regulation with a real innovation-versus-safety and federal-versus-state split.",
+      "evidence_urls": [
+        "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+        "https://political.org/2026/12/22/white-house-ai-task-force-memo-says-existing-u-s-laws-already-protect-americans-from-ai-harms/",
+        "https://finance.biggo.com/news/ce89038e-2fda-4232-8b94-661583884e35",
+        "https://casrai.org/news/white-house-si-force-memo-existing-laws-cover-ai-harms-2026"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 30
+      },
+      "conservative_headline": "White House: Laws Already on the Books Protect Americans From AI Without Strangling Innovation",
+      "liberal_headline": "Trump Task Force Offers No New AI Safeguards as Harms Mount and States Step In",
+      "poll_question": "Does the U.S. need new AI-specific laws?",
+      "poll_option1_label": "Enforce Existing",
+      "poll_option1_desc": "Current law covers AI harms, and new mandates would hand China the lead.",
+      "poll_option2_label": "New Guardrails",
+      "poll_option2_desc": "Old statutes leave gaps, so Congress and states must set safety rules.",
+      "pexels_search_terms": "artificial intelligence data center",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Right-leaning coverage was not verified and the story is thinly covered, so it does not show heavy coverage from both sides."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Free Scholarship Money or a Backdoor Voucher? Democratic Governors Split on Trump's School-Choice Tax Credit as Deadline Nears",
+      "slug": "federal-scholarship-tax-credit-democratic-governors-split",
+      "category": "education",
+      "topic_id": "federal-scholarship-tax-credit-opt-in",
+      "topic_keywords": [
+        "Federal Scholarship Tax Credit",
+        "school choice",
+        "governors",
+        "opt in",
+        "vouchers",
+        "Treasury"
+      ],
+      "what_happened": "Maryland, Delaware and Washington opted out of the federal scholarship tax credit on Dec. 18 while Connecticut and Pennsylvania opted in, and Fox News reported on Dec. 22 that more Democratic governors, including New Jersey's Mikie Sherrill, have joined. Governors face a year-end deadline for 2027, and school districts sued on Dec. 17 to stop the launch.",
+      "policy_stakes": "Each state's choice decides whether its students can receive scholarships funded by a federal credit of up to $1,700 per donor, usable for private tuition.",
+      "right_coverage": "Fox News highlighted the Democratic rift, and Conservative Daily News stressed that families in opt-out states lose a benefit that costs state budgets nothing.",
+      "left_coverage": "Education Week reported governors citing unfinished federal rules and weak oversight, and teachers unions call the credit a backdoor voucher.",
+      "exclusion_check": "The story is a set of state opt-in decisions and a lawsuit over a federal program, not a personal feud.",
+      "evidence_urls": [
+        "https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12",
+        "https://www.cpapracticeadvisor.com/2026/12/21/three-more-out-one-more-in-democrats-continue-to-split-on-federal-scholarship-tax-credit/196535/",
+        "https://conservativedailynews.com/2026/12/maryland-and-washington-governors-opt-out-of-the-1700-federal-school-scholarship-tax-credit/",
+        "https://today.zhudong.net/en/2026-12-23.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 7,
+        "freshness": 7,
+        "reader_stakes": 7,
+        "total": 27
+      },
+      "conservative_headline": "Blue-State Governors Deny Families $1,700 School-Choice Credit to Spite Trump",
+      "liberal_headline": "Governors Refuse to Rubber-Stamp Trump's Unfinished Voucher Scheme That Drains Public Schools",
+      "poll_question": "Should your state opt into the federal scholarship tax credit?",
+      "poll_option1_label": "Opt In",
+      "poll_option1_desc": "Families deserve scholarship dollars and choices at no cost to the state.",
+      "poll_option2_label": "Opt Out",
+      "poll_option2_desc": "The credit diverts support from public schools with little oversight.",
+      "pexels_search_terms": "school classroom students desks",
+      "review": {
+        "verdict": "PASS",
+        "reason": "State opt-in decisions and a lawsuit over a federal school-choice tax credit, covered by both Fox and left-leaning education outlets, with real disagreement."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Cheaper Coverage for Small Business or an End-Run Around the ACA? Labor Department Revives Association Health Plans",
+      "slug": "labor-department-association-health-plans-proposed-rule",
+      "category": "healthcare",
+      "topic_id": "association-health-plans-rule",
+      "topic_keywords": [
+        "association health plans",
+        "Department of Labor",
+        "ERISA",
+        "ACA",
+        "small business",
+        "proposed rule"
+      ],
+      "what_happened": "The Labor Department proposed a rule on Dec. 21, published Dec. 22, letting small firms and some self-employed workers in different industries pool into association health plans. The department projects about 352,000 employers and roughly 2 million enrollees, 191,000 of them previously uninsured.",
+      "policy_stakes": "The rule would move as many as 2 million people into ERISA-regulated plans that sit outside some ACA small-group requirements, reviving a 2018 policy a court struck down.",
+      "right_coverage": "Fox Business reported the proposal, which Labor Secretary Keith Sonderling pitches as more options and billions in administrative savings for small employers.",
+      "left_coverage": "Law360 stressed the plans can skirt certain ACA requirements, and Democratic states sued to kill the 2018 version; I did not verify CNN or MSNBC coverage.",
+      "exclusion_check": "It is a formal proposed regulation with a 60-day comment period and a genuine cost-versus-coverage dispute.",
+      "evidence_urls": [
+        "https://news.bloomberglaw.com/health-law-and-business/dol-revives-trumps-proposal-to-expand-association-health-plans",
+        "https://www.fiercehealthcare.com/regulatory/labor-department-proposes-expansion-association-health-plans",
+        "https://www.law360.com/health/articles/2569758",
+        "https://thecompanychronicle.com/story/labor-dept-association-health-plans-proposed-rule-december-21-2026"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 6,
+        "total": 25
+      },
+      "conservative_headline": "Trump Labor Department Moves to Let Small Businesses Band Together for Affordable Health Plans",
+      "liberal_headline": "Administration Revives Struck-Down Plan Letting Insurers Sidestep Obamacare Protections",
+      "poll_question": "Should small businesses be allowed to pool into association health plans?",
+      "poll_option1_label": "Expand Options",
+      "poll_option1_desc": "Pooling gives small firms big-employer buying power and lower premiums.",
+      "poll_option2_label": "Protect ACA",
+      "poll_option2_desc": "These plans weaken ACA standards and pull healthy people from insurance markets.",
+      "pexels_search_terms": "small business owner health insurance",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "A proposed rule that is real policy, but coverage is mostly trade outlets and left-leaning coverage was not verified, so heavy coverage from both sides is not shown."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Post-Election Sugar High or Policy Hangover? Consumer Confidence Plunges as the Fed Keeps Hiking",
+      "slug": "consumer-confidence-plunge-december-fed-hikes",
+      "category": "economy-jobs",
+      "topic_id": "consumer-confidence-inflation-squeeze",
+      "topic_keywords": [
+        "consumer confidence",
+        "Conference Board",
+        "inflation",
+        "Federal Reserve",
+        "jobs",
+        "recession signal"
+      ],
+      "what_happened": "The Conference Board reported on Dec. 22 that its confidence index dropped 10.2 points to 92.2, far below forecasts near 102. Its expectations gauge fell to 73.8, under the 80 level the group links to recession risk, days after the Fed's second rate hike of 2026.",
+      "policy_stakes": "The slump sharpens the argument over who owns 3.7% inflation and a weakening job market as the Fed projects more hikes in 2027.",
+      "right_coverage": "I did not verify right-leaning coverage; the likely emphasis is falling gas prices and the fading of a post-election bump among Democrats and independents that the Conference Board itself noted.",
+      "left_coverage": "The Washington Post tied household strain to inflation running near 3.7% and the Fed's forecasting miss; I did not verify cable coverage.",
+      "exclusion_check": "This is hard economic data with policy consequences, though partisan framing was not confirmed in search and an editor should check it.",
+      "evidence_urls": [
+        "https://www.upi.com/Top_News/US/2026/12/22/consumer-confidence-conference-board-december/5521797961528",
+        "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
+        "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+        "https://washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold"
+      ],
+      "scores": {
+        "policy_impact": 4,
+        "bipartisan_heat": 4,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 25
+      },
+      "conservative_headline": "Confidence Dips as Democrats' Post-Election Euphoria Fades, Even With Gas Prices Falling",
+      "liberal_headline": "Americans Sour on Trump Economy as Inflation, Rate Hikes and Job Fears Bite",
+      "poll_question": "What is most to blame for sagging consumer confidence?",
+      "poll_option1_label": "Fed and Mood",
+      "poll_option1_desc": "Rate hikes and a fading election bump, not underlying growth, drive the drop.",
+      "poll_option2_label": "Administration Policy",
+      "poll_option2_desc": "War-driven inflation and weak hiring are squeezing households.",
+      "pexels_search_terms": "grocery store shopper prices",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "This is an economic data release; partisan coverage was not verified and it is not mainly a specific policy decision."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Hard-Nosed Realism or a Gift to Moscow? Kushner Ties Ukraine Guarantees to a Europe-Russia Security Deal",
+      "slug": "kushner-ukraine-security-guarantees-europe-russia-framework",
+      "category": "foreign-policy-war",
+      "topic_id": "ukraine-postwar-security-guarantees",
+      "topic_keywords": [
+        "Ukraine",
+        "security guarantees",
+        "Jared Kushner",
+        "Russia",
+        "NATO",
+        "Europe"
+      ],
+      "what_happened": "Special envoy Jared Kushner said on Dec. 21 that any U.S. postwar guarantee for Ukraine depends on Europe and Russia first agreeing a new security framework. European officials rejected the linkage on Dec. 22, and Republican Rep. Don Bacon called the stance weak on Russia.",
+      "policy_stakes": "The condition determines whether the U.S. backs Ukraine's postwar security outright or only after Europe negotiates its own security order with Moscow.",
+      "right_coverage": "I did not verify right-leaning opinion coverage; the administration's case, via Kushner, is that a guarantee must first be shown to serve U.S. interests.",
+      "left_coverage": "Politico and CBS News led with European officials rejecting the linkage as giving Moscow a say over the continent's security.",
+      "exclusion_check": "It is a stated U.S. negotiating condition with alliance consequences, not a comment on Kushner personally.",
+      "evidence_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/12/22/8068990/",
+        "https://english.nv.ua/nation/european-officials-criticize-kushner-s-ukraine-security-guarantee-ultimatum-50670367.html",
+        "https://censor.net/en/news/4040079/this-is-hot-air-europe-criticizes-kushner-s-ultimatum-on-guarantees-for-ukraine-politico",
+        "https://www.10things.news/p/10-things-global-news-23rd-december"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 5,
+        "freshness": 8,
+        "reader_stakes": 4,
+        "total": 24
+      },
+      "conservative_headline": "Trump Team Tells Europe: Settle Your Own Security Before Asking America to Guarantee Ukraine",
+      "liberal_headline": "Kushner Hands Putin a Veto Over Ukraine's Security as Allies Balk",
+      "poll_question": "Should U.S. guarantees for Ukraine depend on a Europe-Russia security deal?",
+      "poll_option1_label": "Conditions First",
+      "poll_option1_desc": "America should not underwrite Ukraine until Europe settles terms with Russia.",
+      "poll_option2_label": "No Linkage",
+      "poll_option2_desc": "Tying guarantees to Moscow's consent rewards aggression and abandons allies.",
+      "pexels_search_terms": "ukraine flag diplomacy summit",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "It is a negotiating-position remark with right-side coverage unverified, and the coverage is mainly European reaction rather than a two-sided US debate."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 202.6,
+    "input_tokens": 350001,
+    "output_tokens": 19746
+  }
+}
