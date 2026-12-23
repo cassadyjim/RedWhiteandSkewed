@@ -2,21 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-08",
-      "slug": "scotus-parents-standing-washington-gender-shelter-law",
-      "topic": "Supreme Court parental rights gender-affirming care Washington state standing",
-      "title": "Parental Rights or Protection for Trans Youth? Supreme Court Weighs Who Can Sue Over Washington's Runaway Shelter Law",
-      "topic_id": "scotus-parental-rights-gender-care-standing",
-      "category": "courts",
-      "keywords": [
-        "Supreme Court",
-        "parental rights",
-        "gender-affirming care",
-        "Washington state",
-        "standing"
-      ]
-    },
-    {
       "date": "2026-12-11",
       "slug": "fed-hikes-rates-again-over-trump-objections",
       "topic": "Federal Reserve Kevin Warsh interest rates Fed independence Trump",
@@ -164,6 +149,22 @@
         "HHS proposed rule",
         "Vance",
         "single parents"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "chip-export-control-bill-trump-veto-decision",
+      "topic": "Export Controls Modernization Act AI chips China veto MATCH Act Nvidia",
+      "title": "Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play",
+      "topic_id": "ai-chip-export-controls-china",
+      "category": "trade-tariffs",
+      "keywords": [
+        "Export Controls Modernization Act",
+        "AI chips",
+        "China",
+        "veto",
+        "MATCH Act",
+        "Nvidia"
       ]
     }
   ]

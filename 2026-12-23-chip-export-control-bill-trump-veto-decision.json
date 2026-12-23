@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
   "title": "Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play",
-  "subtitle": "A bill limiting exports of advanced AI chips to China passed the Senate unanimously and the House 331-0, and President Trump has not said whether he will sign it.",
+  "subtitle": "Congress passed the Export Controls Modernization Act with no opposing votes, tightening limits on advanced AI chip sales to China, and President Trump has not said whether he will sign it, veto it, or let it die.",
   "image": {
-    "url": "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "credit": "Photo: ed br / Pexels",
+    "url": "https://images.pexels.com/photos/6755086/pexels-photo-6755086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "credit": "Photo: Tima Miroshnichenko / Pexels",
     "alt": "Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play",
     "source": "Pexels",
-    "page": "https://www.pexels.com/photo/close-up-of-a-modern-microprocessor-circuit-board-37052613/",
+    "page": "https://www.pexels.com/photo/close-up-shot-of-a-chip-6755086/",
     "license": "Pexels License"
   },
   "poll": {
@@ -25,73 +25,77 @@
   },
   "conservative": {
     "headline": "Trump Weighs Chip Bill That Could Sink U.S. Tech Stocks and Tie His Hands on China",
-    "byline": "As seen on Breitbart, Fox News Radio, The Hill, NBC News",
+    "byline": "As seen on Newsmax, Fox Business, Washington Examiner",
     "paragraphs": [
-      "<strong>Republican China hawks have sent President Trump what they call the toughest crackdown ever on chip sales to Communist China. Now the President has to decide whether that crackdown is worth a hit to American chipmakers and new limits on his own negotiating power.</strong>",
-      "Sen. Tom Cotton, a sponsor of the bill, made the national security case directly. He warned on X that \"Communist China's efforts to <a href=\"https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">buy, smuggle, steal, and copy our cutting-edge technologies</a> pose a direct threat to America's national security and long-term technological advantage.\"",
-      "Indiana Sen. Jim Banks went further. He called the legislation <a href=\"https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">the strongest package of export controls</a> \"of all time.\"",
-      "The President sees a cost that the hawks are playing down. \"That's the other thing with the chip act \u2014 that <a href=\"https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">could drive these stocks down very substantially</a>, which isn't good for us because we're making chips,\" Trump told the Wall Street Journal.",
-      "Then there is the question of who gets to make the call. CNBC reports that the bill would <a href=\"https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">restrict the Trump administration's ability</a> to authorize advanced AI chip exports to China, and would give Congress more oversight of export licensing. That is a real constraint on a president who built his brand as a dealmaker.",
-      "Trump has not hidden where his instincts lie. Wire copy carried by <a href=\"https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">Breitbart</a> notes that the President has opposed restrictions like these and could veto the bill. It also says he has <a href=\"https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">staunchly defended Nvidia and Huang</a>.",
-      "Some of the sharpest criticism is coming from inside the GOP. Asked on Fox News Radio's Brian Kilmeade Show about Nvidia chips reaching China, Cotton said things \"did not get better\" after the Biden years, \"and in some ways, it seems like they <a href=\"https://www.breitbart.com/clips/2026/12/18/cotton-trump-hasnt-improved-from-biden-on-preventing-chips-going-to-china-may-have-gotten-worse/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">may have gotten worse</a> in the first two years of the Trump administration.\"",
-      "<strong>The right has to choose between America First on technology security and America First on markets and presidential power. Whether Trump signs or vetoes, his decision will show which version of that slogan wins out.</strong>"
+      "<strong>President Trump is taking a hard look at a sweeping year-end chip bill before he signs anything. He says Congress's rush job could hammer America's own chipmakers and hand lawmakers control over trade decisions that belong to the commander in chief.</strong>",
+      "Speaking to the Wall Street Journal, the president warned that the legislation <a href=\"https://www.newsmax.com/politics/donald-trump-ai-chip-bill-exports/2026/12/22/id/1280469/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">could drive these stocks down very substantially</a>, \"which isn't good for us because we're making chips,\" according to Newsmax's report.",
+      "Fox Business put the market fallout at the center of its coverage. Its story on Trump's warning carried the subhead that AI chip export restrictions are <a href=\"https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">fueling market anxiety</a>, a strategist warns.",
+      "The Washington Examiner reported that Trump signaled early Wednesday that he is <a href=\"https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">considering vetoing a legislative package</a> cracking down on chip export controls. The outlet presented it as a president refusing to rubber-stamp Congress.",
+      "Trump's own case is that the bill goes too far, not that being tough on Beijing is wrong. In a late-night text to the Journal, reported by Mediaite, he argued, \"We should <a href=\"https://www.mediaite.com/media/news/trump-fires-off-2-am-text-to-wall-street-journal-railing-against-congresss-china-chip-bill/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">only be shielding the Blackwell</a>, and future elite chips.\"",
+      "The right is not united, though. China hawks in the GOP strongly backed the bill. Sen. Tom Cotton, who chairs the Senate Intelligence Committee, said in a statement that \"Communist China's efforts to <a href=\"https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">buy, smuggle, steal, and copy</a> our cutting-edge technologies pose a direct threat\" to national security.",
+      "House Foreign Affairs Committee Chairman Brian Mast, a Florida Republican, went further, calling the export controls one of the <a href=\"https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-700 underline hover:text-red-900\">most consequential national security actions</a> of the current Congress.",
+      "<strong>For Trump's supporters, the fight is not about whether to confront China. It is about who decides how to do it, and whether American companies and investors should pay the price for a package Congress pushed through on its way out of town.</strong>"
     ],
     "sources": [
       {
-        "text": "Breitbart \u2014 US lawmakers pass chip export restrictions aimed at China",
-        "url": "https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/"
+        "text": "Newsmax \u2014 Trump says AI chip bill could harm U.S. semiconductor industry",
+        "url": "https://www.newsmax.com/politics/donald-trump-ai-chip-bill-exports/2026/12/22/id/1280469/"
       },
       {
-        "text": "Breitbart \u2014 Cotton: Trump hasn't improved from Biden on preventing chips going to China, may have gotten worse",
-        "url": "https://www.breitbart.com/clips/2026/12/18/cotton-trump-hasnt-improved-from-biden-on-preventing-chips-going-to-china-may-have-gotten-worse/"
+        "text": "Fox Business \u2014 Trump warns chips bill passed unanimously by the House could drive down stocks",
+        "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks"
       },
       {
-        "text": "NBC News \u2014 House passes AI chip export limits",
-        "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+        "text": "Washington Examiner \u2014 Trump signals veto of chip export controls, warns of trade war",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4843423/trump-chip-export-controls-trade-war/"
       },
       {
-        "text": "The Hill \u2014 Trump warns chip bill could hit stocks",
-        "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+        "text": "Mediaite \u2014 Trump fires off 2 a.m. text to Wall Street Journal railing against Congress's China chip bill",
+        "url": "https://www.mediaite.com/media/news/trump-fires-off-2-am-text-to-wall-street-journal-railing-against-congresss-china-chip-bill/"
       },
       {
-        "text": "CNBC \u2014 Trump weighs AI chip export controls bill",
-        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        "text": "Office of Sen. Tom Cotton \u2014 Cotton bill to tighten chip export controls passes Senate",
+        "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+      },
+      {
+        "text": "CBC News \u2014 Congress passes chip export controls bill as Trump weighs China stance",
+        "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479"
       }
     ]
   },
   "liberal": {
     "headline": "Congress Unanimously Rebukes Trump on China Chips, and He May Veto It Anyway",
-    "byline": "As seen on MS NOW, The Daily Beast, The New Republic, NBC News",
+    "byline": "As seen on MS NOW, The Daily Beast, The New Republic",
     "paragraphs": [
-      "<strong>Not one member of either chamber voted against it. Congress has told the Trump administration that America's most advanced AI chips are not for sale to Beijing, and the President still won't say whether he'll accept that verdict.</strong>",
-      "The Daily Beast called the vote a rare unanimous \"smackdown\" of Trump. It quotes House Foreign Affairs ranking member Gregory Meeks saying the bill was necessary because the Trump administration <a href=\"https://www.thedailybeast.com/trump-humiliated-in-rare-unanimous-ai-chip-smackdown-by-congress\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">has failed to do its job</a>.",
-      "Meeks did not stop there. He said the administration has either failed to use existing export controls effectively, \"or worse, <a href=\"https://www.breitbart.com/news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">weakened them and corrupted them for profit</a>.\"",
-      "Senate Democratic leader Chuck Schumer said the fight is only beginning. \"This is just the <a href=\"https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">first step of many we will take</a> against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China,\" he said.",
-      "On MS NOW, Sen. Ruben Gallego told Chris Hayes that the people who were supposed to be watching were kept in the dark: \"The shareholders, everyone that was making determinations about the health of Nvidia <a href=\"https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">did not have a chance to actually think about this</a>, and certainly other national security entities who could have had some interest in actually enforcing laws also did not know.\"",
-      "Progressive outlets are also pointing to the President's own money. The Daily Beast reports that Trump <a href=\"https://www.thedailybeast.com/trump-humiliated-in-rare-unanimous-ai-chip-smackdown-by-congress\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">made up to $15 million</a> on his Nvidia holdings after Jensen Huang was brought back as CEO. Liberals say that conflict of interest hangs over any veto.",
-      "There is a recent precedent for what could happen next. The House <a href=\"https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">voted 415\u20135</a> to advance the Epstein files bill just hours after Trump vetoed it, a sign of how lopsided Congress can be when it defies him.",
-      "<strong>A unanimous Congress has drawn its line on China. If Trump vetoes the bill, Democrats will argue that he chose Nvidia's share price over national security.</strong>"
+      "<strong>Republicans and Democrats agreed, with no one voting against it, that America's most advanced AI chips should not be flowing to China. The one person in Washington who seems unsure is the president who has to sign the bill.</strong>",
+      "MS NOW reported that Democrats see the bill's passage as <a href=\"https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">an indictment of the Trump administration</a>, \"even if Republicans won't say it outright.\"",
+      "The Daily Beast described Trump firing off a panicked text to reporters <a href=\"https://www.thedailybeast.com/trump-80-fires-off-frantic-2-am-text-in-full-blown-nvidia-panic\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">after being dealt a humiliating rebuke by Congress</a>. Its headline called it a \"full-blown Nvidia panic.\"",
+      "Raw Story was just as blunt. Its headline: \"Scrambling Trump texted Wall Street Journal at <a href=\"https://www.rawstory.com/panicked-trump-warning-newwsj/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">2AM with panicky warning</a>.\"",
+      "The New Republic said the episode shows Trump is once again <a href=\"https://newrepublic.com/post/219353/trump-sends-2-am-text-ranting-congress-china-chips-bill\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">out of step with all of Congress</a>, \"and the American people.\"",
+      "Senate Democratic Leader Chuck Schumer aimed squarely at the chipmaker at the center of the fight. He declared that the days of Jensen Huang and Nvidia <a href=\"https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-700 underline hover:text-blue-900\">selling out our national security</a> \"to pad their profits are coming to an end,\" according to Nextgov.",
+      "For progressives, the president's hesitation raises an obvious question: why would he think twice about a national security bill that every member of his own party who voted supported?",
+      "<strong>To the left, this is a test of whether Trump will side with Congress, both parties, and national security, or with one of the world's most valuable companies and his open line to Beijing.</strong>"
     ],
     "sources": [
-      {
-        "text": "The Daily Beast \u2014 Trump humiliated in rare unanimous AI chip smackdown by Congress",
-        "url": "https://www.thedailybeast.com/trump-humiliated-in-rare-unanimous-ai-chip-smackdown-by-congress"
-      },
       {
         "text": "MS NOW \u2014 Congress cracks down on chip exports to China in final votes of the year",
         "url": "https://www.ms.now/news/congress-cracks-down-on-chip-exports-to-china-in-final-votes-of-the-year"
       },
       {
-        "text": "NBC News \u2014 House passes AI chip export limits",
-        "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+        "text": "The Daily Beast \u2014 Trump, 80, fires off frantic 2 a.m. text in full-blown Nvidia panic",
+        "url": "https://www.thedailybeast.com/trump-80-fires-off-frantic-2-am-text-in-full-blown-nvidia-panic"
       },
       {
-        "text": "Breitbart (AP) \u2014 House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-        "url": "https://www.breitbart.com/news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+        "text": "Raw Story \u2014 Scrambling Trump texted Wall Street Journal at 2AM with panicky warning",
+        "url": "https://www.rawstory.com/panicked-trump-warning-newwsj/"
       },
       {
-        "text": "The New Republic \u2014 Howard Lutnick blames everyone else on Nvidia chips",
-        "url": "https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips"
+        "text": "The New Republic \u2014 Trump sends 2 a.m. text ranting about Congress's China chips bill",
+        "url": "https://newrepublic.com/post/219353/trump-sends-2-am-text-ranting-congress-china-chips-bill"
+      },
+      {
+        "text": "Nextgov/FCW \u2014 Congress passes AI chip export controls package",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
       }
     ]
   },
@@ -100,40 +104,47 @@
     "paragraphs": [
       "<strong>Both sides are presenting selective versions of events. Here is what we actually know.</strong>",
       "<p class=\"text-xl font-bold text-purple-900\">THE UNDISPUTED FACTS:</p>",
-      "\u2713 <strong>The votes:</strong> According to Reuters, the bill <a href=\"https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">passed the House 331-0 on Monday</a> after unanimous approval in the Senate. It was one of Congress' final acts before Democrats take control of both chambers in January.",
-      "\u2713 <strong>What it does:</strong> ABC News reports that the bill creates <a href=\"https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">two tiers of chips</a>. \"Restricted\" chips include Nvidia's Blackwell, and \"covered\" chips include the older H200. CNBC adds that the bill tightens anti-smuggling safeguards and expands congressional oversight of export licensing.",
-      "\u2713 <strong>Market reaction:</strong> Reuters reports that <a href=\"https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Nvidia fell 4.6%</a> on Tuesday, while AMD fell 5.8% and Broadcom 2.7%. The European Union, China and Japan all criticized the bill.",
-      "\u2713 <strong>Trump's position:</strong> Trump has said only \"we'll see.\" CNBC reports that because both chambers have left Washington, he <a href=\"https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">could effectively kill the legislation</a> without a formal veto. RWS could not independently confirm how the congressional calendar affects that option.",
+      "\u2713 <strong>The bill is on Trump's desk:</strong> The Export Controls Modernization Act passed both chambers with no opposing votes, and Trump has <a href=\"https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">10 days to sign or veto</a> it, Quartz reports.",
+      "\u2713 <strong>What it does:</strong> According to Electronics Weekly, the bill bans exports of the most advanced AI chips to China. For less powerful chips, the Commerce Department <a href=\"https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">must give Congress 15 days notice</a> before approving export licenses.",
+      "\u2713 <strong>The pocket-veto option:</strong> Both chambers have left Washington for the year. CNBC notes that this raises the possibility Trump could <a href=\"https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">kill the bill without a formal veto</a>.",
       "<p class=\"text-xl font-bold text-purple-900 mt-6\">CONSERVATIVE SPIN VS. REALITY:</p>",
-      "\u26a0\ufe0f <strong>Claim:</strong> The bill could sink U.S. tech stocks. The evidence so far is one day of trading: <a href=\"https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Nvidia fell 4.6%</a>. That is a real drop, but it says nothing yet about the long-term effect on the industry.",
-      "\u2713 <strong>Fair Point:</strong> The \"ties his hands\" concern has a basis. CNBC confirms the bill would <a href=\"https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">restrict the Trump administration's ability</a> to approve chip exports to China.",
+      "\u26a0\ufe0f <strong>Claim:</strong> Trump's warning shows the bill itself is crashing chip stocks. Reality: the selloff was real, but 24/7 Wall St. reports chip stocks <a href=\"https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">fell before Trump's comments were published</a>, with Nvidia closing down 4.6% and AMD down 5.8%. Investors were already pricing in the bill; the drop is not proof of long-term damage to the industry.",
+      "\u2713 <strong>Fair Point:</strong> The bill does shift power from the White House to Congress. Lawmakers must be notified before certain licenses are approved, so conservatives are right that it limits the president's flexibility on chip exports.",
       "<p class=\"text-xl font-bold text-purple-900 mt-6\">LIBERAL SPIN VS. REALITY:</p>",
-      "\u26a0\ufe0f <strong>Claim:</strong> The vote was a unanimous rebuke of Trump. No one voted no, but 331 votes is well short of the House's 435 seats. Republican sponsors like Cotton framed the bill mainly as a defense against <a href=\"https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">Communist China</a>, not as a rebuke of the President. The $15 million Nvidia figure is presented by the Daily Beast as reported, not as an established fact.",
-      "\u2713 <strong>Fair Point:</strong> Criticism of the administration is not coming only from Democrats. Cotton himself said chip leakage to China <a href=\"https://www.breitbart.com/clips/2026/12/18/cotton-trump-hasnt-improved-from-biden-on-preventing-chips-going-to-china-may-have-gotten-worse/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">may have gotten worse</a> under Trump.",
+      "\u26a0\ufe0f <strong>Claim:</strong> Trump's rebuke is complete and any veto would simply be overridden. Reality: Axios reports there were more than <a href=\"https://www.axios.com/2026/12/23/trump-china-chips-veto\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">enough votes to override a veto</a>, but with the 119th Congress all but finished, it is unclear how or when lawmakers could do so.",
+      "\u2713 <strong>Fair Point:</strong> Support really was bipartisan. GOP Foreign Affairs Chairman Brian Mast called the measure one of the <a href=\"https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">most consequential national security actions</a> of this Congress, so Trump is not opposed only by Democrats.",
       "<p class=\"text-xl font-bold text-purple-900 mt-6\">THE BIGGER PICTURE:</p>",
-      "Both sides are mostly leaving out the reaction abroad. China and two of America's closest allies, the EU and Japan, have all criticized the bill. Whether it becomes law also depends on procedural questions about veto timing that neither side's media has fully resolved.",
-      "<strong>The Bottom Line: Congress has agreed, with no dissent, that advanced AI chips need tighter controls. The real open questions are whether Trump will accept limits on his own export authority, and what the measure will cost American chipmakers over time.</strong>"
+      "Headlines claiming Trump has \"signaled\" a veto go further than the record. According to the Wall Street Journal's report as relayed by Investing.com, Trump said he is studying the bill in detail but <a href=\"https://uk.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5050471\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-purple-700 underline hover:text-purple-900\">didn't say whether he'd veto</a> it. The underlying debate is not really about whether China is a threat. It is about whether Congress or the president should control the trade-off between national security and the profits of American chipmakers.",
+      "<strong>The Bottom Line: Congress united behind tighter chip controls, and markets reacted to the bill before Trump spoke. Trump has not committed either way, and because Congress has adjourned, doing nothing is effectively a veto option.</strong>"
     ],
     "sources": [
       {
-        "text": "Reuters (via Investing.com) \u2014 Trump says 'we'll see' when asked if he will sign AI chips export control bill",
-        "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530"
+        "text": "Quartz \u2014 Trump warns AI chip export bill could spark trade war",
+        "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
       },
       {
-        "text": "ABC News \u2014 House votes on Senate-passed chip export control package",
-        "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        "text": "Electronics Weekly \u2014 US Congress votes for tough tech export controls",
+        "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/"
       },
       {
-        "text": "CNBC \u2014 Trump weighs AI chip export controls bill",
+        "text": "CNBC \u2014 Trump weighs AI chip export controls bill aimed at China and Nvidia",
         "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
       },
       {
-        "text": "Breitbart \u2014 US lawmakers pass chip export restrictions aimed at China",
-        "url": "https://www.breitbart.com/news/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/"
+        "text": "24/7 Wall St. \u2014 Trump says the China chip bill could send chip stocks down very substantially",
+        "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/"
       },
       {
-        "text": "Breitbart \u2014 Cotton: Trump hasn't improved from Biden on preventing chips going to China",
-        "url": "https://www.breitbart.com/clips/2026/12/18/cotton-trump-hasnt-improved-from-biden-on-preventing-chips-going-to-china-may-have-gotten-worse/"
+        "text": "Axios \u2014 Trump hints at veto of China chips bill",
+        "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+      },
+      {
+        "text": "Investing.com \u2014 Trump says chip export bill will likely cause trade war: WSJ",
+        "url": "https://uk.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5050471"
+      },
+      {
+        "text": "CBC News \u2014 Congress passes chip export controls bill as Trump weighs China stance",
+        "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479"
       }
     ]
   }
