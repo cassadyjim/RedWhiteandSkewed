@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:47:19 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-23-chip-export-control-bill-trump-veto-decision.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-23-chip-export-control-bill-trump-veto-decision.html</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A bill limiting exports of advanced AI chips to China passed the Senate unanimously and the House 331-0, and President Trump has not said whether he will sign it. | Right: Trump Weighs Chip Bill That Could Sink U.S. Tech Stocks and Tie His Hands on China | Left: Congress Unanimously Rebukes Trump on China Chips, and He May Veto It Anyway</description>
+    <enclosure url="https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Backing Family Choice or Draining Working Parents' Aid? HHS Moves to Pay Married Stay-at-Home Parents From the Child Care Fund</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-22-hhs-stay-at-home-parent-child-care-fund-rule.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Fri, 19 Jun 2026 12:00:00 +0000</pubDate>
     <description>President Trump signed a 14-point peace agreement with Iran on June 17, 2026, ending a four-month war that killed 13 U.S. service members, but the deal's terms have sparked fierce debate across party  | Right: Trump Secures Historic Peace Deal with Iran, Ends Costly War | Left: Trump Hands Iran Major Victory, Lifting Sanctions While Nuclear Threat Remains</description>
     <enclosure url="https://images.pexels.com/photos/18335700/pexels-photo-18335700.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Presidential Branding or Historical Vandalism? Trump's Kennedy Center Name Battle Reaches Climax</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-13-kennedy-center-trump-name-removal-court-battle.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-13-kennedy-center-trump-name-removal-court-battle.html</guid>
-    <pubDate>Sat, 13 Jun 2026 12:00:00 +0000</pubDate>
-    <description>Workers removed President Trump's name from the Kennedy Center early Saturday morning after a federal court ruled the renaming illegal and ordered its removal by Friday night. | Right: Activist Judge Forces Removal of Trump's Name from Kennedy Center Despite Weather Delays | Left: Courts Block Trump's Illegal Attempt to Rename Kennedy Center After Himself</description>
-    <enclosure url="https://images.pexels.com/photos/18466744/pexels-photo-18466744.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
