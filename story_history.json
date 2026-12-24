@@ -166,6 +166,21 @@
         "MATCH Act",
         "Nvidia"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "core-inflation-three-year-high-gdp-4-3-fed-hike",
+      "topic": "PCE inflation core inflation Federal Reserve rate hike GDP",
+      "title": "Growth Boom or Price Squeeze? Core Inflation Hits a Three-Year High as GDP Runs at 4.3%",
+      "topic_id": "inflation-pce-fed-hikes",
+      "category": "economy-jobs",
+      "keywords": [
+        "PCE inflation",
+        "core inflation",
+        "Federal Reserve",
+        "rate hike",
+        "GDP"
+      ]
     }
   ]
 }

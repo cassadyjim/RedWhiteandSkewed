@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:45:30 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Growth Boom or Price Squeeze? Core Inflation Hits a Three-Year High as GDP Runs at 4.3%</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-24-core-inflation-three-year-high-gdp-4-3-fed-hike.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-24-core-inflation-three-year-high-gdp-4-3-fed-hike.html</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+    <description>New Commerce Department data show core PCE inflation rose to 3.4% in November, a three-year high, while third-quarter GDP growth was confirmed at a 4.3% annualized rate. | Right: Economy Roars at 4.3% as Republicans Warn Democrat Spending Would Reignite Inflation | Left: Inflation Hits Three-Year High on Trump's Watch as Paychecks Fall Behind</description>
+    <enclosure url="https://images.pexels.com/photos/6534073/pexels-photo-6534073.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Closing China's Chip Pipeline or Kneecapping U.S. Industry? Unanimous Export-Control Bill Lands on Trump's Desk With a Veto in Play</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-23-chip-export-control-bill-trump-veto-decision.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate>
     <description>Supreme Court expected to rule within days on Trump's executive order ending birthright citizenship for children of undocumented immigrants. | Right: Trump Ends Birthright Citizenship Abuse, Closes Immigration Loophole | Left: Trump's Attack on Constitution: Executive Order Denies Babies Citizenship</description>
     <enclosure url="https://images.pexels.com/photos/8788264/pexels-photo-8788264.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Peace Deal or Surrender? Trump's Iran Agreement Splits America</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-19-trump-iran-deal-peace-or-surrender.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-19-trump-iran-deal-peace-or-surrender.html</guid>
-    <pubDate>Fri, 19 Jun 2026 12:00:00 +0000</pubDate>
-    <description>President Trump signed a 14-point peace agreement with Iran on June 17, 2026, ending a four-month war that killed 13 U.S. service members, but the deal's terms have sparked fierce debate across party  | Right: Trump Secures Historic Peace Deal with Iran, Ends Costly War | Left: Trump Hands Iran Major Victory, Lifting Sanctions While Nuclear Threat Remains</description>
-    <enclosure url="https://images.pexels.com/photos/18335700/pexels-photo-18335700.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
