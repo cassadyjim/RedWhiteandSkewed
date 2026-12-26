@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-26",
+  "email_sent_at": "2026-12-26T08:28:59.623091",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Fraud Crackdown or Backdoor Benefit Cut? Trump Signs Farm Bill, Then Orders States to Repay SNAP Errors",
+      "slug": "farm-bill-snap-repayment-executive-order",
+      "category": "taxes-budget",
+      "topic_id": "snap-state-repayment-order",
+      "topic_keywords": [
+        "farm bill",
+        "SNAP",
+        "executive order",
+        "state cost-sharing",
+        "food stamps"
+      ],
+      "what_happened": "On Dec. 23 Trump signed a five-year, roughly $1.4 trillion farm bill that pushes the SNAP cost shift to states back two years. At the same ceremony he issued an order making states repay SNAP mispayments, which Democrats said on Dec. 23-24 guts the delay they bargained for.",
+      "policy_stakes": "Billions in food-aid costs could move from Washington to state budgets despite the delay Congress just enacted.",
+      "right_coverage": "The Washington Examiner presents the order as empowering Agriculture Secretary Rollins to claw back misused SNAP money and root out fraud.",
+      "left_coverage": "States Newsroom (via CT Mirror) and the NYT stress Schumer's and Rep. Angie Craig's charge that the order reverses the bipartisan deal and hits hungry families.",
+      "exclusion_check": "This is a signed law plus an executive order on program funding, not a personal attack or gaffe.",
+      "evidence_urls": [
+        "https://ctmirror.org/2026/12/24/trump-signs-farm-bill-along-with-order-weakening-snap-provision/",
+        "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
+        "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+        "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/amp/"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 8,
+        "freshness": 8,
+        "reader_stakes": 9,
+        "total": 34
+      },
+      "conservative_headline": "Trump Delivers for Farmers, Orders States to Pay Back Food Stamp Waste",
+      "liberal_headline": "Trump Signs SNAP Delay, Then Undercuts It With Order Squeezing States",
+      "poll_question": "Should states have to repay Washington for SNAP payment errors?",
+      "poll_option1_label": "Make States Pay",
+      "poll_option1_desc": "States that misspend food aid should reimburse federal taxpayers.",
+      "poll_option2_label": "Honor the Delay",
+      "poll_option2_desc": "The order breaks Congress's deal and will shrink food aid.",
+      "pexels_search_terms": "grocery store food assistance farm",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A signed farm bill plus an executive order on SNAP costs, with the Washington Examiner and NYT/States Newsroom framing it differently and reasonable disagreement on both fraud and state burden."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Restoring Work or Rationing Care by Paperwork? Medicaid Work Requirements Go Live Nationwide on Jan. 1",
+      "slug": "medicaid-work-requirements-january-1-start",
+      "category": "healthcare",
+      "topic_id": "medicaid-work-requirements-rollout",
+      "topic_keywords": [
+        "Medicaid",
+        "work requirements",
+        "One Big Beautiful Bill Act",
+        "coverage losses",
+        "state implementation"
+      ],
+      "what_happened": "Reporting on Dec. 25-26 shows 43 states and D.C. must begin applying the 80-hour monthly work rule to Medicaid expansion adults on Jan. 1, 2027. More than 30 states are using a six-month grace period before anyone is dropped; Indiana alone says 58,000 enrollees are at risk.",
+      "policy_stakes": "CBO projects more than 5 million people could lose coverage, against roughly $326 billion in projected federal savings.",
+      "right_coverage": "Backers of the 2025 law defend the rule as a fiscal and work-incentive reform; no right-outlet piece surfaced in this sweep, so this framing is inferred.",
+      "left_coverage": "The Philadelphia Inquirer and KFF-based coverage in TheStreet emphasize Democratic officials' warnings that red tape, not ineligibility, will drive losses.",
+      "exclusion_check": "This is a statutory eligibility change taking effect, with no personal or tabloid element.",
+      "evidence_urls": [
+        "https://heraldbulletin.com/news/state-tells-medicaid-enrollees-to-not-panic/article_4bae7fe2-7a23-534a-a8d1-9f0b7749d271.html",
+        "https://polialert.com/political-news/medicaid-work-rules-january-2027",
+        "https://www.inquirer.com/health/medicaid-pennsylvania-new-jersey-work-requirements-trump-administration-20261221.html",
+        "https://www.thestreet.com/personal-finance/medicaid-work-requirements-coverage-loss"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 10,
+        "total": 32
+      },
+      "conservative_headline": "Medicaid Work Rules Finally Take Effect, Asking Able-Bodied Adults to Do Their Part",
+      "liberal_headline": "Millions Risk Losing Health Coverage to Paperwork as Medicaid Work Rules Begin",
+      "poll_question": "Should able-bodied adults have to document work to keep Medicaid?",
+      "poll_option1_label": "Require Work",
+      "poll_option1_desc": "Benefits for working-age adults should come with a work or service obligation.",
+      "poll_option2_label": "Protect Coverage",
+      "poll_option2_desc": "Reporting rules will strip care from eligible people who already work.",
+      "pexels_search_terms": "hospital patient paperwork clinic",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The policy is major, but no right-leaning coverage surfaced and the right framing is only inferred, so the heavy two-sided coverage test isn't met."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Force Multiplier or Mission Creep? Pentagon Commits Planes and Guard Troops to Deportation Drive",
+      "slug": "pentagon-planes-national-guard-deportation-support",
+      "category": "immigration",
+      "topic_id": "military-support-immigration-enforcement",
+      "topic_keywords": [
+        "Pentagon",
+        "deportation flights",
+        "National Guard",
+        "ICE",
+        "military readiness"
+      ],
+      "what_happened": "Memos obtained by the AP and reported Dec. 24 show the Pentagon agreed this week to nine deportation flights a week and 800 flight hours through September 2027. A September memo separately approved up to 5,000 National Guard troops for support work at ICE facilities.",
+      "policy_stakes": "The question is how far defense money, aircraft and Guard personnel can be diverted to civilian immigration enforcement.",
+      "right_coverage": "Breitbart ran the AP account under a headline about the military supporting immigration enforcement, without the readiness critique in its summary.",
+      "left_coverage": "PBS NewsHour and CBS foreground Democratic lawmakers' finding that at least $2 billion was pulled from core defense missions, hurting readiness.",
+      "exclusion_check": "The story rests on Pentagon agreements confirmed across several outlets and concerns resource policy, not an individual.",
+      "evidence_urls": [
+        "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+        "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+        "https://www.breitbart.com/news/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+        "https://wtop.com/national/2026/12/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 30
+      },
+      "conservative_headline": "Pentagon Steps Up With Planes and Guard Troops to Speed Deportations",
+      "liberal_headline": "Secret Memos Reveal Military Being Pulled Deeper Into Trump's Deportation Machine",
+      "poll_question": "Should military planes and Guard troops support deportation operations?",
+      "poll_option1_label": "Use the Military",
+      "poll_option1_desc": "Border security is national security; military assets should help.",
+      "poll_option2_label": "Keep Them Separate",
+      "poll_option2_desc": "Diverting troops and planes hurts readiness and blurs civilian enforcement.",
+      "pexels_search_terms": "military cargo plane tarmac",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The policy is real, but the right-side coverage is just Breitbart rerunning the AP account with no distinct framing, so it isn't heavy two-sided coverage."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Finishing the Job or Funding a Quagmire? Iran Says No Real Ceasefire Talks as Democrats Ready a Funding Cutoff",
+      "slug": "iran-war-ceasefire-stall-funding-cutoff",
+      "category": "foreign-policy-war",
+      "topic_id": "iran-war-funding",
+      "topic_keywords": [
+        "Iran war",
+        "ceasefire",
+        "power of the purse",
+        "Araghchi",
+        "Pentagon funding"
+      ],
+      "what_happened": "On Dec. 26 Iranian Foreign Minister Araghchi said no serious ceasefire negotiations with Washington are under way and that he has seen no U.S. movement since the midterms. A day earlier, on the war's 300th day, Sen. Duckworth renewed her demand to end it as incoming Democratic majorities prepare to restrict war funding.",
+      "policy_stakes": "The new Congress must decide whether to cut off money for the war while Republicans seek funds to rebuild depleted munitions.",
+      "right_coverage": "Republicans quoted in The Hill prioritize replenishing Pentagon stockpiles; no right-outlet piece on today's development surfaced in this sweep.",
+      "left_coverage": "HuffPost and Al Jazeera highlight Duckworth's 'quagmire' argument and the lack of congressional authorization for the February strikes.",
+      "exclusion_check": "This is a war-funding and strategy dispute, and it is a separate conflict from the Cuba story already covered.",
+      "evidence_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+        "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us",
+        "https://www.yahoo.com/news/politics/articles/quagmire-must-end-sen-duckworth-044904056.html",
+        "https://thehill.com/policy/international/6243997-democrats-seek-end-iran-war-questions/"
+      ],
+      "scores": {
+        "policy_impact": 9,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 8,
+        "total": 30
+      },
+      "conservative_headline": "Tehran Stonewalls Talks as Democrats Plot to Defund Troops Mid-Fight",
+      "liberal_headline": "Day 300 of an Unauthorized War: No Talks, No Plan, and Congress Poised to Act",
+      "poll_question": "Should Congress cut off funding for the Iran war?",
+      "poll_option1_label": "Keep Funding",
+      "poll_option1_desc": "Cutting funds mid-conflict endangers troops and rewards Tehran.",
+      "poll_option2_label": "Cut It Off",
+      "poll_option2_desc": "Congress never authorized this war and should end it.",
+      "pexels_search_terms": "navy warship capitol building",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The war-funding dispute is substantive, but no right-outlet coverage of the development surfaced, and the hook is mostly an Iranian statement and Duckworth's renewed demand."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Lawful Limits or Defying Congress? DOJ Offers a Reading Room, Not Copies, Under New Epstein Files Law",
+      "slug": "epstein-files-transparency-act-doj-compliance",
+      "category": "agency-power",
+      "topic_id": "epstein-files-act-oversight-compliance",
+      "topic_keywords": [
+        "Epstein Files Transparency Act II",
+        "congressional oversight",
+        "Justice Department",
+        "veto override",
+        "separation of powers"
+      ],
+      "what_happened": "On Dec. 24, the first deadline under a disclosure law enacted Dec. 17 over Trump's veto (415-5 in the House, 98-1 in the Senate), DOJ declined to send unredacted copies to House Oversight Democrats' staff. It offered incoming chair Robert Garcia in-person reading-room access instead, which he called an illegal cover-up.",
+      "policy_stakes": "The dispute tests whether the executive branch or Congress decides what compliance with a records-access statute requires.",
+      "right_coverage": "Fox News leads with DOJ's point that Garcia used the files room only twice in 11 months, casting his demand as theater.",
+      "left_coverage": "CNN and Politico frame it as the administration defying a week-old law that requires unredacted access within seven days.",
+      "exclusion_check": "The story is about enforcing a newly enacted statute and oversight powers, not about any individual's conduct or character.",
+      "evidence_urls": [
+        "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+        "https://www.newsnationnow.com/politics/epstein-files-robert-garcia/",
+        "https://www.yahoo.com/news/politics/articles/garcia-justice-department-spar-over-153930821.html"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 9,
+        "freshness": 9,
+        "reader_stakes": 4,
+        "total": 27
+      },
+      "conservative_headline": "DOJ Calls Out Democrat's Epstein Files Stunt: He Barely Visited the Reading Room",
+      "liberal_headline": "Trump DOJ Defies New Epstein Law, Refuses Congress Unredacted Files",
+      "poll_question": "Does offering reading-room access satisfy the new disclosure law?",
+      "poll_option1_label": "DOJ Complied",
+      "poll_option1_desc": "The law grants members access, not copies for partisan staff.",
+      "poll_option2_label": "Hand Them Over",
+      "poll_option2_desc": "Congress overrode a veto to get the files; DOJ must deliver.",
+      "pexels_search_terms": "justice department building documents",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A dispute over compliance with a newly enacted law, covered by both Fox and CNN/Politico with clearly different framings on executive versus congressional authority."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Operational Security or Vanishing Detainees? Judge Orders ICE to Put Locations Back on Its Tracker",
+      "slug": "judge-orders-ice-restore-detainee-locator",
+      "category": "immigration",
+      "topic_id": "ice-detainee-locator-ruling",
+      "topic_keywords": [
+        "ICE",
+        "detainee locator",
+        "due process",
+        "final deportation orders",
+        "federal judge"
+      ],
+      "what_happened": "A federal judge ruled Dec. 24 that ICE must again show online where it holds thousands of detainees with final deportation orders while a lawsuit proceeds. ICE had stopped listing those locations in September, and advocates said lawyers and families could no longer find people.",
+      "policy_stakes": "The ruling sets how much transparency ICE owes about detainees and whether they can reach counsel before removal.",
+      "right_coverage": "LiveNOW from Fox reported the order as straight news with no ICE response; right-outlet commentary on this ruling did not surface in the sweep.",
+      "left_coverage": "PBS NewsHour and the AP lead with advocates' claim that immigrants 'disappeared' and lost a practical chance to contest removal.",
+      "exclusion_check": "This is a court order on an agency-wide detention policy, not an individual incident or viral clip.",
+      "evidence_urls": [
+        "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+        "https://www.yahoo.com/news/us/articles/judge-orders-ice-restore-disappeared-220503201.html",
+        "https://www.thedailystar.com/news/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/article_7ffd35cd-735b-5701-993b-e62f8fdae82a.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 5,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "Judge Forces ICE to Publicize Where Deportable Detainees Are Held",
+      "liberal_headline": "Court Orders ICE to Stop Hiding Detainees From Families and Lawyers",
+      "poll_question": "Should ICE have to publicly list where it holds detainees?",
+      "poll_option1_label": "Agency Discretion",
+      "poll_option1_desc": "ICE should control location data for people already ordered removed.",
+      "poll_option2_label": "Full Transparency",
+      "poll_option2_desc": "Families and lawyers must be able to find anyone in custody.",
+      "pexels_search_terms": "detention center fence courthouse",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The court ruling is policy-based, but right-leaning coverage is only a straight-news item and no commentary surfaced, so there is no real two-sided framing contest."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "School Choice for All or a Voucher by Another Name? Governors Face Jan. 1 Deadline on Federal Scholarship Credit",
+      "slug": "federal-scholarship-tax-credit-opt-in-deadline",
+      "category": "education",
+      "topic_id": "federal-scholarship-tax-credit-opt-in",
+      "topic_keywords": [
+        "school choice",
+        "Federal Scholarship Tax Credit",
+        "governors",
+        "private school scholarships",
+        "opt-in deadline"
+      ],
+      "what_happened": "Governors have until Jan. 1, 2027 to opt in to the new federal scholarship tax credit for 2027, and trackers this week count 33 or 34 states plus D.C. as in. A Dec. 25 report shows Pennsylvania and New Jersey joining while Virginia, Maryland and Delaware stay out.",
+      "policy_stakes": "Opting in decides whether a state's students can receive scholarships funded by federal credits of up to $1,700 per donor.",
+      "right_coverage": "The Washington Examiner stresses that Republican-led states are nearly unanimous for the credit while Democratic governors are split.",
+      "left_coverage": "Democratic governors quoted in CPA Practice Advisor and Whiteboard Advisors call the program unproven and short on state oversight.",
+      "exclusion_check": "This is a state-by-state policy decision on a federal tax program with a hard deadline.",
+      "evidence_urls": [
+        "https://www.washingtonexaminer.com/policy/education/4839710/democrat-governors-trump-school-choice-tax-credit/",
+        "https://dailypresser.com/states-split-over-new-federal-school-tax-credit-as-deadline-looms/",
+        "https://www.cpapracticeadvisor.com/2026/12/21/three-more-out-one-more-in-democrats-continue-to-split-on-federal-scholarship-tax-credit/196535/",
+        "https://eftccredit.com/states"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 6,
+        "freshness": 5,
+        "reader_stakes": 7,
+        "total": 25
+      },
+      "conservative_headline": "Blue-State Governors Block Families From Trump's School Choice Scholarships",
+      "liberal_headline": "Democratic Governors Balk at Unproven Federal Voucher Scheme as Deadline Nears",
+      "poll_question": "Should your state opt in to the federal scholarship tax credit?",
+      "poll_option1_label": "Opt In",
+      "poll_option1_desc": "Families deserve scholarship dollars to choose the school that fits.",
+      "poll_option2_label": "Opt Out",
+      "poll_option2_desc": "The credit diverts support from public schools with little oversight.",
+      "pexels_search_terms": "classroom students school desks",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The policy is genuine, but left-side coverage is thin trade-outlet quotes rather than heavy coverage from left-leaning outlets."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Smarter Science or Weaker Safeguards? EPA Rewrites How It Judges Toxic Chemical Risks",
+      "slug": "epa-tsca-risk-evaluation-rule-rewrite",
+      "category": "energy-environment",
+      "topic_id": "epa-tsca-risk-evaluation-rule",
+      "topic_keywords": [
+        "EPA",
+        "TSCA",
+        "chemical risk evaluation",
+        "Zeldin",
+        "deregulation"
+      ],
+      "what_happened": "EPA released a final chemical risk-evaluation rule on Dec. 22 and published it Dec. 23, effective immediately. It scraps the 2024 'whole chemical' approach in favor of use-by-use findings and lets the agency assume workers wear protective gear.",
+      "policy_stakes": "The framework governs how existing chemicals are judged unsafe and restricted, including evaluations now in progress.",
+      "right_coverage": "Administrator Zeldin's case, relayed by industry-side legal outlets, is that the change makes reviews workable and timely; no right-outlet piece surfaced.",
+      "left_coverage": "Critics cited in trade coverage warn the rule weakens toxic-chemical regulation, and law firms expect new litigation.",
+      "exclusion_check": "This is a final federal regulation with immediate legal effect, not a personality dispute.",
+      "evidence_urls": [
+        "https://www.arnoldporter.com/en/perspectives/blogs/environmental-edge/2026/12/epa-releases-much-anticipated-amendments-to-tsca-risk-evaluation-rules",
+        "https://natlawreview.com/article/epa-finalizes-tsca-risk-evaluation-framework-rule-drawing-heavily-landmark-fifth",
+        "https://theintelligent.us/environment/2026/epa-finalizes-revised-tsca-framework-chemical-risk-evaluations"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 4,
+        "freshness": 5,
+        "reader_stakes": 6,
+        "total": 21
+      },
+      "conservative_headline": "Zeldin's EPA Restores Common Sense to Chemical Reviews, Ending Biden-Era Overreach",
+      "liberal_headline": "EPA Quietly Loosens Toxic Chemical Rules Days Before Christmas",
+      "poll_question": "Should EPA judge chemical risks use by use rather than as a whole?",
+      "poll_option1_label": "Use by Use",
+      "poll_option1_desc": "Targeted reviews avoid banning chemicals that are safe in practice.",
+      "poll_option2_label": "Whole Chemical",
+      "poll_option2_desc": "Narrow reviews and assumed protective gear understate real exposure.",
+      "pexels_search_terms": "chemical plant laboratory safety",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The regulation is substantive, but no right-outlet piece surfaced and coverage is mostly legal and trade press, not heavy partisan coverage."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Enforcing Drug Law or Blocking Lifesaving Care? DOJ Sues to Close Rhode Island's Supervised Drug-Use Site",
+      "slug": "doj-sues-rhode-island-supervised-consumption-site",
+      "category": "crime-guns",
+      "topic_id": "supervised-consumption-sites-federal-suit",
+      "topic_keywords": [
+        "supervised consumption",
+        "Controlled Substances Act",
+        "Rhode Island",
+        "harm reduction",
+        "federal preemption"
+      ],
+      "what_happened": "The Justice Department sued Project Weber/RENEW on Dec. 21, asking a Providence federal court to permanently shut the nation's first state-authorized supervised drug-use center. Follow-up coverage through Dec. 25 shows the nonprofit vowing to fight the case.",
+      "policy_stakes": "A win for DOJ would establish that the federal 'crack house' statute overrides state-licensed harm-reduction sites nationwide.",
+      "right_coverage": "The Intelligent's coverage sides with DOJ's view that Rhode Island cannot override Congress and that such sites facilitate illegal drug use.",
+      "left_coverage": "The Partnership to End Addiction's news service notes evidence linking such sites to fewer overdose deaths and more treatment access.",
+      "exclusion_check": "This is federal litigation over a state drug-policy law, confirmed by Reuters and others.",
+      "evidence_urls": [
+        "https://usnews.com/news/top-news/articles/2026-12-21/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center",
+        "https://drugfree.org/drug-and-alcohol-news/doj-sues-rhode-island-overdose-prevention-site",
+        "https://thenewportbuzz.com/trump-administration-sues-rhode-island-drug-consumption-center-project-weber-renew/82272",
+        "https://theintelligent.us/society/2026/justice-department-sues-rhode-island-operator-supervised-drug-consumption-site"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 4,
+        "reader_stakes": 4,
+        "total": 20
+      },
+      "conservative_headline": "DOJ Moves to Shut Down State-Sanctioned Fentanyl Den in Rhode Island",
+      "liberal_headline": "Trump DOJ Targets Overdose Prevention Center Credited With Saving Lives",
+      "poll_question": "Should states be allowed to license supervised drug-use sites?",
+      "poll_option1_label": "Enforce Federal Law",
+      "poll_option1_desc": "Sites that host illegal drug use break federal law and harm neighborhoods.",
+      "poll_option2_label": "Let States Decide",
+      "poll_option2_desc": "Supervised sites prevent overdose deaths and connect people to treatment.",
+      "pexels_search_terms": "courthouse gavel medical clinic",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The litigation is a real policy fight, but coverage cited is from obscure or non-partisan outlets, so heavy coverage by both sides isn't shown."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 228.3,
+    "input_tokens": 370780,
+    "output_tokens": 22802
+  }
+}
