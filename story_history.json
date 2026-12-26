@@ -2,21 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-11",
-      "slug": "fed-hikes-rates-again-over-trump-objections",
-      "topic": "Federal Reserve Kevin Warsh interest rates Fed independence Trump",
-      "title": "Inflation Fighter or Growth Killer? Warsh's Fed Hikes Rates Again Over Trump's Objections",
-      "topic_id": "fed-december-rate-hike",
-      "category": "fed-rates",
-      "keywords": [
-        "Federal Reserve",
-        "Kevin Warsh",
-        "interest rates",
-        "Fed independence",
-        "Trump"
-      ]
-    },
-    {
       "date": "2026-12-12",
       "slug": "supreme-court-third-country-deportations-dvd",
       "topic": "third-country deportations Supreme Court DHS v. D.V.D. due process Judge Murphy",
@@ -195,6 +180,21 @@
         "military action",
         "Rubio",
         "congressional authorization"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "farm-bill-snap-repayment-executive-order",
+      "topic": "farm bill SNAP executive order state cost-sharing food stamps",
+      "title": "Fraud Crackdown or Backdoor Benefit Cut? Trump Signs Farm Bill, Then Orders States to Repay SNAP Errors",
+      "topic_id": "snap-state-repayment-order",
+      "category": "taxes-budget",
+      "keywords": [
+        "farm bill",
+        "SNAP",
+        "executive order",
+        "state cost-sharing",
+        "food stamps"
       ]
     }
   ]

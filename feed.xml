@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:13:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:39:10 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Fraud Crackdown or Backdoor Benefit Cut? Trump Signs Farm Bill, Then Orders States to Repay SNAP Errors</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-26-farm-bill-snap-repayment-executive-order.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-26-farm-bill-snap-repayment-executive-order.html</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <description>President Trump signed a bipartisan five-year farm bill that delays new SNAP cost-sharing rules for states, then signed an executive order directing USDA to recover improperly issued food stamp benefi | Right: Trump Delivers for Farmers, Orders States to Pay Back Food Stamp Waste | Left: Trump Signs SNAP Delay, Then Undercuts It With Order Squeezing States</description>
+    <enclosure url="https://images.pexels.com/photos/4117774/pexels-photo-4117774.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Toppling a Failed Regime or Starting an Unauthorized War? Trump Sets a Weeks-Long Clock on Cuba Strike Decision</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-25-trump-cuba-military-action-decision-war-powers.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Mon, 29 Jun 2026 12:00:00 +0000</pubDate>
     <description>Social Security's trust fund faces depletion by 2032, triggering automatic 22% benefit cuts unless Congress acts—sparking fierce debate over reform versus revenue solutions. | Right: Reform Needed: Social Security Faces 22% Cut Without Action on Unsustainable Program | Left: GOP Threatens Seniors' Benefits While Protecting Tax Cuts for Billionaires</description>
     <enclosure url="https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Trump Cancels Housing Bill Signing: Election Power Play or Policy Priority?</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-25-trump-cancels-housing-bill-signing-save-act.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-25-trump-cancels-housing-bill-signing-save-act.html</guid>
-    <pubDate>Thu, 25 Jun 2026 12:00:00 +0000</pubDate>
-    <description>President Trump canceled a scheduled signing ceremony for a bipartisan housing bill, demanding Congress first pass the SAVE America Act to overhaul election procedures. | Right: Trump Holds Firm on Election Security, Refuses to Sign Housing Bill Until SAVE Act Passes | Left: Trump Abandons Bipartisan Housing Relief to Push Restrictive Voting Scheme Before Midterms</description>
-    <enclosure url="https://images.pexels.com/photos/8788264/pexels-photo-8788264.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
