@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:39:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:30:51 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Peace Momentum or Putin's Stall Tactic? Russia Hits Kyiv an Hour After Trump-Brokered Christmas Truce Expires</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-27-russia-hits-kyiv-after-trump-christmas-truce-expires.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-27-russia-hits-kyiv-after-trump-christmas-truce-expires.html</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Russian missiles struck Kyiv about an hour after a 48-hour, U.S.-backed Christmas ceasefire expired, killing one person and wounding more than a dozen, according to Ukrainian authorities. The two side | Right: Putin Shatters Trump-Brokered Christmas Truce With Deadly Strike on Kyiv | Left: Trump's Truce Lasts 48 Hours as Russia Pounds Kyiv and U.S. Arms Stay Stalled</description>
+    <enclosure url="https://images.pexels.com/photos/33486220/pexels-photo-33486220.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Fraud Crackdown or Backdoor Benefit Cut? Trump Signs Farm Bill, Then Orders States to Repay SNAP Errors</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-26-farm-bill-snap-repayment-executive-order.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
     <description>Medicare's new GLP-1 Bridge program launches July 1, offering weight loss medications for $50 per month to eligible seniors through 2027. | Right: Medicare Launches Controversial $50 Weight Loss Drug Program, Billions in New Entitlement Spending | Left: Medicare Finally Covers Life-Saving Weight Loss Medications, Expanding Healthcare Access for Seniors</description>
     <enclosure url="https://images.pexels.com/photos/9742736/pexels-photo-9742736.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Social Security Solvency or Political Football? 2032 Cuts Loom Over Midterms</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-29-social-security-2032-crisis-debate.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-29-social-security-2032-crisis-debate.html</guid>
-    <pubDate>Mon, 29 Jun 2026 12:00:00 +0000</pubDate>
-    <description>Social Security's trust fund faces depletion by 2032, triggering automatic 22% benefit cuts unless Congress acts—sparking fierce debate over reform versus revenue solutions. | Right: Reform Needed: Social Security Faces 22% Cut Without Action on Unsustainable Program | Left: GOP Threatens Seniors' Benefits While Protecting Tax Cuts for Billionaires</description>
-    <enclosure url="https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>

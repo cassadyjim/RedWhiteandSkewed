@@ -2,21 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-12",
-      "slug": "supreme-court-third-country-deportations-dvd",
-      "topic": "third-country deportations Supreme Court DHS v. D.V.D. due process Judge Murphy",
-      "title": "Border Security or Due Process? Supreme Court Weighs Trump's Third-Country Deportations",
-      "topic_id": "third-country-deportations",
-      "category": "immigration",
-      "keywords": [
-        "third-country deportations",
-        "Supreme Court",
-        "DHS v. D.V.D.",
-        "due process",
-        "Judge Murphy"
-      ]
-    },
-    {
       "date": "2026-12-13",
       "slug": "house-iran-war-powers-vote-213-208",
       "topic": "Iran war War Powers Resolution House vote Article II Massie",
@@ -195,6 +180,21 @@
         "executive order",
         "state cost-sharing",
         "food stamps"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "russia-hits-kyiv-after-trump-christmas-truce-expires",
+      "topic": "Ukraine Russia Christmas ceasefire Patriot missiles security guarantees",
+      "title": "Peace Momentum or Putin's Stall Tactic? Russia Hits Kyiv an Hour After Trump-Brokered Christmas Truce Expires",
+      "topic_id": "ukraine-christmas-truce-collapse",
+      "category": "foreign-policy-war",
+      "keywords": [
+        "Ukraine",
+        "Russia",
+        "Christmas ceasefire",
+        "Patriot missiles",
+        "security guarantees"
       ]
     }
   ]
