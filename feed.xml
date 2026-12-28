@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:30:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:04:59 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Pressure Paying Off or Sign of Weakness? Vance and Bessent Push Iran for Direct Talks While Keeping the Hormuz Blockade</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-28-vance-bessent-iran-direct-talks-hormuz-blockade.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-28-vance-bessent-iran-direct-talks-hormuz-blockade.html</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <description>According to a copy obtained by Axios, Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a letter proposing direct talks within days but offering no upfront relief from sanctions  | Right: Trump Team Offers Iran Direct Talks on America's Terms: No Sanctions Relief, Blockade Stays | Left: Leaked Letter Shows White House Scrambling for an Exit From Its Stalled Iran War</description>
+    <enclosure url="https://images.pexels.com/photos/14545803/pexels-photo-14545803.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Peace Momentum or Putin's Stall Tactic? Russia Hits Kyiv an Hour After Trump-Brokered Christmas Truce Expires</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-27-russia-hits-kyiv-after-trump-christmas-truce-expires.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Thu, 02 Jul 2026 12:00:00 +0000</pubDate>
     <description>Supreme Court struck down President Trump's executive order ending birthright citizenship in a 6-3 ruling on June 30, 2026 | Right: Activist Court Blocks President's Authority to Stop Birth Tourism and Anchor Baby Loopholes | Left: Supreme Court Rejects Trump's Unconstitutional Attack on 14th Amendment Birthright Citizenship</description>
     <enclosure url="https://images.pexels.com/photos/36984937/pexels-photo-36984937.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Healthcare Breakthrough or Taxpayer Burden? Medicare Covers Weight Loss Drugs for $50</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-06-30-medicare-glp1-weight-loss-coverage-ozempic-wegovy.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-06-30-medicare-glp1-weight-loss-coverage-ozempic-wegovy.html</guid>
-    <pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
-    <description>Medicare's new GLP-1 Bridge program launches July 1, offering weight loss medications for $50 per month to eligible seniors through 2027. | Right: Medicare Launches Controversial $50 Weight Loss Drug Program, Billions in New Entitlement Spending | Left: Medicare Finally Covers Life-Saving Weight Loss Medications, Expanding Healthcare Access for Seniors</description>
-    <enclosure url="https://images.pexels.com/photos/9742736/pexels-photo-9742736.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>

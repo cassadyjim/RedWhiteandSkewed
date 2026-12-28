@@ -2,36 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-13",
-      "slug": "house-iran-war-powers-vote-213-208",
-      "topic": "Iran war War Powers Resolution House vote Article II Massie",
-      "title": "Reining In a President or Undercutting the Troops? House Votes Again to End the Iran War",
-      "topic_id": "iran-war-powers",
-      "category": "foreign-policy-war",
-      "keywords": [
-        "Iran war",
-        "War Powers Resolution",
-        "House vote",
-        "Article II",
-        "Massie"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "slug": "g20-miami-putin-video-zelensky-excluded",
-      "topic": "G20 Miami Putin Zelensky Ukraine ceasefire Russia diplomacy",
-      "title": "Peace Through Engagement or Rewarding the Aggressor? Trump Seats Putin at Miami G20 and Leaves Zelensky Out",
-      "topic_id": "ukraine-g20-putin-zelensky",
-      "category": "foreign-policy-war",
-      "keywords": [
-        "G20 Miami",
-        "Putin",
-        "Zelensky",
-        "Ukraine ceasefire",
-        "Russia diplomacy"
-      ]
-    },
-    {
       "date": "2026-12-17",
       "slug": "doj-sues-houston-ice-cooperation-limits",
       "topic": "Houston sanctuary policy ICE cooperation Justice Department lawsuit Whitmire",
@@ -195,6 +165,21 @@
         "Christmas ceasefire",
         "Patriot missiles",
         "security guarantees"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "vance-bessent-iran-direct-talks-hormuz-blockade",
+      "topic": "Iran direct talks Strait of Hormuz sanctions Vance Bessent letter",
+      "title": "Pressure Paying Off or Sign of Weakness? Vance and Bessent Push Iran for Direct Talks While Keeping the Hormuz Blockade",
+      "topic_id": "iran-direct-talks-blockade",
+      "category": "foreign-policy-war",
+      "keywords": [
+        "Iran",
+        "direct talks",
+        "Strait of Hormuz",
+        "sanctions",
+        "Vance Bessent letter"
       ]
     }
   ]
