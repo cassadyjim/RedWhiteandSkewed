@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:04:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:02:38 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Work Incentive or Coverage Trap? Judge Guts Medicaid Exemption Limits as Democrats Vow to Repeal the Cuts</title>
+    <link>https://www.redwhiteandskewed.com/stories/2026-12-29-medicaid-work-rules-exemption-ruling-democrats-repeal.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-12-29-medicaid-work-rules-exemption-ruling-democrats-repeal.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A federal judge in Maryland struck down four Trump administration limits on who can be exempted from Medicaid work requirements because of serious health conditions, as incoming House Democrats said r | Right: Activist Judge Weakens Medicaid Work Rules as Democrats Plot to Restore Unchecked Spending | Left: Court Shields Sick and Disabled From Trump's Medicaid Red Tape Days Before Cuts Begin</description>
+    <enclosure url="https://images.pexels.com/photos/34260030/pexels-photo-34260030.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Pressure Paying Off or Sign of Weakness? Vance and Bessent Push Iran for Direct Talks While Keeping the Hormuz Blockade</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-28-vance-bessent-iran-direct-talks-hormuz-blockade.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Sun, 05 Jul 2026 12:00:00 +0000</pubDate>
     <description>Supreme Court rules 5-4 that states may count mail-in ballots arriving after Election Day if postmarked on time, with Justice Amy Coney Barrett joining liberal justices | Right: Supreme Court Opens Door to Election Day Chaos with Mail Ballot Ruling | Left: Supreme Court Protects Voting Rights, Rejects GOP Effort to Disqualify Late Ballots</description>
     <enclosure url="https://images.pexels.com/photos/7103199/pexels-photo-7103199.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Constitutional Guardrail or Executive Overreach? Supreme Court Blocks Trump's Birthright Citizenship Ban</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-07-02-supreme-court-birthright-citizenship-trump-executive-order.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-07-02-supreme-court-birthright-citizenship-trump-executive-order.html</guid>
-    <pubDate>Thu, 02 Jul 2026 12:00:00 +0000</pubDate>
-    <description>Supreme Court struck down President Trump's executive order ending birthright citizenship in a 6-3 ruling on June 30, 2026 | Right: Activist Court Blocks President's Authority to Stop Birth Tourism and Anchor Baby Loopholes | Left: Supreme Court Rejects Trump's Unconstitutional Attack on 14th Amendment Birthright Citizenship</description>
-    <enclosure url="https://images.pexels.com/photos/36984937/pexels-photo-36984937.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
