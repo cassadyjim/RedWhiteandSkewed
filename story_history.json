@@ -2,21 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-17",
-      "slug": "doj-sues-houston-ice-cooperation-limits",
-      "topic": "Houston sanctuary policy ICE cooperation Justice Department lawsuit Whitmire",
-      "title": "Enforcing Federal Law or Commandeering City Police? Justice Department Sues Houston Over ICE Limits",
-      "topic_id": "houston-sanctuary-lawsuit",
-      "category": "immigration",
-      "keywords": [
-        "Houston",
-        "sanctuary policy",
-        "ICE cooperation",
-        "Justice Department lawsuit",
-        "Whitmire"
-      ]
-    },
-    {
       "date": "2026-12-18",
       "slug": "supreme-court-large-capacity-magazine-bans",
       "topic": "Supreme Court large-capacity magazines Second Amendment New Jersey gun laws",
@@ -195,6 +180,21 @@
         "medically frail",
         "CMS",
         "Jeffries"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "cuba-strikes-war-powers-notification-democrats-vote",
+      "topic": "Cuba strikes War Powers Resolution Havana naval shipyard CIA drone assessment Congress",
+      "title": "Self-Defense or Unauthorized War? Trump Notifies Congress of Cuba Strikes as Democrats Ready a War Powers Vote",
+      "topic_id": "cuba-strikes-war-powers",
+      "category": "foreign-policy-war",
+      "keywords": [
+        "Cuba strikes",
+        "War Powers Resolution",
+        "Havana naval shipyard",
+        "CIA drone assessment",
+        "Congress"
       ]
     }
   ]

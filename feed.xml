@@ -5,13 +5,21 @@
     <link>https://www.redwhiteandskewed.com/</link>
     <description>The same news story. Conservative framing. Liberal framing. Fact-checked. You decide.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:02:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:43:57 +0000</lastBuildDate>
     <atom:link href="https://www.redwhiteandskewed.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.redwhiteandskewed.com/rws-social-share.png</url>
       <title>Red, White, and Skewed</title>
       <link>https://www.redwhiteandskewed.com/</link>
     </image>
+  <item>
+    <title>Self-Defense or Unauthorized War? Trump Notifies Congress of Cuba Strikes as Democrats Ready a War Powers Vote</title>
+    <link>https://www.redwhiteandskewed.com/stories/2027-01-01-cuba-strikes-war-powers-notification-democrats-vote.html</link>
+    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2027-01-01-cuba-strikes-war-powers-notification-democrats-vote.html</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <description>President Trump formally notified Congress of U.S. strikes on a naval shipyard in Havana, while Democrats, set to take control of both chambers, prepare a war powers resolution to prohibit further mil | Right: Trump Takes Out Cuban Drone Threat 90 Miles From Florida as Democrats Rush to Tie His Hands | Left: CIA Doubted the Drone Threat, Yet Trump Bombed Havana Without Asking Congress</description>
+    <enclosure url="https://images.pexels.com/photos/11739751/pexels-photo-11739751.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Work Incentive or Coverage Trap? Judge Guts Medicaid Exemption Limits as Democrats Vow to Repeal the Cuts</title>
     <link>https://www.redwhiteandskewed.com/stories/2026-12-29-medicaid-work-rules-exemption-ruling-democrats-repeal.html</link>
@@ -403,14 +411,6 @@
     <pubDate>Fri, 10 Jul 2026 12:00:00 +0000</pubDate>
     <description>The Department of Justice has sued 30 states and Washington, D.C. for refusing to provide detailed voter registration data, sparking a fierce partisan battle over election integrity versus voter priva | Right: DOJ Fights for Clean Voter Rolls as 30 States Obstruct Election Integrity Efforts | Left: Trump's DOJ Sues 30 States in Alarming Power Grab for Citizens' Private Voter Information</description>
     <enclosure url="https://images.pexels.com/photos/7103187/pexels-photo-7103187.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Protecting Democracy or Voter Suppression? Supreme Court Rules on Mail-In Ballot Deadlines</title>
-    <link>https://www.redwhiteandskewed.com/stories/2026-07-05-supreme-court-mail-ballot-ruling.html</link>
-    <guid isPermaLink="true">https://www.redwhiteandskewed.com/stories/2026-07-05-supreme-court-mail-ballot-ruling.html</guid>
-    <pubDate>Sun, 05 Jul 2026 12:00:00 +0000</pubDate>
-    <description>Supreme Court rules 5-4 that states may count mail-in ballots arriving after Election Day if postmarked on time, with Justice Amy Coney Barrett joining liberal justices | Right: Supreme Court Opens Door to Election Day Chaos with Mail Ballot Ruling | Left: Supreme Court Protects Voting Rights, Rejects GOP Effort to Disqualify Late Ballots</description>
-    <enclosure url="https://images.pexels.com/photos/7103199/pexels-photo-7103199.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
   </item>
   </channel>
 </rss>
