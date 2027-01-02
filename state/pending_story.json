@@ -1,0 +1,411 @@
+{
+  "date": "2027-01-02",
+  "email_sent_at": "2027-01-02T08:59:46.049740",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Protecting Auto Workers or Taxing Car Buyers? Trump Lifts Canadian Auto Tariff to 35% as Democrats Plan Repeal Votes",
+      "slug": "canada-auto-tariff-35-percent-democrats-repeal",
+      "category": "trade-tariffs",
+      "topic_id": "canada-auto-tariffs",
+      "topic_keywords": [
+        "Canada",
+        "auto tariffs",
+        "Section 232",
+        "Carney",
+        "CUSMA"
+      ],
+      "what_happened": "A Dec. 31 proclamation from Trump lifts the Section 232 duty on Canadian passenger vehicles and core auto parts from 25% to 35%, short of the 50% he had threatened. Carney called it a breach of the North American trade pact, and Democrats who take Congress on Jan. 3 pledge tariff-repeal votes next week, though Section 232 limits their reach.",
+      "policy_stakes": "Car prices, the integrated cross-border auto supply chain, and whether Congress can claw back presidential tariff power.",
+      "right_coverage": "The White House fact sheet, the main pro-tariff framing retrieved, says the hike defends US auto jobs and national security against Canadian retaliation; Fox/WSJ treatment was not separately confirmed.",
+      "left_coverage": "CNN and PBS/AP stress higher sticker prices for American drivers and Democratic vows to overturn the duties.",
+      "exclusion_check": "This is a signed trade action with direct price and jobs effects and a real protectionism-versus-consumer-cost divide, not a remark or feud.",
+      "evidence_urls": [
+        "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+        "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+        "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 8,
+        "freshness": 9,
+        "reader_stakes": 8,
+        "total": 33
+      },
+      "conservative_headline": "Trump Hits Back at Canada's Retaliation With 35% Auto Tariff to Defend American Factories",
+      "liberal_headline": "Trump's New Year's Eve Tariff Hike on Canada Will Raise Car Prices, and Democrats Vow to Stop It",
+      "poll_question": "Should the US raise tariffs on Canadian cars and parts to 35%?",
+      "poll_option1_label": "Defend US Autos",
+      "poll_option1_desc": "Tariffs pressure Canada to deal and bring auto production home.",
+      "poll_option2_label": "Repeal the Tariffs",
+      "poll_option2_desc": "Tariffs raise car prices and endanger jobs on both sides of the border.",
+      "pexels_search_terms": "auto assembly line border trucks",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A signed tariff proclamation with clear policy stakes, a protectionism-versus-consumer-cost divide and Democratic repeal votes planned; right-side coverage is thinner but the White House framing is on record."
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Inflation Fighter or Growth Killer? Fed Signals More 2027 Rate Hikes as Trump Brands It America's 'Most Dangerous Enemy'",
+      "slug": "fed-signals-2027-rate-hikes-trump-attacks",
+      "category": "fed-rates",
+      "topic_id": "fed-rate-hikes-2027",
+      "topic_keywords": [
+        "Federal Reserve",
+        "rate hikes",
+        "Warsh",
+        "inflation",
+        "Treasury yields"
+      ],
+      "what_happened": "Minutes published Dec. 30 show nearly every Fed official expects further increases after December's unanimous quarter-point hike to 4.00%-4.25%, with a couple open to bigger moves. The 10-year Treasury yield closed 2026 near 5.2% on Dec. 31, days after Trump called the Fed the country's most dangerous enemy.",
+      "policy_stakes": "Borrowing costs for mortgages, car loans and the federal debt, plus the central bank's independence from White House pressure.",
+      "right_coverage": "Fox Business foregrounds Trump's case that rates should be lower and his disappointment in his own chair, Kevin Warsh.",
+      "left_coverage": "PBS NewsHour/AP and The Hill emphasize inflation near 3.8% and a White House email pressing Fed governors to cut.",
+      "exclusion_check": "The subject is the rate path and Fed independence; Trump's insult matters only as pressure on a policy decision.",
+      "evidence_urls": [
+        "https://www.cnbc.com/us-economy/",
+        "https://thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes",
+        "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board",
+        "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 7,
+        "freshness": 6,
+        "reader_stakes": 9,
+        "total": 30
+      },
+      "conservative_headline": "Trump Blasts Fed for Choking the Economy as Officials Plot Even More Rate Hikes",
+      "liberal_headline": "Fed Holds Firm on Inflation Despite Trump's Escalating Pressure Campaign",
+      "poll_question": "Should the Fed keep raising interest rates in 2027?",
+      "poll_option1_label": "Cut Rates Now",
+      "poll_option1_desc": "High rates punish borrowers and growth; the Fed should ease.",
+      "poll_option2_label": "Let Fed Decide",
+      "poll_option2_desc": "Inflation is still too high; the Fed must stay independent.",
+      "pexels_search_terms": "federal reserve building interest rates",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Fed rate path and central bank independence are real policy matters with differing right and left framings; Trump's insult is only context."
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Federal Supremacy or State Accountability? Justice Department Sues to Block Six California Laws Restricting ICE",
+      "slug": "doj-sues-california-six-ice-laws",
+      "category": "immigration",
+      "topic_id": "california-ice-restriction-laws",
+      "topic_keywords": [
+        "California",
+        "ICE",
+        "Justice Department lawsuit",
+        "Newsom",
+        "Supremacy Clause"
+      ],
+      "what_happened": "The Justice Department sued California, Newsom and Bonta on Dec. 30 to void six laws that limit immigration agents' equipment, arrest locations and use of state property and let residents sue officers. Most of the measures took effect Jan. 1.",
+      "policy_stakes": "Whether states can regulate how federal immigration officers operate inside their borders, a test for similar fights in nine other states.",
+      "right_coverage": "WORLD (WNG) relays DOJ's case that the laws endanger ICE officers, and a senior federal prosecutor in California branded the state 'pro-criminal.'",
+      "left_coverage": "KQED and the Seattle Times present the laws as transparency and accountability measures passed amid little federal oversight.",
+      "exclusion_check": "A filed federal lawsuit over enacted statutes with a genuine federal-versus-state power dispute, not a personal feud with Newsom.",
+      "evidence_urls": [
+        "https://www.kqed.org/news/12115978/trump-administration-sues-california-over-laws-curbing-immigration-enforcement",
+        "https://www.seattletimes.com/nation-world/nation-politics/justice-department-sues-to-block-more-california-laws-aimed-at-reining-in-federal-agents/",
+        "https://wng.org/sift/doj-sues-california-over-new-immigration-laws-1798736760",
+        "https://www.abc10.com/article/news/politics/doj-sues-california-over-six-laws-restricting-federal-law-enforcement/103-c282d267-77ff-4a35-b568-e1147ae6b119"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 8,
+        "freshness": 8,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "DOJ Sues California Over Laws That Handcuff Federal Immigration Officers",
+      "liberal_headline": "Trump Administration Sues to Erase California's Guardrails on ICE Tactics",
+      "poll_question": "Can states set rules for how federal immigration agents operate?",
+      "poll_option1_label": "Federal Law Rules",
+      "poll_option1_desc": "States cannot obstruct or regulate federal officers enforcing immigration law.",
+      "poll_option2_label": "States Can Limit",
+      "poll_option2_desc": "States may protect residents and control their own property and courts.",
+      "pexels_search_terms": "courthouse california federal agents",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A DOJ lawsuit over enacted state laws is a genuine federal-versus-state power dispute that reasonable people can disagree on."
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Restoring Oversight or Weaponizing Subpoenas? House Democrats Unveil Rules to Enforce Subpoenas as White House Vows to Resist",
+      "slug": "house-democrats-rules-package-subpoena-power",
+      "category": "agency-power",
+      "topic_id": "house-rules-subpoena-power",
+      "topic_keywords": [
+        "House rules package",
+        "subpoenas",
+        "oversight",
+        "rescissions",
+        "Jeffries"
+      ],
+      "what_happened": "On Jan. 1 Jeffries and incoming Rules chair McGovern published the 120th Congress rules package, which the House takes up after convening Jan. 3. Roll Call's account says it lets the House's legal advisory group enforce subpoenas by majority vote and revives pay-as-you-go budgeting, alongside a prediction-market trading ban.",
+      "policy_stakes": "How far a Democratic House can compel records and testimony from the administration, and whether fast-track rescissions of approved spending survive.",
+      "right_coverage": "Right-outlet coverage was not separately retrieved; an administration official quoted by Reuters calls the coming probes politically motivated and baseless.",
+      "left_coverage": "Raw Story and PBS NewsHour focus on subpoena power reaching officials such as Stephen Miller and on the executive-privilege fights ahead.",
+      "exclusion_check": "It centers on chamber rules and oversight powers rather than anyone's conduct, and is separate from the war-powers votes already covered.",
+      "evidence_urls": [
+        "https://democraticleader.house.gov/media/press-releases/house-democrats-unveil-new-rules-put-american-people-back-charge",
+        "https://poptvculture.com/when-do-democrats-take-control-of-congress/",
+        "https://www.rawstory.com/stephen-miller-2678903308/",
+        "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do"
+      ],
+      "scores": {
+        "policy_impact": 7,
+        "bipartisan_heat": 7,
+        "freshness": 9,
+        "reader_stakes": 6,
+        "total": 29
+      },
+      "conservative_headline": "Democrats Rewrite House Rules to Unleash Subpoena Blitz Against Trump White House",
+      "liberal_headline": "House Democrats Restore Congress's Oversight Teeth After Years of Stonewalling",
+      "poll_question": "Should the House expand its power to enforce subpoenas against the administration?",
+      "poll_option1_label": "Partisan Overreach",
+      "poll_option1_desc": "The new rules enable politically driven investigations of the executive branch.",
+      "poll_option2_label": "Needed Oversight",
+      "poll_option2_desc": "Congress must be able to compel answers from any administration.",
+      "pexels_search_terms": "capitol hearing room gavel",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "Right-outlet coverage was not found and the only right-side reaction is a single administration quote, so the claim of heavy coverage from both sides is unverified."
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Overdue Raise or Job Killer? 16 States Lift Minimum Wages as Democrats Push to Move the $7.25 Federal Floor",
+      "slug": "minimum-wage-16-states-federal-floor-fight",
+      "category": "economy-jobs",
+      "topic_id": "federal-minimum-wage-2027",
+      "topic_keywords": [
+        "minimum wage",
+        "$7.25",
+        "Schumer",
+        "state wage hikes",
+        "Economic Policy Institute"
+      ],
+      "what_happened": "Minimum wages rose in 16 states on Jan. 1, lifting pay for an estimated 6.6 million workers, with Michigan reaching $15. Schumer has made a federal increase a first-100-days priority for the Congress convening Jan. 3, with Democratic bills ranging from $17 to $25.",
+      "policy_stakes": "The federal wage floor, frozen at $7.25 since 2009, and labor costs for employers in the 20 states that follow it.",
+      "right_coverage": "National right-outlet coverage was not separately retrieved; employer-side law firm Fisher Phillips and economists cited by FOX19 warn a $25 target could cost jobs.",
+      "left_coverage": "HuffPost, citing the Economic Policy Institute, casts the raises as affordability relief and proof Washington lags the states.",
+      "exclusion_check": "Concrete wage laws took effect and a federal bill is pending, with a classic worker-pay-versus-employment trade-off underneath.",
+      "evidence_urls": [
+        "https://finance.yahoo.com/economy/policy/articles/6-6-million-americans-getting-111300955.html",
+        "https://www.huffpost.com/entry/state-minimum-wage-raises-2027_n_6b2545bee4b01f3795689c78",
+        "https://www.jdsupra.com/legalnews/democrats-make-raising-the-federal-9476500/",
+        "https://www.centraloregondaily.com/news/consumer/democrats-eye-25-minimum-wage-as-they-prepare-to-lead-congress/article_51d48312-e908-5e47-8d6e-c887c9451922.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 8,
+        "reader_stakes": 8,
+        "total": 28
+      },
+      "conservative_headline": "Democrats Eye $25 Federal Minimum Wage That Economists Warn Could Cost Jobs",
+      "liberal_headline": "Millions Get a New Year's Raise While the Federal Minimum Stays Stuck at $7.25",
+      "poll_question": "Should Congress raise the federal minimum wage above $7.25?",
+      "poll_option1_label": "Leave to States",
+      "poll_option1_desc": "A big federal hike costs jobs; states should set their own floors.",
+      "poll_option2_label": "Raise It Nationally",
+      "poll_option2_desc": "A 2009 wage floor no longer covers today's cost of living.",
+      "pexels_search_terms": "cashier paycheck grocery worker",
+      "review": {
+        "verdict": "PASS",
+        "reason": "Minimum wage laws and a pending federal increase present a classic policy disagreement, and outlets on both sides cover it."
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Protecting Tech Security or Provoking Beijing? China Chip Curbs Become Law Without Trump's Signature",
+      "slug": "china-chip-export-curbs-law-without-signature",
+      "category": "tech-ai",
+      "topic_id": "china-ai-chip-export-law",
+      "topic_keywords": [
+        "AI chips",
+        "export controls",
+        "China",
+        "Nvidia",
+        "rare earths"
+      ],
+      "what_happened": "Legislation tightening China's access to advanced US chips and allied chipmaking gear took effect after Trump let the Jan. 1 deadline pass without signing or vetoing it, Reuters reported. Beijing has threatened countermeasures, and the bill had cleared Congress unanimously on Dec. 21.",
+      "policy_stakes": "Export controls on AI hardware versus the trade truce that keeps rare earths and US farm exports flowing.",
+      "right_coverage": "Right-outlet coverage was not separately retrieved; Reuters notes Trump told the Wall Street Journal 'we'll see' about signing, reflecting a hawk-versus-dealmaker split on the right.",
+      "left_coverage": "No distinct left-outlet take was retrieved; Reuters-syndicated reports stress Trump's shifting stance and the Nvidia spying scandal that drove Congress to act.",
+      "exclusion_check": "The story is the statute and its trade fallout, not the personal scandal at Nvidia; the unanimous vote makes the split Congress versus White House rather than party versus party.",
+      "evidence_urls": [
+        "https://rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal",
+        "https://www.businessday.co.za/world/2027-01-02-us-restricts-chinas-access-to-ai-chips-after-nvidia-scandal/",
+        "https://www.thedailystar.net/news/technology/news/us-restricts-chinas-access-ai-chips-following-nvidia-scandal-4375656",
+        "https://kelo.com/2027/01/01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/"
+      ],
+      "scores": {
+        "policy_impact": 8,
+        "bipartisan_heat": 4,
+        "freshness": 9,
+        "reader_stakes": 5,
+        "total": 26
+      },
+      "conservative_headline": "Congress Forces Tougher China Chip Ban Into Law as Trump Weighs Risk to Trade Truce",
+      "liberal_headline": "Trump Declines to Sign Unanimous China Chip Crackdown, Letting It Become Law in Silence",
+      "poll_question": "Should the US tighten AI chip export limits on China even if Beijing retaliates?",
+      "poll_option1_label": "Protect the Truce",
+      "poll_option1_desc": "Leave export controls flexible so the president can preserve the trade truce.",
+      "poll_option2_label": "Lock In Controls",
+      "poll_option2_desc": "Congress should fix chip limits in law to stop smuggling and spying.",
+      "pexels_search_terms": "semiconductor chip wafer factory",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The vote was unanimous, so it is not a left-right divide, and no distinct left or right coverage was retrieved."
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Defending Independence or Dodging Accountability? Roberts Urges 'Mutual Respect' as Democrats Ready Term-Limit and Ethics Bills",
+      "slug": "roberts-year-end-report-court-reform-fight",
+      "category": "courts",
+      "topic_id": "supreme-court-reform-2027",
+      "topic_keywords": [
+        "Supreme Court",
+        "Roberts year-end report",
+        "term limits",
+        "ethics rules",
+        "court expansion"
+      ],
+      "what_happened": "Chief Justice Roberts' Dec. 31 year-end report asked Congress and the White House for mutual respect and condemned threats against judges. It landed three days before a Democratic Congress whose members have proposed 18-year terms, binding ethics rules and a 13-seat court.",
+      "policy_stakes": "The structure of the Supreme Court: justices' tenure, ethics enforcement and the number of seats.",
+      "right_coverage": "American Tribune reads the Democratic term-limit plans as a bid to push conservative justices out on Congress's timetable.",
+      "left_coverage": "Common Dreams amplifies critics who say the court is not immune from accountability, while USA Today notes Democrats' ethics and term-limit push.",
+      "exclusion_check": "It concerns institutional reform proposals and inter-branch relations, not a personal attack on any justice.",
+      "evidence_urls": [
+        "https://www.yahoo.com/news/politics/articles/eve-chief-justice-john-roberts-230020408.html",
+        "https://www.commondreams.org/news/john-roberts-mutual-respect",
+        "https://americantribune.com/roberts-year-end-report-warns-against-intemperate-attacks-on-the-federal-courts",
+        "https://www.aol.co.uk/articles/john-roberts-warns-dangers-threats-150116000.html"
+      ],
+      "scores": {
+        "policy_impact": 5,
+        "bipartisan_heat": 7,
+        "freshness": 8,
+        "reader_stakes": 5,
+        "total": 25
+      },
+      "conservative_headline": "Roberts Warns Against Political Intimidation as Democrats Plot to Remake the Supreme Court",
+      "liberal_headline": "Roberts Asks for 'Respect' While Sidestepping Calls for Ethics Rules and Term Limits",
+      "poll_question": "Should Congress impose term limits and binding ethics rules on Supreme Court justices?",
+      "poll_option1_label": "Protect the Court",
+      "poll_option1_desc": "Restructuring the court is a partisan attack on judicial independence.",
+      "poll_option2_label": "Reform the Court",
+      "poll_option2_desc": "Term limits and enforceable ethics would restore public trust.",
+      "pexels_search_terms": "supreme court building columns",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "It is driven by a ceremonial year-end report and speculative bills, and the coverage cited comes from fringe or partisan outlets rather than heavy mainstream coverage from both sides."
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Letting Lawmakers Draw or Partisan Gamesmanship? Wisconsin High Court Pauses Map Case So New Democratic Legislature Can Redraw",
+      "slug": "wisconsin-supreme-court-pauses-congressional-map-case",
+      "category": "elections-redistricting",
+      "topic_id": "wisconsin-congressional-map",
+      "topic_keywords": [
+        "Wisconsin Supreme Court",
+        "congressional map",
+        "redistricting",
+        "Ziegler dissent",
+        "gerrymandering"
+      ],
+      "what_happened": "Wisconsin's Supreme Court on Dec. 30 froze a fully argued challenge to the state's congressional map, at the plaintiffs' request, so the incoming Democratic Legislature can consider new lines. Justice Ziegler dissented, and a status report is due Jan. 29.",
+      "policy_stakes": "Who draws Wisconsin's eight US House districts, now split 4-4, before the next election.",
+      "right_coverage": "Conservative Justice Ziegler's dissent, quoted by WisPolitics and WTMJ, charges the court's majority with serving Democratic Party aims.",
+      "left_coverage": "The Wisconsin Examiner underlines that the current map descends from 2011 Republican lines under a 'least change' mandate.",
+      "exclusion_check": "A court order with direct consequences for US House seats and a real dispute over who should draw maps, not a local human-interest item.",
+      "evidence_urls": [
+        "https://wisconsinexaminer.com/2026/12/30/wisconsin-supreme-court-grants-stay-in-one-of-two-lawsuits-against-congressional-maps/",
+        "https://www.wispolitics.com/2026/wisconsin-supreme-court-puts-redistricting-lawsuit-on-hold/",
+        "https://wtmj.com/news/2026/12/31/wisconsin-supreme-court-puts-congressional-redistricting-lawsuit-on-hold/",
+        "https://www.wkow.com/news/top-stories/wisconsin-supreme-court-puts-brakes-on-congressional-map-fight-justice-ziegler-dissents/article_42163ddd-3a2f-4ab0-92ca-79b0e9f29069.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 6,
+        "freshness": 7,
+        "reader_stakes": 5,
+        "total": 24
+      },
+      "conservative_headline": "Liberal Wisconsin Court Shelves Map Case to Hand Democrats the Redistricting Pen",
+      "liberal_headline": "Wisconsin Court Gives Newly Elected Legislature a Chance to Fix GOP-Era Congressional Lines",
+      "poll_question": "Should Wisconsin's new Democratic Legislature redraw the congressional map mid-decade?",
+      "poll_option1_label": "Keep Current Map",
+      "poll_option1_desc": "Mid-decade redraws by one party are a partisan power grab.",
+      "poll_option2_label": "Redraw the Lines",
+      "poll_option2_desc": "Elected lawmakers should replace a map rooted in 2011 gerrymandering.",
+      "pexels_search_terms": "wisconsin capitol voting map",
+      "review": {
+        "verdict": "PASS",
+        "reason": "A court order affecting congressional maps is a redistricting fight with clear partisan framings and national consequences."
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Taxpayer Protection or Broken Promise? Senators Say Forgiven Student Loans Are Being Reinstated as 2027 Overhaul Advances",
+      "slug": "student-loans-pslf-reinstated-2027-overhaul",
+      "category": "education",
+      "topic_id": "student-loan-forgiveness-overhaul",
+      "topic_keywords": [
+        "student loans",
+        "PSLF",
+        "Education Department",
+        "SAVE plan",
+        "loan collections"
+      ],
+      "what_happened": "Forbes reported Dec. 30 that senators accused the Education Department of widespread Public Service Loan Forgiveness failures, including reinstating balances already discharged. A Jan. 1 follow-up says 2027 will likely bring renewed collections on defaulted loans, possible removal of borrowers from SAVE and a new rulemaking committee.",
+      "policy_stakes": "Forgiveness, repayment terms and collections for millions of federal borrowers, roughly 9 million of them in default.",
+      "right_coverage": "Right-outlet coverage was not separately retrieved; the Education Department's own releases pitch the overhaul as saving taxpayers $409 billion and ending illegal forgiveness schemes.",
+      "left_coverage": "NPR/MSNBC coverage was not confirmed; Forbes's borrower-focused reporting centers on the senators' warnings and lawsuits over undelivered discharges.",
+      "exclusion_check": "It concerns how a federal loan program is administered and rewritten, not Secretary McMahon personally, though cross-ideological coverage is thinly verified.",
+      "evidence_urls": [
+        "https://www.forbes.com/sites/adamminsky/2026/12/30/education-department-is-reinstating-forgiven-student-loans-senators-warn/",
+        "https://www.forbes.com/sites/adamminsky/2027/01/01/8-huge-changes-to-student-loans-coming-in-2027/",
+        "https://www.wesh.com/article/deadline-looms-for-student-loan-borrowers-to-reduce-their-interest-rate/74823519",
+        "https://www.yahoo.com/news/politics/articles/student-loan-trump-admin-plans-194537836.html"
+      ],
+      "scores": {
+        "policy_impact": 6,
+        "bipartisan_heat": 4,
+        "freshness": 6,
+        "reader_stakes": 7,
+        "total": 23
+      },
+      "conservative_headline": "Education Department Presses Ahead on Ending Costly Loan Forgiveness Schemes",
+      "liberal_headline": "Public Servants Promised Loan Forgiveness Are Seeing Their Debts Come Back, Senators Warn",
+      "poll_question": "Should Washington tighten student loan forgiveness and restart collections?",
+      "poll_option1_label": "Protect Taxpayers",
+      "poll_option1_desc": "Borrowers should repay; broad forgiveness shifts costs onto taxpayers.",
+      "poll_option2_label": "Honor Forgiveness",
+      "poll_option2_desc": "Government must keep its promises to public servants and struggling borrowers.",
+      "pexels_search_terms": "college graduate student debt",
+      "review": {
+        "verdict": "FAIL",
+        "reason": "The story is mostly single-sourced to Forbes, cross-ideological coverage is thinly verified, and the issue is administrative failure rather than a heavily covered divide."
+      }
+    }
+  ],
+  "auto_pick_index": 0,
+  "auto_attempts": 0,
+  "selector_meta": {
+    "model": "claude-fable-5-2",
+    "searches": 20,
+    "seconds": 259.4,
+    "input_tokens": 321101,
+    "output_tokens": 27013
+  }
+}
