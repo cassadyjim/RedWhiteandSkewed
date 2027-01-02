@@ -2,21 +2,6 @@
   "_description": "Tracks published story topics. Topics may not repeat within 5 days. Auto-updated by the RWS automation.",
   "stories": [
     {
-      "date": "2026-12-18",
-      "slug": "supreme-court-large-capacity-magazine-bans",
-      "topic": "Supreme Court large-capacity magazines Second Amendment New Jersey gun laws",
-      "title": "Common-Sense Limit or Ban on Common Arms? Supreme Court Takes Up Magazine-Capacity Laws",
-      "topic_id": "scotus-magazine-capacity-bans",
-      "category": "crime-guns",
-      "keywords": [
-        "Supreme Court",
-        "large-capacity magazines",
-        "Second Amendment",
-        "New Jersey",
-        "gun laws"
-      ]
-    },
-    {
       "date": "2026-12-19",
       "slug": "iran-war-limits-stall-defense-bill",
       "topic": "NDAA Iran war war powers Duckworth amendment defense spending",
@@ -195,6 +180,21 @@
         "Havana naval shipyard",
         "CIA drone assessment",
         "Congress"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "slug": "canada-auto-tariff-35-percent-democrats-repeal",
+      "topic": "Canada auto tariffs Section 232 Carney CUSMA",
+      "title": "Protecting Auto Workers or Taxing Car Buyers? Trump Lifts Canadian Auto Tariff to 35% as Democrats Plan Repeal Votes",
+      "topic_id": "canada-auto-tariffs",
+      "category": "trade-tariffs",
+      "keywords": [
+        "Canada",
+        "auto tariffs",
+        "Section 232",
+        "Carney",
+        "CUSMA"
       ]
     }
   ]
